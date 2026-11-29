@@ -95,20 +95,20 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	dahlia				
 >background	normal					
-	narrator		tentsupplies_PRE_1		None of that gets you any closer to banging your campmates, though, which is why you're so relieved to find Dahlia shortly after. She appears to be... thinking??	
-	dahlia	thinking	tentsupplies_PRE_2		Harpoon gun... baby powder... tank of compressed helium... what am I missing?	
-	dahlia	default	tentsupplies_PRE_3		Oh, hey %CURRENTPLAYERNAME%. Behold my latest gambit in my all-out campaign to have the BEST SUMMER EVER!	
-	dahlia	scary	tentsupplies_PRE_4		You see, one key component of an optimal summer is an AMAZING TENT, and an amazing tent needs AMAZING TENT SUPPLIES.	
-	dahlia	thinking	tentsupplies_PRE_5		I've already packed all the essentials: a grill, for cooking my tent steaks; a snuggly teddy bear so I can keep my biceps toned by squeezing it tight...	
-	dahlia	winky	tentsupplies_PRE_6		And of course, a bag of live snails. I'm sure I don't even need to explain that one!	
-	dahlia	thinking	tentsupplies_PRE_7		... But I just can't shake the feeling that I'm missing something. And if I'm missing something, there's a chance that my tent will be...	
-	dahlia	disappointed	tentsupplies_PRE_8		... SUB-OPTIMAL! I can't allow that to happen!	
-	dahlia	thinking	tentsupplies_PRE_9		But what could it be? I've already got a cooler full of spare organs, and a spiked dog collar in case I find a dog...	
-	dahlia	surprised	tentsupplies_PRE_10		Maybe I need a hand mirror, for starting campfires and checking out my look? No, that'd interfere with the tent's laser grid...	
-	dahlia	default	tentsupplies_PRE_11		I'm really stumped! But you look like a monster with a lot of camping savvy. Maybe you can help!	
-	narrator		tentsupplies_PRE_12		If Dahlia's gullible enough to believe YOU have camping savvy, she's probably got bigger problems. Well, here goes nothing...	
->choice_option1			tentsupplies_CHO_1		No one ever thinks about the tent's wellbeing. Bring a tent for the tent in case the tent gets cold!	
->choice_option2			tentsupplies_CHO_2		Everyone knows a survival setup isn't complete without... someone to share it with.	
+	narrator		tentsupplies_PRE_1	Впрочем, всё это ни на шаг не приближает тебя к тому, чтобы затащить в койку кого-нибудь из соседей по лагерю. Поэтому ты с огромным облегчением находишь Далию. Похоже, она... думает??	None of that gets you any closer to banging your campmates, though, which is why you're so relieved to find Dahlia shortly after. She appears to be... thinking??	
+	dahlia	thinking	tentsupplies_PRE_2	Гарпунное ружьё... детская присыпка... баллон со сжатым гелием... что же я забыла?	Harpoon gun... baby powder... tank of compressed helium... what am I missing?	
+	dahlia	default	tentsupplies_PRE_3	О, привет, %CURRENTPLAYERNAME%. Узри мой новейший гамбит в тотальной кампании по организации ЛУЧШЕГО ЛЕТА В ЖИЗНИ!	Oh, hey %CURRENTPLAYERNAME%. Behold my latest gambit in my all-out campaign to have the BEST SUMMER EVER!	
+	dahlia	scary	tentsupplies_PRE_4	Видишь ли, один из главных компонентов идеального лета — это ПОТРЯСАЮЩАЯ ПАЛАТКА, а потрясающей палатке нужны ПОТРЯСАЮЩИЕ ПАЛАТОЧНЫЕ ШТУКИ.	You see, one key component of an optimal summer is an AMAZING TENT, and an amazing tent needs AMAZING TENT SUPPLIES.	
+	dahlia	thinking	tentsupplies_PRE_5	Я уже упаковала всё самое необходимое: гриль, чтобы жарить палаточные стейки; мягкого плюшевого мишку, чтобы держать бицепсы в тонусе, крепко его сжимая...	I've already packed all the essentials: a grill, for cooking my tent steaks; a snuggly teddy bear so I can keep my biceps toned by squeezing it tight...	
+	dahlia	winky	tentsupplies_PRE_6	И, конечно же, мешок живых улиток. Уверена, этот пункт даже объяснять не нужно!	And of course, a bag of live snails. I'm sure I don't even need to explain that one!	
+	dahlia	thinking	tentsupplies_PRE_7	...Но меня не покидает чувство, что я что-то упустила. А если я что-то упустила, есть шанс, что моя палатка окажется...	... But I just can't shake the feeling that I'm missing something. And if I'm missing something, there's a chance that my tent will be...	
+	dahlia	disappointed	tentsupplies_PRE_8	... НЕИДЕАЛЬНОЙ! Я не могу этого допустить!	... SUB-OPTIMAL! I can't allow that to happen!	
+	dahlia	thinking	tentsupplies_PRE_9	Но что же это может быть? У меня уже есть сумка-холодильник с запасными органами и ошейник с шипами на случай, если я найду собаку...	But what could it be? I've already got a cooler full of spare organs, and a spiked dog collar in case I find a dog...	
+	dahlia	surprised	tentsupplies_PRE_10	Может, мне нужно ручное зеркальце, чтобы разводить костры и любоваться собой? Нет, оно будет мешать лазерной сигнализации палатки...	Maybe I need a hand mirror, for starting campfires and checking out my look? No, that'd interfere with the tent's laser grid...	
+	dahlia	default	tentsupplies_PRE_11	Я реально в тупике! Но ты выглядишь как монстр, который отлично шарит в кемпинге. Может, поможешь?	I'm really stumped! But you look like a monster with a lot of camping savvy. Maybe you can help!	
+	narrator		tentsupplies_PRE_12	Если Далия настолько наивна, что верит, будто ТЫ шаришь в кемпинге, у неё явно проблемы посерьёзнее. Ну, была не была...	If Dahlia's gullible enough to believe YOU have camping savvy, she's probably got bigger problems. Well, here goes nothing...	
+>choice_option1			tentsupplies_CHO_1	Никто никогда не думает о благополучии самой палатки. Возьми палатку для палатки на случай, если палатке станет холодно!	No one ever thinks about the tent's wellbeing. Bring a tent for the tent in case the tent gets cold!	
+>choice_option2			tentsupplies_CHO_2	Все знают, что набор для выживания не будет полным без... того, с кем его можно разделить.	Everyone knows a survival setup isn't complete without... someone to share it with.	
 	dahlia	surprised	tentsupplies_OUT_1_SUC_1		Of course! I've been so self-centered, I never considered how the tent might feel!	
 	dahlia	disappointed	tentsupplies_OUT_1_SUC_2		I mean, what if my poor tent were to freeze to death and die? I don't want to sleep in a rotting tent corpse!	
 	dahlia	default	tentsupplies_OUT_1_SUC_3		I'll add a tent tent for my tent right away!	
