@@ -1841,49 +1841,49 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_manor6					
 >location	manor					
-	narrator		standard_manor6_PRE_1		As you're searching the Haunted Manor, you come across an enchanted doll that promises to grant all your wishes!	
-	narrator		standard_manor6_PRE_2		Cool! You take it. It possesses you, of course.	
-	narrator		standard_manor6_PRE_3		It turns out the spirit that was inside it is exactly like you in every way, so nobody notices the difference.	
-	narrator		standard_manor6_PRE_4		The only difference is that this spirit is a little bit bolder than you -- so you basically gain +2 BOLDNESS!	
+	narrator		standard_manor6_PRE_1	Обыскивая Особняк с привидениями, ты натыкаешься на заколдованную куклу, которая обещает исполнить все твои желания!	As you're searching the Haunted Manor, you come across an enchanted doll that promises to grant all your wishes!	
+	narrator		standard_manor6_PRE_2	Круто! Ты забираешь её. Разумеется, она в тебя вселяется.	Cool! You take it. It possesses you, of course.	
+	narrator		standard_manor6_PRE_3	Оказывается, сидевший внутри дух во всём точь-в-точь похож на тебя, поэтому никто даже не замечает подмены.	It turns out the spirit that was inside it is exactly like you in every way, so nobody notices the difference.	
+	narrator		standard_manor6_PRE_4	Единственное отличие в том, что этот дух чуточку смелее тебя — так что ты, по сути, получаешь +2 СМЕЛОСТЬ!	The only difference is that this spirit is a little bit bolder than you -- so you basically gain +2 BOLDNESS!	
 						
 >>>	standard_manor7					
 >location	manor					
-	narrator		standard_manor7_PRE_1		You go to the Haunted Manor to gain some boldness, since you found a brochure that promised some boldness if you visited. 	
-	narrator		standard_manor7_PRE_2		Instead you find a mischievous demon. It was all a ruse to lure you here. The demon will take nine years of your life. 	
-	narrator		standard_manor7_PRE_3		You take the demon to court for misleading advertising. 	
-	narrator		standard_manor7_PRE_4		The jury isn't fond of mischievous demons who fool people into giving years of their life up, so you win and the demon has to give you +2 BOLDNESS. Fuck yeah! 	
+	narrator		standard_manor7_PRE_1	Ты отправляешься в Особняк с привидениями, чтобы набраться смелости, ведь тебе попалась брошюра, которая обещала прибавку к смелости за визит.	You go to the Haunted Manor to gain some boldness, since you found a brochure that promised some boldness if you visited. 	
+	narrator		standard_manor7_PRE_2	Вместо этого ты находишь там пакостного демона. Всё это было уловкой, чтобы заманить тебя сюда. Демон заберёт девять лет твоей жизни.	Instead you find a mischievous demon. It was all a ruse to lure you here. The demon will take nine years of your life. 	
+	narrator		standard_manor7_PRE_3	Ты подаёшь на демона в суд за недобросовестную рекламу.	You take the demon to court for misleading advertising. 	
+	narrator		standard_manor7_PRE_4	Присяжные недолюбливают пакостных демонов, которые обманом заставляют людей отдавать годы жизни, так что ты выигрываешь дело, и демону приходится отдать тебе +2 СМЕЛОСТЬ. Охренеть, да!	The jury isn't fond of mischievous demons who fool people into giving years of their life up, so you win and the demon has to give you +2 BOLDNESS. Fuck yeah! 	
 						
 >>>	standard_manor8					
 >location	manor					
-	narrator		standard_manor8_PRE_1		While you're exploring the Haunted Manor, you hear a voice calling your name. It comes from under the bed.	
-	narrator		standard_manor8_PRE_2		Two blood-red eyes stare at you from the inky darkness under the bed. A voice that sounds older than time whispers:	
-	narrator		standard_manor8_PRE_3		"Do you want to gain some boldness, %CURRENTPLAYERNAME%?"	
-	narrator		standard_manor8_PRE_4		You say "yes", because you actually do want that.	
-	narrator		standard_manor8_PRE_5		"OK, here you go." Whatever that thing is, it gives you +2 BOLDNESS. What a nice under-the-bed-thing!	
+	narrator		standard_manor8_PRE_1	Пока ты исследуешь Особняк с привидениями, ты слышишь голос, зовущий тебя по имени. Он доносится из-под кровати.	While you're exploring the Haunted Manor, you hear a voice calling your name. It comes from under the bed.	
+	narrator		standard_manor8_PRE_2	Два кроваво-красных глаза пристально смотрят на тебя из кромешной темноты под кроватью. Голос, звучащий древнее самого времени, шепчет:	Two blood-red eyes stare at you from the inky darkness under the bed. A voice that sounds older than time whispers:	
+	narrator		standard_manor8_PRE_3	— Хочешь набраться смелости, %CURRENTPLAYERNAME%?	"Do you want to gain some boldness, %CURRENTPLAYERNAME%?"	
+	narrator		standard_manor8_PRE_4	Ты отвечаешь "да", потому что тебе и правда этого хочется.	You say "yes", because you actually do want that.	
+	narrator		standard_manor8_PRE_5	— Ладно, держи. — Чем бы эта штука ни была, она даёт тебе +2 СМЕЛОСТЬ. Какая милая подкроватная штуковина!	"OK, here you go." Whatever that thing is, it gives you +2 BOLDNESS. What a nice under-the-bed-thing!	
 						
 >>>	standard_manor9					
 >location	manor					
-	narrator		standard_manor9_PRE_1		In the Haunted Manor, a voice whispers from the walls in a frightening voice:	
-	narrator		standard_manor9_PRE_2		"%CURRENTPLAYERNAME%... you can't escape your fate... you'll soon gain BOLDNESS... but after that something WEIRD will happen to you... it could be great... OR TERRIBLE..."	
-	narrator		standard_manor9_PRE_3		You don't want something potentially terrible happening to you. You stay put to be sure you don't get extra BOLDNESS per the voice's prediction.	
-	narrator		standard_manor9_PRE_4		Look at you, trying to defy destiny itself! That takes some bravery. Here, have +2 BOLDNESS. 	
+	narrator		standard_manor9_PRE_1	В Особняке с привидениями из стен пугающим тоном шепчет чей-то голос:	In the Haunted Manor, a voice whispers from the walls in a frightening voice:	
+	narrator		standard_manor9_PRE_2	— %CURRENTPLAYERNAME%... от судьбы не убежишь... скоро ты получишь BOLDNESS... но после этого с тобой случится нечто СТРАННОЕ... оно может быть великолепным... ИЛИ УЖАСНЫМ...	"%CURRENTPLAYERNAME%... you can't escape your fate... you'll soon gain BOLDNESS... but after that something WEIRD will happen to you... it could be great... OR TERRIBLE..."	
+	narrator		standard_manor9_PRE_3	Тебе совсем не хочется, чтобы с тобой случилось что-то потенциально ужасное. Ты стоишь на месте и не двигаешься, чтобы точно не получить лишнюю СМЕЛОСТЬ, как предсказал голос.	You don't want something potentially terrible happening to you. You stay put to be sure you don't get extra BOLDNESS per the voice's prediction.	
+	narrator		standard_manor9_PRE_4	— Вы только посмотрите, пытаешься бросить вызов самой судьбе! Для этого нужна немалая храбрость. Вот, держи +2 СМЕЛОСТЬ.	Look at you, trying to defy destiny itself! That takes some bravery. Here, have +2 BOLDNESS. 	
 						
 >>>	standard_manor10					
 >location	manor					
-	narrator		standard_manor10_PRE_1		That day you venture into the Haunted Manor.	
-	narrator		standard_manor10_PRE_2		Everything is going fine and you're reassured on how brave you are...	
-	narrator		standard_manor10_PRE_3		...when suddenly a ghost (or is it just someone wearing a blanket with 2 holes? So hard to tell the difference) appears and whispers in your ear:	
-	narrator		standard_manor10_PRE_4		Remember one day you will be long gone and no one will remember you. All the struggle you endure to become a better version of yourself both personally and professionally will eventually mean nothing.	
-	narrator		standard_manor10_PRE_5		The ghost leaves while you take all that in, gaining +2 BOLDNESS in the process.	
+	narrator		standard_manor10_PRE_1	В тот день ты отваживаешься зайти в Особняк с привидениями.	That day you venture into the Haunted Manor.	
+	narrator		standard_manor10_PRE_2	Всё идёт отлично, и ты лишний раз убеждаешься в собственной храбрости...	Everything is going fine and you're reassured on how brave you are...	
+	narrator		standard_manor10_PRE_3	...как вдруг появляется призрак (или это просто кто-то, накинувший одеяло с двумя дырками? Так сложно отличить) и шепчет тебе на ухо:	...when suddenly a ghost (or is it just someone wearing a blanket with 2 holes? So hard to tell the difference) appears and whispers in your ear:	
+	narrator		standard_manor10_PRE_4	— Помни, пройдёт время, тебя давно не станет, и никто о тебе не вспомнит. Все мучения, через которые ты проходишь, пытаясь стать лучшей версией себя как в личном, так и в профессиональном плане, в конечном итоге не будут значить ровным счётом ничего.	Remember one day you will be long gone and no one will remember you. All the struggle you endure to become a better version of yourself both personally and professionally will eventually mean nothing.	
+	narrator		standard_manor10_PRE_5	Призрак уходит, пока ты всё это перевариваешь, попутно получая +2 СМЕЛОСТЬ.	The ghost leaves while you take all that in, gaining +2 BOLDNESS in the process.	
 						
 						
 >>>	standard_manor11					
 >location	manor					
-	narrator		standard_manor11_PRE_1		That day you explore the Haunted Manor's basement, only to find it has a sub-basement.	
-	narrator		standard_manor11_PRE_2		The sub-basement is full of haunted chairs and a staircase to a sub-sub-basement. The sub-sub-basement is a haunted wine cellar. 	
-	narrator		standard_manor11_PRE_3		The sub-sub-sub-basement is a haunted nightclub for ghosts who don't like wine. They serve haunted spirits! HA!	
-	narrator		standard_manor11_PRE_4		The sub-basement to the tenth power is a Subway. You eat a footlong reuben and continue your travels.	
-	narrator		standard_manor11_PRE_5		You eventually check a walkthrough and find out the Haunted Manor can spawn an infinite amount of sub-basements. You only make it as far as the 89th level, which is a dom-sub leather room. You gain +2 BOLDNESS from the horrors you witness there.	
+	narrator		standard_manor11_PRE_1	В тот день ты исследуешь подвал Особняка с привидениями и внезапно обнаруживаешь, что под ним есть под-подвал.	That day you explore the Haunted Manor's basement, only to find it has a sub-basement.	
+	narrator		standard_manor11_PRE_2	Под-подвал забит стульями с привидениями, а ещё там есть лестница в под-под-подвал. Под-под-подвал оказывается винным погребом с привидениями.	The sub-basement is full of haunted chairs and a staircase to a sub-sub-basement. The sub-sub-basement is a haunted wine cellar. 	
+	narrator		standard_manor11_PRE_3	Под-под-под-подвал — это призрачный ночной клуб для призраков, которые не любят вино. В нём наливают призрачный дух. ХА!	The sub-sub-sub-basement is a haunted nightclub for ghosts who don't like wine. They serve haunted spirits! HA!	
+	narrator		standard_manor11_PRE_4	Под-подвал в десятой степени — это «Подземка» Subway. Ты съедаешь большой сэндвич с солониной и продолжаешь своё путешествие.	The sub-basement to the tenth power is a Subway. You eat a footlong reuben and continue your travels.	
+	narrator		standard_manor11_PRE_5	В конце концов ты заглядываешь в прохождение игры и узнаёшь, что Особняк с привидениями способен генерировать бесконечное количество под-уровней подвала. Тебе удаётся добраться лишь до 89-го уровня, который оказывается кожаной комнатой для доминации и под-чинения. От увиденных там ужасов ты получаешь +2 СМЕЛОСТЬ.	You eventually check a walkthrough and find out the Haunted Manor can spawn an infinite amount of sub-basements. You only make it as far as the 89th level, which is a dom-sub leather room. You gain +2 BOLDNESS from the horrors you witness there.	
 						
 >>>	standard_manor12					
 >location	manor					
