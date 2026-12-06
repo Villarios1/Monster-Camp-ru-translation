@@ -121,7 +121,7 @@ STT_DOP_NOD	Получить больше DLC	Get more DLCs
 			
 #Unlock Popup (appears when entering Title each time a new content has been unlocked)			
 UNL_TTL	РАЗБЛОКИРОВАНО!	UNLOCKED!	
-UNLOCK_DRINK_DP_LOVE	Вы только что разблокировали «Джинн из фляги»!	You've just unlocked the Flask Genie!	
+UNLOCK_DRINK_DP_LOVE	Вы только что разблокировали «Джинна из фляги»!	You've just unlocked the Flask Genie!	
 UNLOCK_DRINK_DP_BATNISS	Вы только что разблокировали «Коктейль Молотова»!	You've just unlocked the Molotov Cocktail!	
 UNLOCK_DRINK_DP_DMITRI	Вы только что разблокировали «Священную кровь»!	You've just unlocked the Sacred Blood!	
 UNLOCK_DRINK_DP_HEX	Вы только что разблокировали «Стакан проклятия»!	You've just unlocked A Glass of Curse!	
@@ -130,7 +130,7 @@ UNLOCK_DRINK_DP_MORTY	Вы только что разблокировали «С
 UNLOCK_DRINK_DP_PIZZA	Вы только что разблокировали... «Пиццу»!	You've just unlocked... Pizza!	
 UNLOCK_DRINK_DP_ROBOTGRIMDP	Вы только что разблокировали «Самую тёмную ветку реальности»!	You've just unlocked The Darkest Timeline!	
 UNLOCK_DRINK_DP_APPLIANCE	Вы только что разблокировали «Смузи из блендера»!	You've just unlocked the Blender Smoothie!	
-UNLOCK_DRINK_SP_BEAR	Вы только что разблокировали «Проклятый Медве-эль»!	You've just unlocked the Cursed Bearew!	
+UNLOCK_DRINK_SP_BEAR	Вы только что разблокировали «Проклятый медве-эль»!	You've just unlocked the Cursed Bearew!	
 UNLOCK_DRINK_AU_LOFI	Вы только что разблокировали «Ко-фай биты для отдыха и учёбы»!	You've just unlocked "Co Fi Beats To Relax/Study To"!	
 UNLOCK_DRINK_SC_ALLDOWNBIG	Вы только что разблокировали... «Яд»!	You've just unlocked... Poison!	
 UNLOCK_DRINK_SC_ALLUPBIG	Вы только что разблокировали «Смузи характеристик»!	You've just unlocked the Stats Smoothie!	
@@ -1034,7 +1034,7 @@ DRN_TTL_DI_AVERAGESELF	Среднепойло	Aveverage
 DRN_TTL_DI_AVERAGESTATALL	Уравнитель	The Equalizer	
 DRN_TTL_DI_DRAINAVERAGE	Москито	Moskito	
 DRN_TTL_DI_DRAINFROMALL	Кровь четвёртой группы	AB Blood	
-DRN_TTL_DI_EVERYONEPLUSONE	Полная Луна	The Full Moon	
+DRN_TTL_DI_EVERYONEPLUSONE	Полная луна	The Full Moon	
 DRN_TTL_DI_EXALLOTHER	Рояль	The Royale	
 DRN_TTL_DI_EXALLPLAYERS	Джо Кроу	Joe Crow	
 DRN_TTL_DI_EXALLSELF	Заклишейк	Spell Shake	
@@ -1069,7 +1069,7 @@ DRN_TTL_MO_DOUBLESTATS	Космополитен	Cosmopolitan
 DRN_TTL_MO_OUTCOMEINVERSE	Эктоплазма	Ectoplasm	
 DRN_TTL_MO_OUTCOMESAMESTAT	Гробовое вино	Casket Wine	
 DRN_TTL_MO_OUTCOMESAMESTAT_SAFE	Гробовое пиво	Casket Brew	
-DRN_TTL_MO_STATSTOEVERYONE	Общий Пунш	Community Punch	
+DRN_TTL_MO_STATSTOEVERYONE	Общий пунш	Community Punch	
 DRN_TTL_NA_ALL	Крутой чувак	The Cool Dude	
 DRN_TTL_NA_OTHERS1	Сквернослов	The Foul Mouth	
 DRN_TTL_NA_SELF1	Горящая помойка	Dumpster Fire	
@@ -1224,34 +1224,34 @@ RES_NEX	[0] из [1]	[0] of [1]	Stats counter. Gets replaced by 2 numbers. For e
 GLR_DRN_TTL	Меню напитков	Drinks menu	
 			
 #Gallery - Special Stuff - Title in the list			
-SPST_DAHLIACOSPLAY		The Best Costume Contest	
-SPST_DAHLIACALENDAR		The Sexiest Year Ever	
-SPST_LITTLEKENNY		Your New Favorite Book	
-SPST_BUFFDUCKS		Some Swole Birds	
-SPST_CACTUSMOVIE		Painfully Poetic Cinema	
-SPST_ANTONIORELIGION		A God Complex	
-SPST_ANTONIOMIAMI		You Discovered Ennui!	
-SPST_ANTONIOSPACE		The Six-Legged Astronaut	
-SPST_SILLYDMITRIMORTY		Two Adorable Antagonists	
-SPST_TURNIPBOYFRIEND		The Best Love Interest	
-SPST_FISHTEETH		That's... Disturbing	
-SPST_SIREN		Some Fishy Music	
-SPST_PIGSKY		Remember Who You Are...	
-SPST_SEXYDAHLIA		Hot Girl Summer!	
-SPST_DAMIENSIGIL		Some Hawt Art	
-SPST_SCOTTLAKE		Can He Swim?!	
-SPST_BACKGROUNDBEAR		Look Out Behind You!	
-SPST_PLANTPROM		Some Sexy... Plants?	
-SPST_DROWINGAARAVI		2 Heavy 2 Swim	
-SPST_GODDESS		A Divine Bath	
-SPST_INTERDIMENSIONALWARRIORZ		The Best Alternate Universe Ever	
-SPST_ZGORDSTORY		Joy's Dark Secret	
-SPST_FUTUREHELL		A Wanderer's Tale	
-SPST_MILOFRIEND		Friendship That Never Dies	
-SPST_JELLYSCOTTBG		A Delicious Hat	
-SPST_TURNINTOABEAR		Your Secret Identity	
-SPST_DAHLIAEPICFINAL		DINE IN HELL!	
-SPST_LOFI	Давай почиллим	Let's Chill	
+SPST_DAHLIACOSPLAY	Конкурс на лучший костюм	The Best Costume Contest	
+SPST_DAHLIACALENDAR	Самый сексуальный год в истории	The Sexiest Year Ever	
+SPST_LITTLEKENNY	Твоя новая любимая книга	Your New Favorite Book	
+SPST_BUFFDUCKS	Накачанные пташки	Some Swole Birds	
+SPST_CACTUSMOVIE	До боли поэтичное кино	Painfully Poetic Cinema	
+SPST_ANTONIORELIGION	Комплекс бога	A God Complex	
+SPST_ANTONIOMIAMI	Вы открыли экзистенциальную скуку!	You Discovered Ennui!	
+SPST_ANTONIOSPACE	Шестиногий астронавт	The Six-Legged Astronaut	
+SPST_SILLYDMITRIMORTY	Два очаровательных антагониста	Two Adorable Antagonists	
+SPST_TURNIPBOYFRIEND	Идеальная пассия	The Best Love Interest	
+SPST_FISHTEETH	Это... жутковато	That's... Disturbing	
+SPST_SIREN	Какая-то подозрительная музыка	Some Fishy Music	
+SPST_PIGSKY	Помни, кто ты...	Remember Who You Are...	
+SPST_SEXYDAHLIA	Жаркое девчачье лето!	Hot Girl Summer!	
+SPST_DAMIENSIGIL	Горяченький арт	Some Hawt Art	
+SPST_SCOTTLAKE	Он вообще умеет плавать?!	Can He Swim?!	
+SPST_BACKGROUNDBEAR	Берегись, сзади!	Look Out Behind You!	
+SPST_PLANTPROM	Сексуальные... растения?	Some Sexy... Plants?	
+SPST_DROWINGAARAVI	Слишком тяжёлый, чтобы плавать	2 Heavy 2 Swim	
+SPST_GODDESS	Божественная ванна	A Divine Bath	
+SPST_INTERDIMENSIONALWARRIORZ	Лучшая альтернативная вселенная в истории	The Best Alternate Universe Ever	
+SPST_ZGORDSTORY	Тёмный секрет Джой	Joy's Dark Secret	
+SPST_FUTUREHELL	Сказка странника	A Wanderer's Tale	
+SPST_MILOFRIEND	Дружба, которая никогда не умрёт	Friendship That Never Dies	
+SPST_JELLYSCOTTBG	Аппетитная шляпка	A Delicious Hat	
+SPST_TURNINTOABEAR	Ваша тайная личность	Your Secret Identity	
+SPST_DAHLIAEPICFINAL	УЖИНАЙ В АДУ!	DINE IN HELL!	
+SPST_LOFI	Давайте расслабимся	Let's Chill	
 SPST_MONKS		A Divine Intervention	
 SPST_MALLCLIENT		Just Another Customer	
 SPST_WRONGBABY		Your Parents Fucked Up	

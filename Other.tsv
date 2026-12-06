@@ -690,9 +690,9 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_md_newdrinksrandom_PRE_1		Beware of drinking an Old Old Fashioned!	
-	bartender	confused	drinkeffect_md_newdrinksrandom_PRE_2		Messing with the Old Ones can have serious effects in our reality.	
-	narrator		drinkeffect_md_newdrinksrandom_PRE_3		It actually does; it changes the current timeline into a new one where everything is the same except THE DRINKS YOUR FRIENDS CHOSE.	
+	bartender	confused	drinkeffect_md_newdrinksrandom_PRE_1	Осторожнее с «Древним Олд Фэшн»!	Beware of drinking an Old Old Fashioned!	
+	bartender	confused	drinkeffect_md_newdrinksrandom_PRE_2	Игры с Древними могут серьезно повлиять на нашу реальность.	Messing with the Old Ones can have serious effects in our reality.	
+	narrator		drinkeffect_md_newdrinksrandom_PRE_3	На самом деле так и происходит: коктейль переносит вас в новую временную линию, где всё остается прежним, кроме НАПИТКОВ, КОТОРЫЕ ВЫБРАЛИ ВАШИ ДРУЗЬЯ.	It actually does; it changes the current timeline into a new one where everything is the same except THE DRINKS YOUR FRIENDS CHOSE.	
 						
 >>>	drinkeffect_md_steal					
 >location	any					
@@ -704,8 +704,8 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_na_typeothers_PRE_1		My magic ink! Giving it for someone to drink it and calling it "Dr-Ink" was too fun of a joke not to do it.	
-	bartender	lick	drinkeffect_na_typeothers_PRE_2		I am unsure if it's actually edible. But if so, it should let you change EVERYONE ELSE'S NAMES.	
+	bartender	hello	drinkeffect_na_typeothers_PRE_1	Моя волшебная тушь! Дать кому-нибудь её выпить и назвать это «Туш-шот» — слишком уж классная шутка, чтобы её не провернуть!	My magic ink! Giving it for someone to drink it and calling it "Dr-Ink" was too fun of a joke not to do it.	
+	bartender	lick	drinkeffect_na_typeothers_PRE_2	Я не уверен, съедобна ли она вообще. Но если да, то она должна позволить тебе менять ИМЕНА ВСЕХ ОСТАЛЬНЫХ.	I am unsure if it's actually edible. But if so, it should let you change EVERYONE ELSE'S NAMES.	
 						
 >>>	drinkeffect_na_others1					
 >location	any					
