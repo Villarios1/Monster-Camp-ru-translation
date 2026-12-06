@@ -1887,31 +1887,31 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_manor12					
 >location	manor					
-	narrator		standard_manor12_PRE_1		That day in the Haunted Manor, you accidentally stumble upon a cult meeting in the hallway!	
-	narrator		standard_manor12_PRE_2		The cultists are wearing terrifying black robes, standing over a bloodied body and chanting. You try to flee, but one of them shoves a flyer in your hand.	
-	narrator		standard_manor12_PRE_3		The ink burns your eyes to read, but you manage to find the words "NEW RECRUITS GET HEALTHCARE BENEFITS WITH SAME-DAY SIGN UP."	
-	narrator		standard_manor12_PRE_4		WHAT?! Sold! You gain a bunch of new cultist buddies, and your new insurance covers spontaneous +2 BOLDNESS growths! Cool!	
+	narrator		standard_manor12_PRE_1	В тот день в Особняке с привидениями ты случайно натыкаешься на собрание культа прямо в коридоре!	That day in the Haunted Manor, you accidentally stumble upon a cult meeting in the hallway!	
+	narrator		standard_manor12_PRE_2	Культисты в жутких черных балахонах стоят над окровавленным телом и распевают мрачные заклинания. Ты пытаешься сбежать, но один из них сует тебе в руку листовку.	The cultists are wearing terrifying black robes, standing over a bloodied body and chanting. You try to flee, but one of them shoves a flyer in your hand.	
+	narrator		standard_manor12_PRE_3	Чернила обжигают глаза при чтении, но тебе удается разобрать слова: "НОВЫЕ РЕКРУТЫ ПОЛУЧАЮТ МЕДСТРАХОВКУ ПРИ РЕГИСТРАЦИИ В ДЕНЬ ОБРАЩЕНИЯ".	The ink burns your eyes to read, but you manage to find the words "NEW RECRUITS GET HEALTHCARE BENEFITS WITH SAME-DAY SIGN UP."	
+	narrator		standard_manor12_PRE_4	ЧЕГО?! Продано! У тебя появляется куча новых приятелей-культистов, а новая страховка покрывает спонтанный нарост на +2 СМЕЛОСТЬ! Круто!	WHAT?! Sold! You gain a bunch of new cultist buddies, and your new insurance covers spontaneous +2 BOLDNESS growths! Cool!	
 						
 >>>	standard_manor13					
 >location	manor					
-	narrator		standard_manor13_PRE_1		You decide to get your tarot cards read while you're in the Haunted Manor. The wicked old lady who offers you the service said it'd be fun!	
-	narrator		standard_manor13_PRE_2		The first card she flips over shows a photorealistic drawing of you flying on a hang glider directly into power lines.	
-	narrator		standard_manor13_PRE_3		"...Is that good?" you ask the psychic.	
-	narrator		standard_manor13_PRE_4		She wordlessly puts her cards away and vanishes into the darkness. It's probably fine! You gain +2 BOLDNESS and a fun new phobia.	
+	narrator		standard_manor13_PRE_1	В Особняке с привидениями ты решаешь погадать на картах Таро. Жуткая старушка, предложившая эту услугу, сказала, что будет весело!	You decide to get your tarot cards read while you're in the Haunted Manor. The wicked old lady who offers you the service said it'd be fun!	
+	narrator		standard_manor13_PRE_2	На первой же карте, которую она переворачивает, изображен фотореалистичный рисунок того, как ты летишь на дельтаплане прямо в линии электропередач.	The first card she flips over shows a photorealistic drawing of you flying on a hang glider directly into power lines.	
+	narrator		standard_manor13_PRE_3	— ...Это хороший знак? — спрашиваешь ты у гадалки.	"...Is that good?" you ask the psychic.	
+	narrator		standard_manor13_PRE_4	Она молча убирает карты и растворяется во тьме. Наверное, всё в порядке! Ты получаешь +2 СМЕЛОСТЬ и новую веселую фобию.	She wordlessly puts her cards away and vanishes into the darkness. It's probably fine! You gain +2 BOLDNESS and a fun new phobia.	
 						
 >>>	standard_manor14					
 >location	manor					
-	narrator		standard_manor14_PRE_1		That day in the Haunted Manor, you find a bunch of ghosts playing craps. You're terrible at gambling, but that's never stopped you before!	
-	narrator		standard_manor14_PRE_2		You face off against the craps champion, slam all of your chips down on the table, and cry out, "I BET MY IMMORTAL SOUL!!!"	
-	narrator		standard_manor14_PRE_3		Everyone gasps... and then someone says, "Dude, chill. We're just, like, playing to have fun. Nobody's even betting real money."	
-	narrator		standard_manor14_PRE_4		Oh! You're not used to such low-stakes betting around camp -- honestly, it's a relief. You bet +2 BOLDNESS against the champion instead... and you win!	
+	narrator		standard_manor14_PRE_1	В тот день в Особняке с привидениями ты натыкаешься на компанию призраков, играющих в кости. Азартные игры — вообще не твой конек, но когда это тебя останавливало?!	That day in the Haunted Manor, you find a bunch of ghosts playing craps. You're terrible at gambling, but that's never stopped you before!	
+	narrator		standard_manor14_PRE_2	Ты бросаешь вызов чемпиону по крэпсу, с размаху швыряешь все свои фишки на стол и вопишь: "СТАВЛЮ СВОЮ БЕССМЕРТНУЮ ДУШУ!!!"	You face off against the craps champion, slam all of your chips down on the table, and cry out, "I BET MY IMMORTAL SOUL!!!"	
+	narrator		standard_manor14_PRE_3	Все ахают... а потом кто-то говорит: "Чувак, остынь. Мы тут, типа, просто по фану играем. Никто даже на реальные деньги не ставит."	Everyone gasps... and then someone says, "Dude, chill. We're just, like, playing to have fun. Nobody's even betting real money."	
+	narrator		standard_manor14_PRE_4	О! В лагере ты не привык%PRN__ла_ли% к таким низким ставкам — честно говоря, даже отлегло. Вместо этого ты ставишь против чемпиона +2 СМЕЛОСТЬ... и выигрываешь!	Oh! You're not used to such low-stakes betting around camp -- honestly, it's a relief. You bet +2 BOLDNESS against the champion instead... and you win!	
 						
 >>>	standard_manor15					
 >location	manor					
-	narrator		standard_manor15_PRE_1		You go into the Haunted Manor with a group, only to immediately split up once you get inside, as is customary.	
-	narrator		standard_manor15_PRE_2		You quickly get lost and have no cell signal, but in a stroke of genius, you follow the signs to the Haunted Manor's lost and found to wait for your friends to pick you up.	
-	narrator		standard_manor15_PRE_3		You find all sorts of cool lost knick-knacks while you wait! Some bloody gloves, a haunted iPod (it only plays "Thriller" by Michael Jackson), a totally normal Furby that still manages to be the creepiest thing in there...	
-	narrator		standard_manor15_PRE_4		At the bottom of the box, you even find +2 BOLDNESS! YOINK! Who in their right mind would throw that away?	
+	narrator		standard_manor15_PRE_1	Ты заходишь в Особняк с привидениями вместе с компанией, но, как и полагается, вы тут же разделяетесь, едва переступив порог.	You go into the Haunted Manor with a group, only to immediately split up once you get inside, as is customary.	
+	narrator		standard_manor15_PRE_2	Ты быстро теряешься, связь не ловит, но тут тебя осеняет гениальная идея: пойти по указателям в бюро находок Особняка с привидениями и подождать там, пока друзья тебя не заберут.	You quickly get lost and have no cell signal, but in a stroke of genius, you follow the signs to the Haunted Manor's lost and found to wait for your friends to pick you up.	
+	narrator		standard_manor15_PRE_3	Пока ждешь, ты находишь в ящике кучу всяких прикольных потерянных безделушек! Окровавленные перчатки, одержимый призраками iPod (на нем играет только «Thriller» Майкла Джексона), абсолютно обычный Тамагочи, который при этом умудряется быть самой жуткой вещью во всей коробке...	You find all sorts of cool lost knick-knacks while you wait! Some bloody gloves, a haunted iPod (it only plays "Thriller" by Michael Jackson), a totally normal Furby that still manages to be the creepiest thing in there...	
+	narrator		standard_manor15_PRE_4	На самом дне ящика ты даже находишь +2 СМЕЛОСТЬ! МОЁ! И кто в здравом уме вообще мог такое выкинуть?	At the bottom of the box, you even find +2 BOLDNESS! YOINK! Who in their right mind would throw that away?	
 						
 						
 >>>	standard_lake1					
