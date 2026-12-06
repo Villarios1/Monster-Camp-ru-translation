@@ -121,32 +121,32 @@ STT_DOP_NOD	Получить больше DLC	Get more DLCs
 			
 #Unlock Popup (appears when entering Title each time a new content has been unlocked)			
 UNL_TTL	РАЗБЛОКИРОВАНО!	UNLOCKED!	
-UNLOCK_DRINK_DP_LOVE	Вы только что разблокировали Джинна из фляги!	You've just unlocked the Flask Genie!	
-UNLOCK_DRINK_DP_BATNISS	Вы только что разблокировали Коктейль Молотова!	You've just unlocked the Molotov Cocktail!	
-UNLOCK_DRINK_DP_DMITRI	Вы только что разблокировали Священную кровь!	You've just unlocked the Sacred Blood!	
-UNLOCK_DRINK_DP_HEX	Вы только что разблокировали Стакан проклятия!	You've just unlocked A Glass of Curse!	
-UNLOCK_DRINK_DP_JERRY	Вы только что разблокировали Рок Периньон!	You've just unlocked the Doom Perignon!	
-UNLOCK_DRINK_DP_MORTY	Вы только что разблокировали Лучшее!	You've just unlocked The Best!	
-UNLOCK_DRINK_DP_PIZZA	Вы только что разблокировали... Пиццу!	You've just unlocked... Pizza!	
-UNLOCK_DRINK_DP_ROBOTGRIMDP	Вы только что разблокировали Самую темную ветку реальности!	You've just unlocked The Darkest Timeline!	
-UNLOCK_DRINK_DP_APPLIANCE	Вы только что разблокировали Смузи из блендера!	You've just unlocked the Blender Smoothie!	
-UNLOCK_DRINK_SP_BEAR	Вы только что разблокировали Проклятый Беарев!	You've just unlocked the Cursed Bearew!	
+UNLOCK_DRINK_DP_LOVE	Вы только что разблокировали «Джинн из фляги»!	You've just unlocked the Flask Genie!	
+UNLOCK_DRINK_DP_BATNISS	Вы только что разблокировали «Коктейль Молотова»!	You've just unlocked the Molotov Cocktail!	
+UNLOCK_DRINK_DP_DMITRI	Вы только что разблокировали «Священную кровь»!	You've just unlocked the Sacred Blood!	
+UNLOCK_DRINK_DP_HEX	Вы только что разблокировали «Стакан проклятия»!	You've just unlocked A Glass of Curse!	
+UNLOCK_DRINK_DP_JERRY	Вы только что разблокировали «Рок Периньон»!	You've just unlocked the Doom Perignon!	
+UNLOCK_DRINK_DP_MORTY	Вы только что разблокировали «Самый лучший»!	You've just unlocked The Best!	
+UNLOCK_DRINK_DP_PIZZA	Вы только что разблокировали... «Пиццу»!	You've just unlocked... Pizza!	
+UNLOCK_DRINK_DP_ROBOTGRIMDP	Вы только что разблокировали «Самую тёмную ветку реальности»!	You've just unlocked The Darkest Timeline!	
+UNLOCK_DRINK_DP_APPLIANCE	Вы только что разблокировали «Смузи из блендера»!	You've just unlocked the Blender Smoothie!	
+UNLOCK_DRINK_SP_BEAR	Вы только что разблокировали «Проклятый Медве-эль»!	You've just unlocked the Cursed Bearew!	
 UNLOCK_DRINK_AU_LOFI	Вы только что разблокировали «Ко-фай биты для отдыха и учёбы»!	You've just unlocked "Co Fi Beats To Relax/Study To"!	
-UNLOCK_DRINK_SC_ALLDOWNBIG	Вы только что разблокировали... Яд!	You've just unlocked... Poison!	
-UNLOCK_DRINK_SC_ALLUPBIG	Вы только что разблокировали Смузи статистики!	You've just unlocked the Stats Smoothie!	
-UNLOCK_DRINK_DI_EXALLPLAYERS	Вы только что разблокировали Joe Crow!	You've just unlocked the Joe Crow!	
-UNLOCK_DRINK_DI_ABSORBSTAT	Вы только что разблокировали Горячий шот!	You've just unlocked the Hot Shot!	
-UNLOCK_DRINK_MO_OUTCOMEINVERSE	Вы только что разблокировали Эктоплазму!	You've just unlocked the Ectoplasm!	
-UNLOCK_DRINK_MO_OUTCOMESAMESTAT	Вы только что разблокировали Гробовое Вино!	You've just unlocked the Casket Wine!	
-UNLOCK_DRINK_MO_OUTCOMESAMESTAT_SAFE	Вы только что разблокировали Гробовое пиво!	You've just unlocked the Casket Brew!	
-UNLOCK_DRINK_LO_DOUBLERANDOM	Вы только что разблокировали Дешёвый энергетик!	You've just unlocked the Low Cost Energy Drink!	
-UNLOCK_DRINK_LO_EXP	Вы только что разблокировали Лимонад верности!	You've just unlocked the Loyalty Lemonade!	
-UNLOCK_DRINK_MO_STATSTOEVERYONE	Вы только что разблокировали Удар сообщества!	You've just unlocked the Community Punch!	
-UNLOCK_DRINK_SN_DUMB	Вы только что открыли Отвёртку!	You've just unlocked the Screwdriver!	
-UNLOCK_DRINK_SN_RESOURCES	Вы только что открыли Hex'o'land!	You've just unlocked the Hex'o'land!	
-UNLOCK_DRINK_AU_GREGORIAN	Вы только что открыли Святую Воду!	You've just unlocked the Holy Water!	
-UNLOCK_DRINK_VI_ALLBRIANS	Вы только что открыли All-Brians!	You've just unlocked the All-Brians!	
-UNLOCK_DRINK_SP_GODMODE	Вы только что открыли THE SPOOK!	You've just unlocked THE SPOOK!	
+UNLOCK_DRINK_SC_ALLDOWNBIG	Вы только что разблокировали... «Яд»!	You've just unlocked... Poison!	
+UNLOCK_DRINK_SC_ALLUPBIG	Вы только что разблокировали «Смузи характеристик»!	You've just unlocked the Stats Smoothie!	
+UNLOCK_DRINK_DI_EXALLPLAYERS	Вы только что разблокировали «Джо Кроу»!	You've just unlocked the Joe Crow!	
+UNLOCK_DRINK_DI_ABSORBSTAT	Вы только что разблокировали «Горячий шот»!	You've just unlocked the Hot Shot!	
+UNLOCK_DRINK_MO_OUTCOMEINVERSE	Вы только что разблокировали «Эктоплазму»!	You've just unlocked the Ectoplasm!	
+UNLOCK_DRINK_MO_OUTCOMESAMESTAT	Вы только что разблокировали «Гробовое вино»!	You've just unlocked the Casket Wine!	
+UNLOCK_DRINK_MO_OUTCOMESAMESTAT_SAFE	Вы только что разблокировали «Гробовое пиво»!	You've just unlocked the Casket Brew!	
+UNLOCK_DRINK_LO_DOUBLERANDOM	Вы только что разблокировали «Дешёвый энергетик»!	You've just unlocked the Low Cost Energy Drink!	
+UNLOCK_DRINK_LO_EXP	Вы только что разблокировали «Лимонад верности»!	You've just unlocked the Loyalty Lemonade!	
+UNLOCK_DRINK_MO_STATSTOEVERYONE	Вы только что разблокировали «Общий пунш»!	You've just unlocked the Community Punch!	
+UNLOCK_DRINK_SN_DUMB	Вы только что открыли «Отвёртку»!	You've just unlocked the Screwdriver!	
+UNLOCK_DRINK_SN_RESOURCES	Вы только что открыли «Гексоленд»!	You've just unlocked the Hex'o'land!	
+UNLOCK_DRINK_AU_GREGORIAN	Вы только что открыли «Святую воду»!	You've just unlocked the Holy Water!	
+UNLOCK_DRINK_VI_ALLBRIANS	Вы только что открыли «All-Brians»!	You've just unlocked the All-Brians!	
+UNLOCK_DRINK_SP_GODMODE	Вы только что открыли «ЖУТИК»!	You've just unlocked THE SPOOK!	
 			
 #Manual (must be purchased in shop and can be accessed from Setttings screen)			
 MNL_BCK	Назад	Back	
@@ -428,7 +428,7 @@ PRN_MRR_SHE	госпожа	Mrs.
 PRN_MRR_THY	Mx.	Mx.	
 			
 #Alternate player names (general)			
-DRN_NS1	ХОДЯЧАЯ КАТАСТРОФА	DUMPSTER FIRE	
+DRN_NS1	ГОРЯЩАЯ ПОМОЙКА	DUMPSTER FIRE	
 DRN_NS2	[ УДАЛЕНО ]	[ REDACTED ]	Left space between to make word more readable as character "[" can be confused with a Cdue to font.
 DRN_NS3	Николас Кейдж	Nicolas Cage	
 			
@@ -478,7 +478,7 @@ DRN_SNR_5	Мана	Mana	Alt for Fun
 DRN_SNE_1	Дерево	Wood	Alt for Smarts
 DRN_SNE_2	Камень	Stone	Alt for Boldness
 DRN_SNE_3	Железо	Iron	Alt for Creativity
-DRN_SNE_4	Овца	Sheep	Alt for Charm
+DRN_SNE_4	Овцы	Sheep	Alt for Charm
 DRN_SNE_5	Пшеница	Wheat	Alt for Fun
 			
 #Alternate Stat Names 3			
@@ -1026,23 +1026,23 @@ BCK_ITM_THERAPIST		Pocket Therapist
 BCK_ITM_UKULELE		Totally Fine Ukulele	
 BCK_ITM_VIOLIN		The Smallest Violin	
 #Drink names (displayed in the drinks modes, gallery, and metashop)			
-DRN_TTL_AU_CHIPTUNE		Gamer Girl Bathwater	
-DRN_TTL_AU_GREGORIAN	Святая Вода	Holy Water	
+DRN_TTL_AU_CHIPTUNE	Вода из ванны геймерши	Gamer Girl Bathwater	
+DRN_TTL_AU_GREGORIAN	Святая вода	Holy Water	
 DRN_TTL_AU_LOFI	Ко-фай биты для отдыха и учёбы	Co Fi Beats To Relax/Study To	
 DRN_TTL_DI_ABSORBSTAT	Горячий шот	Hot Shot	
 DRN_TTL_DI_AVERAGESELF	Среднепойло	Aveverage	
 DRN_TTL_DI_AVERAGESTATALL	Уравнитель	The Equalizer	
 DRN_TTL_DI_DRAINAVERAGE	Москито	Moskito	
 DRN_TTL_DI_DRAINFROMALL	Кровь четвёртой группы	AB Blood	
-DRN_TTL_DI_EVERYONEPLUSONE	Полнолуние	The Full Moon	
-DRN_TTL_DI_EXALLOTHER		The Royale	
-DRN_TTL_DI_EXALLPLAYERS		Joe Crow	
-DRN_TTL_DI_EXALLSELF		Spell Shake	
-DRN_TTL_DI_EXONEOTHER		Spirits	
-DRN_TTL_DI_EXONESELF		Old Chums Champagne	
-DRN_TTL_DI_EXONESELF_SAFE		Old Chums Cider	
-DRN_TTL_DI_OTHERPLUSTWO		The Double Gift	
-DRN_TTL_DI_SWAPALLSELF	Протеиновый коктейль	Protein Shake	
+DRN_TTL_DI_EVERYONEPLUSONE	Полная Луна	The Full Moon	
+DRN_TTL_DI_EXALLOTHER	Рояль	The Royale	
+DRN_TTL_DI_EXALLPLAYERS	Джо Кроу	Joe Crow	
+DRN_TTL_DI_EXALLSELF	Заклишейк	Spell Shake	
+DRN_TTL_DI_EXONEOTHER	Спиритное	Spirits	
+DRN_TTL_DI_EXONESELF	Шампанское «Старые приятели»	Old Chums Champagne	
+DRN_TTL_DI_EXONESELF_SAFE	Сидр «Старые приятели»	Old Chums Cider	
+DRN_TTL_DI_OTHERPLUSTWO	Двойной подарок	The Double Gift	
+DRN_TTL_DI_SWAPALLSELF	Белковый шейк	Protein Shake	
 DRN_TTL_DI_SWAPOTHER	Саке-бомба	Sake Bomb	
 DRN_TTL_DI_SWAPOTHER_SAFE	Бомба	A Bomb	
 DRN_TTL_DI_SWAPTWOSELF	Пина Черепада	Piña Skullada	
@@ -1051,8 +1051,8 @@ DRN_TTL_DP_BATNISS	Коктейль Молотова	Molotov Cocktail
 DRN_TTL_DP_DMITRI	Священная кровь	Sacred Blood	
 DRN_TTL_DP_HEX	Стакан проклятия	A Glass of Curse	
 DRN_TTL_DP_JERRY	Рок Периньон	Doom Perignon	
-DRN_TTL_DP_LOVE	Джинн из фляги	Flask Genie	
-DRN_TTL_DP_MORTY	Лучший	The Best	
+DRN_TTL_DP_LOVE	Джинн во фляге	Flask Genie	
+DRN_TTL_DP_MORTY	Самый лучший	The Best	
 DRN_TTL_DP_PIZZA	Пицца	Pizza	
 DRN_TTL_DP_ROBOTGRIMDP	Самая тёмная ветка реальности	The Darkest Timeline	
 DRN_TTL_IN_ALL	Тьма и буря	Dark 'n' Stormy	
@@ -1065,107 +1065,107 @@ DRN_TTL_LO_EXP	Лимонад верности	Loyalty Lemonade
 DRN_TTL_LO_EXTRAPOINT	Манхэттен	Manhattan	
 DRN_TTL_LO_LOSE	Кровавая Мэри	Bloody Mary	
 DRN_TTL_MO_DISCOUNTSTATS	Выгодная сделка	The Bargain	
-DRN_TTL_MO_DOUBLESTATS	Космополитан	Cosmopolitan	
+DRN_TTL_MO_DOUBLESTATS	Космополитен	Cosmopolitan	
 DRN_TTL_MO_OUTCOMEINVERSE	Эктоплазма	Ectoplasm	
 DRN_TTL_MO_OUTCOMESAMESTAT	Гробовое вино	Casket Wine	
 DRN_TTL_MO_OUTCOMESAMESTAT_SAFE	Гробовое пиво	Casket Brew	
-DRN_TTL_MO_STATSTOEVERYONE		Community Punch	
-DRN_TTL_NA_ALL		The Cool Dude	
-DRN_TTL_NA_OTHERS1		The Foul Mouth	
-DRN_TTL_NA_SELF1		Dumpster Fire	
-DRN_TTL_NA_SELF2		The [REDACTED]	
-DRN_TTL_NA_SELF3		Not the bees!	
-DRN_TTL_SC_ALLDOWNBIG		Poison	
-DRN_TTL_SC_ALLDOWNSMALL		Toilet Wine	
-DRN_TTL_SC_ALLDOWNSMALL_SAFE		Toilet Juice	
-DRN_TTL_SC_ALLDOWNVERYSMALL		Bone-Hurting Juice	
-DRN_TTL_SC_ALLUPBIG		Stat Smoothie	
-DRN_TTL_SC_ALLUPSMALL		Tequila Moonrise	
-DRN_TTL_SC_ALLUPSMALL_SAFE		Sparkling Moonrise	
-DRN_TTL_SC_BOLDNESS		Phobia Shots	
-DRN_TTL_SC_CHARM		Sangria	
-DRN_TTL_SC_CHARM_SAFE		Sanguina	
-DRN_TTL_SC_CREATIVITY		Imagination Shots	
-DRN_TTL_SC_FUN		Sex on the Beach	
-DRN_TTL_SC_SMARTS		Maaargherita	
-DRN_TTL_SN_DUMB		Screwdriver	
-DRN_TTL_SN_RESOURCES		Hex'o'land	
-DRN_TTL_SN_RPG		Fantasy Brew	
-DRN_TTL_SP_BEAR		Cursed Bearew	
-DRN_TTL_SP_GODMODE		The Spook	
-DRN_TTL_SP_NOTHING		Whiskey	
-DRN_TTL_SP_NOTHING_SAFE		Apple Juice	
-DRN_TTL_VI_ALLBRIANS		All-Brians	
-DRN_TTL_VI_PAINTINGS		The Classical Palette	
+DRN_TTL_MO_STATSTOEVERYONE	Общий Пунш	Community Punch	
+DRN_TTL_NA_ALL	Крутой чувак	The Cool Dude	
+DRN_TTL_NA_OTHERS1	Сквернослов	The Foul Mouth	
+DRN_TTL_NA_SELF1	Горящая помойка	Dumpster Fire	
+DRN_TTL_NA_SELF2	[УДАЛЕНО]	The [REDACTED]	
+DRN_TTL_NA_SELF3	Только не пчёлы!	Not the bees!	
+DRN_TTL_SC_ALLDOWNBIG	Яд	Poison	
+DRN_TTL_SC_ALLDOWNSMALL	Туалетное вино	Toilet Wine	
+DRN_TTL_SC_ALLDOWNSMALL_SAFE	Туалетный сок	Toilet Juice	
+DRN_TTL_SC_ALLDOWNVERYSMALL	Сок, от которого болят кости	Bone-Hurting Juice	
+DRN_TTL_SC_ALLUPBIG	Смузи характеристик	Stat Smoothie	
+DRN_TTL_SC_ALLUPSMALL	Текила Мунрайз	Tequila Moonrise	
+DRN_TTL_SC_ALLUPSMALL_SAFE	Игристый Мунрайз	Sparkling Moonrise	
+DRN_TTL_SC_BOLDNESS	Шоты «Фобия»	Phobia Shots	
+DRN_TTL_SC_CHARM	Сангрия	Sangria	
+DRN_TTL_SC_CHARM_SAFE	Сангвина	Sanguina	
+DRN_TTL_SC_CREATIVITY	Шоты «Воображение»	Imagination Shots	
+DRN_TTL_SC_FUN	Секс на пляже	Sex on the Beach	
+DRN_TTL_SC_SMARTS	Мооозгарита	Maaargherita	
+DRN_TTL_SN_DUMB	Отвёртка	Screwdriver	
+DRN_TTL_SN_RESOURCES	Гексоленд	Hex'o'land	
+DRN_TTL_SN_RPG	Фэнтезийное варево	Fantasy Brew	
+DRN_TTL_SP_BEAR	Проклятый медве-эль	Cursed Bearew	
+DRN_TTL_SP_GODMODE	Жутик	The Spook	
+DRN_TTL_SP_NOTHING	Виски	Whiskey	
+DRN_TTL_SP_NOTHING_SAFE	Яблочный сок	Apple Juice	
+DRN_TTL_VI_ALLBRIANS	All-Brians	All-Brians	
+DRN_TTL_VI_PAINTINGS	Классическая палитра	The Classical Palette	
 			
 #Drink descriptions (displayed only in Gallery)			
-DRN_DSC_AU_CHIPTUNE		Cringe at the name all you want; but if you drink this, the music in your head will be way more gamer-ish.	
-DRN_DSC_AU_GREGORIAN		Pros: this drink will bring you spiritual enlightenment. Cons: it will fill your head with the sounds of Gregorian chanting forever. Sorry!	
-DRN_DSC_AU_LOFI		If you need to relax and want the music in your head to reflect that, consider drinking this chill(hop) beverage.	
-DRN_DSC_DI_ABSORBSTAT		It's a demonic blood pact you can drink! Share it with a friend, and you'll each absorb the other's strongest stat.	
-DRN_DSC_DI_AVERAGESELF		A drink for the aspiring Joe Schmoe. It'll average all of your stats.	
-DRN_DSC_DI_AVERAGESTATALL		A drink to be shared with friends! You choose one stat, and that stat will be averaged amongst everyone, for better or worse.	
-DRN_DSC_DI_DRAINAVERAGE		When you drink this, the magic mosquito inside will drain your highest stat and redistribute it amongst all your other stats. Cool...?	
-DRN_DSC_DI_DRAINFROMALL		Upon drinking this, some of your friends' blood will be transfused into your veins, and you'll absorb a bit of each stat from everyone!	
-DRN_DSC_DI_EVERYONEPLUSONE		When you and your friends each take a sip of this magic brew, all of your stats will raise just a bit, using the power of the moon! AWOOOO!!!	
-DRN_DSC_DI_EXALLOTHER		Drinking this will make you so damn royal that you can command two of your friends to swap stats! ALL HAIL YOU!	
-DRN_DSC_DI_EXALLPLAYERS		A legendary drink to be shared with friends. After it's had its way with you, you might find that all of your stats have been swapped with your pals'!	
-DRN_DSC_DI_EXALLSELF		Apparently this is what happens when Juan gets bored. It's a distilled spell that'll swap all of your stats with a friend's.	
-DRN_DSC_DI_EXONEOTHER		Drink these ghosts and focus on one stat, then puke the ghosts up on two of your friends, and that stat will be exchanged between them. Sometimes magic is gross!	
-DRN_DSC_DI_EXONESELF		Share this drink with a friend! It'll swap one stat of your choice with theirs. That could be good or bad for you, but that's the magic of friendship!	
-DRN_DSC_DI_OTHERPLUSTWO		A generous beverage to be gifted to a friend. How thoughtful of you!	
-DRN_DSC_DI_SWAPALLSELF		Don't let the name fool you; it's just a bunch of magic bugs Juan put in a cup. Drinking them will shake up all of your stats and change them randomly!	
-DRN_DSC_DI_SWAPOTHER		DON'T DRINK THIS, IT'LL EXPLODE AND CHANGE ALL OF YOUR STATS RANDOMLY! It's much safer (and more fun) to throw this at your friends!	
-DRN_DSC_DI_SWAPTWOSELF		This drink is sure to shake up your brain, and also swap two of your stats!	
-DRN_DSC_DP_APPLIANCE		WARNING: This drink may turn all of your friends into appliances.	
-DRN_DSC_DP_BATNISS		It's not the sort of cocktail you drink. You should try throwing it at someone instead.	
-DRN_DSC_DP_DMITRI		Be advised, this drink will attract vampires EVERYWHERE.	
-DRN_DSC_DP_HEX		So, you wanna get cursed but you're too lazy to piss off a witch the old fashioned way? Just drink this special drink!	
-DRN_DSC_DP_JERRY		Whoever drinks this is DOOMED TO DIE... and anyone who witnesses said death is likely to have a wacky murder investigation on their hands.	
-DRN_DSC_DP_LOVE		It's a genie that Juan trapped in a flask. Remember to wish responsibly!	
-DRN_DSC_DP_MORTY		This is actually just a cup of minotaur milk enchanted with a spell that will bring you closer to minotaurs. It'll also fuck you up if you're lactose intolerant.	
-DRN_DSC_DP_PIZZA		Is it pizza? Is it a drink? Why not both?	
-DRN_DSC_DP_ROBOTGRIMDP		The distilled essence of the darkest timeline imaginable. Don't drink it if you like happy endings.	
-DRN_DSC_IN_ALL		Yup, it's an actual storm that Juan made into a drink. If you drink it, you'll lose the ability to see your stats. Get an umbrella.	
-DRN_DSC_IN_SELF		It's a magic ski mask that lets anyone go incognito. I guess drinking it means your inner stats will go incognito instead.	
-DRN_DSC_LC_LOVEPOINTS		If you don't feel like gradually building a relationship with someone through conversation and natural chemistry, this drink is a great substitute!	
-DRN_DSC_LO_DOUBLERANDOM		This drink will make EVERYONE gain double stats when they visit locations, but the stat that is doubled is randomized. You get what you pay for!	
-DRN_DSC_LO_DOUBLESPECIFIC		These babies will make you drunk-walk all over a chosen location until you become an expert of it. Anytime someone visits that place from hereon out, they might get double stats!	
-DRN_DSC_LO_DOUBLESPECIFIC_SAFE		These babies will make you walk in circles all over a chosen location until you become an expert of it. Anytime someone visits that place from hereon out, they might get double stats!	
-DRN_DSC_LO_EXP		This drink rewards loyalty. The more times anyone visits a location in a row, the more stats they gain there!	
-DRN_DSC_LO_EXTRAPOINT		It's literally Manhattan in drink form. Drinking it will give you +1 to stat gains when you visit locations!	
-DRN_DSC_LO_LOSE		The Bloody Mary is a bloody curse! It'll make everyone lose stats when they visit locations.	
-DRN_DSC_MO_DISCOUNTSTATS		What a deal! This drink will make sure you receive EVERYTHING at a discount.	
-DRN_DSC_MO_DOUBLESTATS		A drink that disrupts the very fabric of the cosmos. If you're reckless enough to drink it, it'll double ALL stat effects you receive from hereon out.	
-DRN_DSC_MO_OUTCOMEINVERSE		Ghosts are hella chaotic, and a drink made of ghosts is no different! Drinking this will invert ALL stat effects you receive from your adventures.	
-DRN_DSC_MO_OUTCOMESAMESTAT		It's a cursed casket some idiot put a straw in. Drinking it will force you to choose one stat, and only that stat will be gained or lost as a result of your wacky misadventures.	
-DRN_DSC_MO_STATSTOEVERYONE		Drinking this with your friends will make ALL stat effects affect EVERYONE. Teamwork makes the dream work!	
-DRN_DSC_NA_ALL		This chill drink will give everyone a cool new nickname. Nice!	
-DRN_DSC_NA_OTHERS1		A spicy, naughty drink that'll give all of your friends bad, silly nicknames. You'd better wash your mouth out with soap after drinking this!	
-DRN_DSC_NA_SELF1		Seriously? No one has ever actually drunk this thing before. You're sure to get a reputation if you even try...	
-DRN_DSC_NA_SELF2		It's a drink so mysterious that nobody even knows its real name. By drinking it, I guess the same will become true of you...	
-DRN_DSC_NA_SELF3		It's literally a cup of bees. If you're dumb enough to drink it, you might be worthy of a brand-new nickname just for you.	
-DRN_DSC_SC_ALLDOWNBIG		The name says it all. Don't drink this unless you wanna lose a LOT of stats.	
-DRN_DSC_SC_ALLDOWNSMALL		Genuine toilet wine brewed by Polly Geist herself. I wouldn't drink it, but hey, I'm not you.	
-DRN_DSC_SC_ALLDOWNSMALL_SAFE		Genuine toilet juice made by Polly Geist herself. I wouldn't drink it, but hey, I'm not you.	
-DRN_DSC_SC_ALLDOWNVERYSMALL		OW, YOUR BONES.	
-DRN_DSC_SC_ALLUPBIG		Drinking this will raise all of your stats. And it looks like ice cream! Yum!	
-DRN_DSC_SC_ALLUPSMALL		Normally tequila makes you make bad decisions, but this one raises all of your stats, so I guess it's fine!	
-DRN_DSC_SC_ALLUPSMALL_SAFE		Normally the full moon makes you make bad decisions, but this one raises all of your stats, so I guess it's fine!	
-DRN_DSC_SC_BOLDNESS		If you can't overcome your fears, why not drink them? Sounds like a bold plan to me!	
-DRN_DSC_SC_CHARM		It's a delicious Mediterranean cocktail with a lot of charm.	
-DRN_DSC_SC_CREATIVITY		These shots will expand your imagination and creativity for miles! Eating the unicorn is optional.	
-DRN_DSC_SC_FUN		A fresh and sexy beverage. Drink this and get ready for a fun time.	
-DRN_DSC_SC_SMARTS		Drink a brain to get smart. Sometimes the simplest solution really is the best.	
-DRN_DSC_SN_DUMB		A truly unexplainable drink that changes what stats represent your personality. Weird!	
-DRN_DSC_SN_RESOURCES		This drink will change your priorities. Now you'll be much more focused on the important stats in life.	
-DRN_DSC_SN_RPG		Do you want your life to feel even MORE like a wacky, poorly-planned RPG? Then boy do I have the drink for you!	
-DRN_DSC_SP_BEAR		GRRRR ROOOOAAAAR ROAR ROAR!! (Translation: This drink turns you into a bear.")"	
-DRN_DSC_SP_GODMODE		An extremely potent drink that imbues you with UNLIMITED POWER. Do you think you can handle it?	
-DRN_DSC_SP_NOTHING		It's just whiskey.	
-DRN_DSC_SP_NOTHING_SAFE		It's just apple juice.	
-DRN_DSC_VI_ALLBRIANS		A whimsical cereal that changes anyone who eats it into the same tired zombie. Braaaaains.	
-DRN_DSC_VI_PAINTINGS		This drink will enhance the natural beauty of the world around you. Why live in reality when you can live in a Rembrandt, right?	
+DRN_DSC_AU_CHIPTUNE	Можешь сколько угодно кринжевать с названия, но если выпьешь это, музыка в твоей голове станет куда более геймерской.	Cringe at the name all you want; but if you drink this, the music in your head will be way more gamer-ish.	
+DRN_DSC_AU_GREGORIAN	Плюсы: этот напиток принесёт тебе духовное просветление. Минусы: он навсегда наполнит твою голову звуками григорианского пения. Упс!	Pros: this drink will bring you spiritual enlightenment. Cons: it will fill your head with the sounds of Gregorian chanting forever. Sorry!	
+DRN_DSC_AU_LOFI	Если тебе нужно расслабиться и хочется, чтобы музыка в твоей голове этому соответствовала, подумай о том, чтобы выпить этот чилл(хоп)-напиток	If you need to relax and want the music in your head to reflect that, consider drinking this chill(hop) beverage.	
+DRN_DSC_DI_ABSORBSTAT	Это демонический кровный договор, который можно выпить! Поделись им с другом, и каждый из вас поглотит сильнейшую характеристику другого.	It's a demonic blood pact you can drink! Share it with a friend, and you'll each absorb the other's strongest stat.	
+DRN_DSC_DI_AVERAGESELF	Напиток для тех, кто хочет быть как все. Усредняет все ваши характеристики.	A drink for the aspiring Joe Schmoe. It'll average all of your stats.	
+DRN_DSC_DI_AVERAGESTATALL	Напиток для компании друзей! Выберите одну характеристику, и её значение усреднится между всеми участниками — к лучшему или к худшему.	A drink to be shared with friends! You choose one stat, and that stat will be averaged amongst everyone, for better or worse.	
+DRN_DSC_DI_DRAINAVERAGE	Когда вы это выпьете, волшебный комар внутри высосет вашу самую высокую характеристику и распределит её между всеми остальными. Круто?..	When you drink this, the magic mosquito inside will drain your highest stat and redistribute it amongst all your other stats. Cool...?	
+DRN_DSC_DI_DRAINFROMALL	Выпив это, вы получите переливание крови ваших друзей прямо в вены и поглотите понемногу от каждой характеристики каждого из них!	Upon drinking this, some of your friends' blood will be transfused into your veins, and you'll absorb a bit of each stat from everyone!	
+DRN_DSC_DI_EVERYONEPLUSONE	Когда вы с друзьями сделаете по глотку этого волшебного варева, сила луны слегка повысит все ваши характеристики! АВУУУУ!!!	When you and your friends each take a sip of this magic brew, all of your stats will raise just a bit, using the power of the moon! AWOOOO!!!	
+DRN_DSC_DI_EXALLOTHER	Выпив это, ты станешь настолько чертовски величественным, что сможешь приказать двум своим друзьям поменяться характеристиками! ДА ЗДРАВСТВУЕШЬ ТЫ!	Drinking this will make you so damn royal that you can command two of your friends to swap stats! ALL HAIL YOU!	
+DRN_DSC_DI_EXALLPLAYERS	Легендарный напиток для компании друзей. Когда он закончит с вами, вы можете обнаружить, что все ваши характеристики поменялись местами с показателями приятелей!	A legendary drink to be shared with friends. After it's had its way with you, you might find that all of your stats have been swapped with your pals'!	
+DRN_DSC_DI_EXALLSELF	Похоже, вот что бывает, когда Хуану становится скучно. Это перегнанное в напиток заклинание, которое поменяет все ваши характеристики местами с показателями друга.	Apparently this is what happens when Juan gets bored. It's a distilled spell that'll swap all of your stats with a friend's.	
+DRN_DSC_DI_EXONEOTHER	Выпейте этих призраков и сосредоточьтесь на одной характеристике, затем сблюйте их на двоих своих друзей — и они обменяются этим показателем. Иногда магия бывает мерзкой!	Drink these ghosts and focus on one stat, then puke the ghosts up on two of your friends, and that stat will be exchanged between them. Sometimes magic is gross!	
+DRN_DSC_DI_EXONESELF	Разделите этот напиток с другом! Он поменяет местами одну выбранную вами характеристику с его показателем. Это может пойти вам на пользу или во вред, но в этом и заключается магия дружбы!	Share this drink with a friend! It'll swap one stat of your choice with theirs. That could be good or bad for you, but that's the magic of friendship!	
+DRN_DSC_DI_OTHERPLUSTWO	Щедрый напиток, который можно подарить другу. Как заботливо с вашей стороны!	A generous beverage to be gifted to a friend. How thoughtful of you!	
+DRN_DSC_DI_SWAPALLSELF	Не позволяйте названию себя обмануть: это просто куча волшебных жуков, которых Хуан засунул в стакан. Если их выпить, они перетряхнут все ваши характеристики и изменят их случайным образом!	Don't let the name fool you; it's just a bunch of magic bugs Juan put in a cup. Drinking them will shake up all of your stats and change them randomly!	
+DRN_DSC_DI_SWAPOTHER	НЕ ПЕЙТЕ ЭТО, ОНО ВЗОРВЁТСЯ И СЛУЧАЙНЫМ ОБРАЗОМ ИЗМЕНИТ ВСЕ ВАШИ ХАРАКТЕРИСТИКИ! Гораздо безопаснее (и веселее) швырнуть это в друзей!	DON'T DRINK THIS, IT'LL EXPLODE AND CHANGE ALL OF YOUR STATS RANDOMLY! It's much safer (and more fun) to throw this at your friends!	
+DRN_DSC_DI_SWAPTWOSELF	Этот напиток точно встряхнёт ваши мозги, а заодно поменяет местами две ваши характеристики!	This drink is sure to shake up your brain, and also swap two of your stats!	
+DRN_DSC_DP_APPLIANCE	ВНИМАНИЕ: Этот напиток может превратить всех ваших друзей в бытовую технику.	WARNING: This drink may turn all of your friends into appliances.	
+DRN_DSC_DP_BATNISS	Это не тот коктейль, который стоит пить. Лучше попробуй бросить его в кого-нибудь.	It's not the sort of cocktail you drink. You should try throwing it at someone instead.	
+DRN_DSC_DP_DMITRI	Имей в виду, этот напиток привлечет вампиров В ОКРУГЕ.	Be advised, this drink will attract vampires EVERYWHERE.	
+DRN_DSC_DP_HEX	Итак, вам хочется подхватить проклятие, но лень злить ведьму по старинке? Просто выпейте этот особый напиток!	So, you wanna get cursed but you're too lazy to piss off a witch the old fashioned way? Just drink this special drink!	
+DRN_DSC_DP_JERRY	Всякий, кто выпьет это, ОБРЕЧЕН НА СМЕРТЬ... а всем свидетелям этой гибели, скорее всего, предстоит распутывать крайне нелепое убийство.	Whoever drinks this is DOOMED TO DIE... and anyone who witnesses said death is likely to have a wacky murder investigation on their hands.	
+DRN_DSC_DP_LOVE	Это джинн, которого Хуан запер во фляге. Загадывайте желания ответственно!	It's a genie that Juan trapped in a flask. Remember to wish responsibly!	
+DRN_DSC_DP_MORTY	На самом деле это просто кружка молока минотавра, зачарованного заклинанием, которое сблизит вас с минотаврами. А еще оно вас знатно разнесет, если у вас непереносимость лактозы.	This is actually just a cup of minotaur milk enchanted with a spell that will bring you closer to minotaurs. It'll also fuck you up if you're lactose intolerant.	
+DRN_DSC_DP_PIZZA	Это пицца? Это напиток? Почему бы не и то, и другое?	Is it pizza? Is it a drink? Why not both?	
+DRN_DSC_DP_ROBOTGRIMDP	Выдержанная эссенция самой мрачной из возможных временных линий. Не пейте это, если любите счастливые концовки.	The distilled essence of the darkest timeline imaginable. Don't drink it if you like happy endings.	
+DRN_DSC_IN_ALL	Ага, это самый настоящий шторм, который Хуан превратил в напиток. Если выпьете его, перестанете видеть свои характеристики. Захватите зонтик.	Yup, it's an actual storm that Juan made into a drink. If you drink it, you'll lose the ability to see your stats. Get an umbrella.	
+DRN_DSC_IN_SELF	Это волшебная лыжная маска, позволяющая любому оставаться инкогнито. Пожалуй, если ее выпить, инкогнито уйдут ваши внутренние характеристики.	It's a magic ski mask that lets anyone go incognito. I guess drinking it means your inner stats will go incognito instead.	
+DRN_DSC_LC_LOVEPOINTS	Если вам лень постепенно выстраивать с кем-то отношения через разговоры и естественную химию, этот напиток станет отличной заменой!	If you don't feel like gradually building a relationship with someone through conversation and natural chemistry, this drink is a great substitute!	
+DRN_DSC_LO_DOUBLERANDOM	Этот напиток заставит ВСЕХ получать вдвое больше характеристик при посещении локаций, но удваиваться будет случайная характеристика. Какая цена — такое и качество!	This drink will make EVERYONE gain double stats when they visit locations, but the stat that is doubled is randomized. You get what you pay for!	
+DRN_DSC_LO_DOUBLESPECIFIC	Эти крошки заставят вас пьяной походкой исходить выбранную локацию вдоль и поперек, пока вы не станете в ней настоящим экспертом. Впредь любой, кто посетит это место, сможет получить вдвое больше характеристик!	These babies will make you drunk-walk all over a chosen location until you become an expert of it. Anytime someone visits that place from hereon out, they might get double stats!	
+DRN_DSC_LO_DOUBLESPECIFIC_SAFE	Эти крошки заставят вас наматывать круги по выбранной локации, пока вы не станете в ней настоящим экспертом. Впредь любой, кто посетит это место, сможет получить вдвое больше характеристик!	These babies will make you walk in circles all over a chosen location until you become an expert of it. Anytime someone visits that place from hereon out, they might get double stats!	
+DRN_DSC_LO_EXP	Этот напиток вознаграждает за постоянство. Чем больше раз подряд кто-либо посещает локацию, тем больше характеристик он там получает!	This drink rewards loyalty. The more times anyone visits a location in a row, the more stats they gain there!	
+DRN_DSC_LO_EXTRAPOINT	Это буквально Манхэттен в виде напитка. Выпив его, вы будете получать +1 к приросту характеристик при посещении локаций!	It's literally Manhattan in drink form. Drinking it will give you +1 to stat gains when you visit locations!	
+DRN_DSC_LO_LOSE	«Кровавая Мэри» — это кровавое проклятие! Из-за неё все будут терять характеристики при посещении локаций.	The Bloody Mary is a bloody curse! It'll make everyone lose stats when they visit locations.	
+DRN_DSC_MO_DISCOUNTSTATS	Вот это предложение! С этим напитком ты будешь получать ВСЁ со скидкой.	What a deal! This drink will make sure you receive EVERYTHING at a discount.	
+DRN_DSC_MO_DOUBLESTATS	Напиток, разрывающий саму ткань космоса. Если хватит безрассудства его выпить, он будет удваивать ВСЕ эффекты характеристик, которые ты будешь получать с этого момента.	A drink that disrupts the very fabric of the cosmos. If you're reckless enough to drink it, it'll double ALL stat effects you receive from hereon out.	
+DRN_DSC_MO_OUTCOMEINVERSE	Призраки жутко хаотичны, и напиток из них ничуть не лучше! Выпей его, и он инвертирует ВСЕ эффекты характеристик, которые ты получишь в своих приключениях.	Ghosts are hella chaotic, and a drink made of ghosts is no different! Drinking this will invert ALL stat effects you receive from your adventures.	
+DRN_DSC_MO_OUTCOMESAMESTAT	Это проклятый гроб, в который какой-то идиот воткнул трубочку. Выпив из него, ты будешь вынужден выбрать одну характеристику — и в результате твоих безумных злоключений будет расти или падать только она.	It's a cursed casket some idiot put a straw in. Drinking it will force you to choose one stat, and only that stat will be gained or lost as a result of your wacky misadventures.	
+DRN_DSC_MO_STATSTOEVERYONE	Если выпить его с друзьями, ВСЕ эффекты характеристик начнут действовать на ВСЕХ. Вместе мы — сила!	Drinking this with your friends will make ALL stat effects affect EVERYONE. Teamwork makes the dream work!	
+DRN_DSC_NA_ALL	Этот освежающий напиток подарит каждому новое крутое прозвище. Круто!	This chill drink will give everyone a cool new nickname. Nice!	
+DRN_DSC_NA_OTHERS1	Острый, дерзкий напиток, который наградит всех ваших друзей глупыми и обидными прозвищами. После такого вам точно захочется помыть рот с мылом!	A spicy, naughty drink that'll give all of your friends bad, silly nicknames. You'd better wash your mouth out with soap after drinking this!	
+DRN_DSC_NA_SELF1	Серьёзно? Эту дрянь ещё никто и никогда не пил. Если хотя бы попробуете, дурная слава вам обеспечена...	Seriously? No one has ever actually drunk this thing before. You're sure to get a reputation if you even try...	
+DRN_DSC_NA_SELF2	Настолько загадочный напиток, что никто даже не знает его настоящего названия. Подозреваю, если его выпить, с вами случится то же самое...	It's a drink so mysterious that nobody even knows its real name. By drinking it, I guess the same will become true of you...	
+DRN_DSC_NA_SELF3	Это буквально стакан пчёл. Если у вас хватит тупости это выпить, возможно, вы заслужите совершенно новое прозвище лично для себя.	It's literally a cup of bees. If you're dumb enough to drink it, you might be worthy of a brand-new nickname just for you.	
+DRN_DSC_SC_ALLDOWNBIG	Название говорит само за себя. Не пейте это, если только не хотите потерять КУЧУ характеристик.	The name says it all. Don't drink this unless you wanna lose a LOT of stats.	
+DRN_DSC_SC_ALLDOWNSMALL	Настоящее туалетное вино, сваренное самой Полли Гейст. Я бы это пить не стал, но эй — я же не ты.	Genuine toilet wine brewed by Polly Geist herself. I wouldn't drink it, but hey, I'm not you.	
+DRN_DSC_SC_ALLDOWNSMALL_SAFE	Настоящий туалетный сок, сделанный самой Полли Гейст. Я бы это пить не стал, но эй — я же не вы.	Genuine toilet juice made by Polly Geist herself. I wouldn't drink it, but hey, I'm not you.	
+DRN_DSC_SC_ALLDOWNVERYSMALL	АЙ, ТВОИ КОСТИ.	OW, YOUR BONES.	
+DRN_DSC_SC_ALLUPBIG	Этот напиток повысит все твои характеристики. А ещё он выглядит как мороженое! Ням!	Drinking this will raise all of your stats. And it looks like ice cream! Yum!	
+DRN_DSC_SC_ALLUPSMALL	Обычно текила толкает на необдуманные поступки, но эта повышает все твои характеристики, так что, пожалуй, сойдёт!	Normally tequila makes you make bad decisions, but this one raises all of your stats, so I guess it's fine!	
+DRN_DSC_SC_ALLUPSMALL_SAFE	Обычно полнолуние толкает на необдуманные поступки, но этот напиток повышает все твои характеристики, так что, пожалуй, сойдёт!	Normally the full moon makes you make bad decisions, but this one raises all of your stats, so I guess it's fine!	
+DRN_DSC_SC_BOLDNESS	Если не можешь побороть свои страхи, почему бы их не выпить? По-моему, звучит как весьма смелый план!	If you can't overcome your fears, why not drink them? Sounds like a bold plan to me!	
+DRN_DSC_SC_CHARM	Восхитительный средиземноморский коктейль с огромным запасом обаяния.	It's a delicious Mediterranean cocktail with a lot of charm.	
+DRN_DSC_SC_CREATIVITY	Эти шоты расширят твоё воображение и находчивость до бесконечности! Съедать единорога необязательно.	These shots will expand your imagination and creativity for miles! Eating the unicorn is optional.	
+DRN_DSC_SC_FUN	Свежий и сексуальный напиток. Выпей его и настройся на задорное времяпрепровождение.	A fresh and sexy beverage. Drink this and get ready for a fun time.	
+DRN_DSC_SC_SMARTS	Выпей мозг, чтобы поумнеть. Иногда самое простое решение действительно оказывается лучшим.	Drink a brain to get smart. Sometimes the simplest solution really is the best.	
+DRN_DSC_SN_DUMB	Поистине необъяснимый напиток, который меняет то, какие характеристики определяют твою личность. Странно!	A truly unexplainable drink that changes what stats represent your personality. Weird!	
+DRN_DSC_SN_RESOURCES	Этот напиток расставит твои приоритеты по местам. Теперь ты сосредоточишься на по-настоящему важных характеристиках в жизни.	This drink will change your priorities. Now you'll be much more focused on the important stats in life.	
+DRN_DSC_SN_RPG	Хочешь, чтобы твоя жизнь ЕЩЁ сильнее напоминала безумную, кое-как скроенную RPG? Тогда, дружище, у меня есть кое-что специально для тебя!	Do you want your life to feel even MORE like a wacky, poorly-planned RPG? Then boy do I have the drink for you!	
+DRN_DSC_SP_BEAR	ГРРРР РРРРРРРРР РРР РРР!! (Перевод: "Этот напиток превращает тебя в медведя".)	GRRRR ROOOOAAAAR ROAR ROAR!! (Translation: This drink turns you into a bear.")"	
+DRN_DSC_SP_GODMODE	Невероятно крепкий напиток, наделяющий БЕЗГРАНИЧНОЙ МОЩЬЮ. Думаешь, потянешь?	An extremely potent drink that imbues you with UNLIMITED POWER. Do you think you can handle it?	
+DRN_DSC_SP_NOTHING	Это просто виски.	It's just whiskey.	
+DRN_DSC_SP_NOTHING_SAFE	Это просто яблочный сок.	It's just apple juice.	
+DRN_DSC_VI_ALLBRIANS	Причудливые хлопья, которые превращают любого, кто их съест, в одного и того же уставшего зомби. Мозгиии... то есть Брайаааан...	A whimsical cereal that changes anyone who eats it into the same tired zombie. Braaaaains.	
+DRN_DSC_VI_PAINTINGS	Этот напиток усилит естественную красоту окружающего мира. Зачем жить в реальности, если можно жить на картине Рембрандта, верно?	This drink will enhance the natural beauty of the world around you. Why live in reality when you can live in a Rembrandt, right?	
 #Tab titles			
 GLR_BCK	Назад	Back	
 GLR_TTL_END	Концовки	Endings	
@@ -1190,14 +1190,14 @@ GLR_CHR_CLS	Закрыть	Close
 GLR_CHR_FLL	Полноэкранный режим	Fullscreen	
 			
 #Special stuff list			
-GLR_SPC_TTL		Special stuff	
+GLR_SPC_TTL	Особые вещи	Special stuff	
 			
 #Events list			
 GLR_EVT_TTL	Чек-лист выполнения событий	Event completion checklist	
-GLR_EVT_SC1		Success 1	
-GLR_EVT_SC2		Success 2	
-GLR_EVT_FL1		Failure 1	
-GLR_EVT_FL2		Failure 2	
+GLR_EVT_SC1	Успех 1	Success 1	
+GLR_EVT_SC2	Успех 2	Success 2	
+GLR_EVT_FL1	Неудача 1	Failure 1	
+GLR_EVT_FL2	Неудача 2	Failure 2	
 			
 #Stats			
 GLR_GST_TTL	Статистика игры	Game stats	
@@ -1251,7 +1251,7 @@ SPST_MILOFRIEND		Friendship That Never Dies
 SPST_JELLYSCOTTBG		A Delicious Hat	
 SPST_TURNINTOABEAR		Your Secret Identity	
 SPST_DAHLIAEPICFINAL		DINE IN HELL!	
-SPST_LOFI		Let's Chill	
+SPST_LOFI	Давай почиллим	Let's Chill	
 SPST_MONKS		A Divine Intervention	
 SPST_MALLCLIENT		Just Another Customer	
 SPST_WRONGBABY		Your Parents Fucked Up	
@@ -1419,7 +1419,7 @@ GLR_CFD_SPST_MILOFRIEND		I guess friendship really IS magic if it lets you cheat
 GLR_CFD_SPST_JELLYSCOTTBG		If you can't grow your own jelly beard and hat, store-bought is fine	
 GLR_CFD_SPST_TURNINTOABEAR		IT WAS YOU ALL ALONG!	
 GLR_CFD_SPST_DAHLIAEPICFINAL		Don't fuck with Damien and Dahlia unless you want a knuckle sandwich.	
-GLR_CFD_SPST_LOFI		The perfect ambiance for relaxing, chilling, and hitting on your friends.	
+GLR_CFD_SPST_LOFI	Идеальная атмосфера для отдыха, расслабления и подкатов к друзьям.	The perfect ambiance for relaxing, chilling, and hitting on your friends.	
 GLR_CFD_SPST_MONKS		Maybe achieving enlightenment wasn't worth it.	
 GLR_CFD_SPST_MALLCLIENT		Who needs individuality when you can have overpriced jeans and soft pretzels?	
 GLR_CFD_SPST_WRONGBABY		Damn, what a way to find out your whole life is a lie, huh?	

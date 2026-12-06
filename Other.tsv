@@ -164,7 +164,7 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	narrator		drinksintro2_choice_PRE_1	Нет вечеринки круче, чем в лагере «Жуть», ведь вечеринка в лагере «Жуть» не подчиняется законам физики и непрерывности повествования, а потому НЕ КОНЧАЕТСЯ.	Ain't no party like a Camp Spooky party cuz a Camp Spooky party isn't bound by the laws of physics or continuity and therefore DON'T STOP.	
+	narrator		drinksintro2_choice_PRE_1	Нет вечеринки круче, чем в «Жутком лагере», ведь вечеринка в «Жутком лагере» не подчиняется законам физики и непрерывности повествования, а потому НЕ КОНЧАЕТСЯ.	Ain't no party like a Camp Spooky party cuz a Camp Spooky party isn't bound by the laws of physics or continuity and therefore DON'T STOP.	
 	narrator		drinksintro2_choice_PRE_2	А еще тут бесплатная выпивка!	Also, the drinks are free!	
 	bartender	default	drinksintro2_choice_PRE_3	С возвращением, друзья! Пришли за очередной порцией бесплатной выпивки? Налетайте!	Welcome back, friends! Here for another free drink? Have at it!	
 						
@@ -297,324 +297,324 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_dp_appliance_PRE_1		This answers the eternal question: who blends the blender?	
-	bartender	confused	drinkeffect_dp_appliance_PRE_2		It may also turn some people into appliances because... magic.	
-	bartender	roll	drinkeffect_dp_appliance_PRE_3		Maybe you should've read the manual before drinking it! Too late now, tho!	
+	bartender	hello	drinkeffect_dp_appliance_PRE_1	Это отвечает на извечный вопрос: кто взбивает сам блендер?	This answers the eternal question: who blends the blender?	
+	bartender	confused	drinkeffect_dp_appliance_PRE_2	А еще это может превратить кое-кого в бытовую технику, потому что... магия.	It may also turn some people into appliances because... magic.	
+	bartender	roll	drinkeffect_dp_appliance_PRE_3	Пожалуй, стоило прочитать инструкцию перед тем, как это пить! Впрочем, теперь уже поздно!	Maybe you should've read the manual before drinking it! Too late now, tho!	
 						
 >>>	drinkeffect_dp_batniss					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_dp_batniss_PRE_1		This is... not the kind of cocktail you want to drink.	
-	bartender	default	drinkeffect_dp_batniss_PRE_2		Better keep it in case you need to start a revolution. You never know!	
+	bartender	confused	drinkeffect_dp_batniss_PRE_1	Это... не совсем тот коктейль, который тебе захочется выпить.	This is... not the kind of cocktail you want to drink.	
+	bartender	default	drinkeffect_dp_batniss_PRE_2	Прибереги его на случай, если вдруг понадобится устроить революцию. Кто знает!	Better keep it in case you need to start a revolution. You never know!	
 						
 >>>	drinkeffect_dp_dmitri					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_dp_dmitri_PRE_1		Ah, the Sacred Blood. Don't ask where I got it.	
-	bartender	roll	drinkeffect_dp_dmitri_PRE_2		One thing is clear: this will attract all vampires EVERYWHERE.	
-	bartender	default	drinkeffect_dp_dmitri_PRE_3		So, cover your neck and get ready for a fun, vampiric adventure.	
+	bartender	hello	drinkeffect_dp_dmitri_PRE_1	А, «Священная кровь». Не спрашивай, где я ее достал.	Ah, the Sacred Blood. Don't ask where I got it.	
+	bartender	roll	drinkeffect_dp_dmitri_PRE_2	Ясно одно: это привлечет всех вампиров В ОКРУГЕ.	One thing is clear: this will attract all vampires EVERYWHERE.	
+	bartender	default	drinkeffect_dp_dmitri_PRE_3	Так что прикрывай шею и готовься к веселому вампирскому приключению.	So, cover your neck and get ready for a fun, vampiric adventure.	
 						
 >>>	drinkeffect_dp_hex					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_dp_hex_PRE_1		Ah, you wanna put some curse in your mouth, huh?	
-	bartender	default	drinkeffect_dp_hex_PRE_2		Well... give it some time, and maybe your wishes will come true.	
+	bartender	hello	drinkeffect_dp_hex_PRE_1	А, так ты хочешь хлебнуть немного проклятия, да?	Ah, you wanna put some curse in your mouth, huh?	
+	bartender	default	drinkeffect_dp_hex_PRE_2	Что ж... дай ему немного времени, и, возможно, твои желания сбудутся.	Well... give it some time, and maybe your wishes will come true.	
 						
 >>>	drinkeffect_dp_jerry					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_dp_jerry_PRE_1		The bottle of Doom Perignon?!	
-	bartender	confused	drinkeffect_dp_jerry_PRE_2		DON'T YOU DARE OPEN IT! WHOEVER DRINKS FROM IT WILL BE DOOMED!	
-	narrator		drinkeffect_dp_jerry_PRE_3		You don't. You keep it though... what could go wrong?	
+	bartender	confused	drinkeffect_dp_jerry_PRE_1	Бутылка «Рок Периньон»?!	The bottle of Doom Perignon?!	
+	bartender	confused	drinkeffect_dp_jerry_PRE_2	НЕ СМЕЙ ЕЕ ОТКРЫВАТЬ! ВСЯКИЙ, КТО ОТОПЬЕТ ИЗ НЕЕ, БУДЕТ ОБРЕЧЕН!	DON'T YOU DARE OPEN IT! WHOEVER DRINKS FROM IT WILL BE DOOMED!	
+	narrator		drinkeffect_dp_jerry_PRE_3	Ты не стал%PRN__а_и% пить. Но бутылку все же приберег%PRN__ла_ли%... что вообще может пойти не так?	You don't. You keep it though... what could go wrong?	
 						
 >>>	drinkeffect_dp_morty					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_dp_morty_PRE_1		Ah, THE BEST!	
-	bartender	lick	drinkeffect_dp_morty_PRE_2		It's actually a bit of a misnomer. It is not the best drink. It's just some minotaur milk with a spell on it.	
-	bartender	default	drinkeffect_dp_morty_PRE_3		It will draw you closer to minotaurs. And it'll give you gas if you're lactose intolerant.	
+	bartender	hello	drinkeffect_dp_morty_PRE_1	А, «САМЫЙ ЛУЧШИЙ»!	Ah, THE BEST!	
+	bartender	lick	drinkeffect_dp_morty_PRE_2	Вообще-то, название не совсем точное. Это не самый лучший напиток. Просто молоко минотавра, на которое наложили заклинание.	It's actually a bit of a misnomer. It is not the best drink. It's just some minotaur milk with a spell on it.	
+	bartender	default	drinkeffect_dp_morty_PRE_3	Оно сблизит тебя с минотаврами. И вызовет газы, если у тебя непереносимость лактозы.	It will draw you closer to minotaurs. And it'll give you gas if you're lactose intolerant.	
 						
 >>>	drinkeffect_dp_pizza					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	roll	drinkeffect_dp_pizza_PRE_1		Why can't pizza be a drink?	
-	bartender	default	drinkeffect_dp_pizza_PRE_2		Well, it can!	
-	bartender	hello	drinkeffect_dp_pizza_PRE_3		But beware: once you drink this pizza, you'll want nothing but pizza FOREVER... or at least the next couple days.	
+	bartender	roll	drinkeffect_dp_pizza_PRE_1	Почему пицца не может быть напитком?	Why can't pizza be a drink?	
+	bartender	default	drinkeffect_dp_pizza_PRE_2	Что ж, очень даже может!	Well, it can!	
+	bartender	hello	drinkeffect_dp_pizza_PRE_3	Но берегись: стоит тебе выпить эту пиццу, и ты не захочешь ничего, кроме пиццы, НАВСЕГДА... или хотя бы на ближайшие пару дней.	But beware: once you drink this pizza, you'll want nothing but pizza FOREVER... or at least the next couple days.	
 						
 >>>	drinkeffect_dp_robotgrimdp					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_dp_robotgrimdp_PRE_1		Are you sure you want to drink that?	
-	bartender	confused	drinkeffect_dp_robotgrimdp_PRE_2		I was just trying to distill the essence of the worst timeline, to experiment with it.	
-	bartender	confused	drinkeffect_dp_robotgrimdp_PRE_3		But ofc you see it, and your first thought is to drink it.	
-	bartender	lick	drinkeffect_dp_robotgrimdp_PRE_4		This looks like a "big yikes" coming your way.	
+	bartender	confused	drinkeffect_dp_robotgrimdp_PRE_1	Ты уверен, что хочешь это выпить?	Are you sure you want to drink that?	
+	bartender	confused	drinkeffect_dp_robotgrimdp_PRE_2	Я всего лишь пытался дистиллировать эссенцию худшей временной линии, чтобы поэкспериментировать с ней.	I was just trying to distill the essence of the worst timeline, to experiment with it.	
+	bartender	confused	drinkeffect_dp_robotgrimdp_PRE_3	Но, конечно же, ты ее видишь, и твоя первая мысль — выпить это.	But ofc you see it, and your first thought is to drink it.	
+	bartender	lick	drinkeffect_dp_robotgrimdp_PRE_4	Похоже, тебя ждет "полный провал".	This looks like a "big yikes" coming your way.	
 						
 >>>	drinkeffect_sp_bear					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_sp_bear_PRE_1		That drink turns you into a bear.	
-	bartender	lick	drinkeffect_sp_bear_PRE_2		But I guess by now you've noticed. Good luck with that!	
+	bartender	confused	drinkeffect_sp_bear_PRE_1	Этот напиток превращает в медведя.	That drink turns you into a bear.	
+	bartender	lick	drinkeffect_sp_bear_PRE_2	Но, полагаю, ты уже и сам заметил. Удачи с этим!	But I guess by now you've noticed. Good luck with that!	
 						
 >>>	drinkeffect_lc_lovepoints					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_lc_lovepoints_PRE_1		Ah, the Love Potion No. 9.	
-	bartender	default	drinkeffect_lc_lovepoints_PRE_2		The right way to get someone to like you more is by being yourself and finding someone with whom you can match.	
-	bartender	roll	drinkeffect_lc_lovepoints_PRE_3		... But the fast way is by drinking this drink.	
+	bartender	hello	drinkeffect_lc_lovepoints_PRE_1	А, «Любовное зелье № 9».	Ah, the Love Potion No. 9.	
+	bartender	default	drinkeffect_lc_lovepoints_PRE_2	Правильный способ понравиться кому-то — быть собой и найти того, кто тебе подходит.	The right way to get someone to like you more is by being yourself and finding someone with whom you can match.	
+	bartender	roll	drinkeffect_lc_lovepoints_PRE_3	...Но быстрый способ — выпить этот напиток.	... But the fast way is by drinking this drink.	
 						
 >>>	drinkeffect_sc_boldness					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sc_boldness_PRE_1		Let's do some Phobia Shots, yeah!	
-	bartender	default	drinkeffect_sc_boldness_PRE_2		You know what they say: if you can't overcome your fears, drink them.	
-	bartender	hello	drinkeffect_sc_boldness_PRE_3		Cheers to you! Doing that is surely BOLD.	
+	bartender	hello	drinkeffect_sc_boldness_PRE_1	Бахнем по шоту «Фобия», а!	Let's do some Phobia Shots, yeah!	
+	bartender	default	drinkeffect_sc_boldness_PRE_2	Знаешь, как говорят: не можешь побороть свои страхи — выпей их.	You know what they say: if you can't overcome your fears, drink them.	
+	bartender	hello	drinkeffect_sc_boldness_PRE_3	За тебя! Это, безусловно, СМЕЛЫЙ поступок.	Cheers to you! Doing that is surely BOLD.	
 						
 >>>	drinkeffect_sc_charm					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sc_charm_PRE_1		Ah, the delicious Sangria. A Mediterranean concoction with a lot of heart.	
-	bartender	default	drinkeffect_sc_charm_PRE_2		If my calculations are correct, it should imbue you with the joie de vivre and the CHARM of the Mediterranean people.	
+	bartender	hello	drinkeffect_sc_charm_PRE_1	Ах, восхитительная «Сангрия». Средиземноморский напиток с большой душой.	Ah, the delicious Sangria. A Mediterranean concoction with a lot of heart.	
+	bartender	default	drinkeffect_sc_charm_PRE_2	Если мои расчёты верны, он наделит тебя joie de vivre и ОБАЯНИЕМ жителей Средиземноморья.	If my calculations are correct, it should imbue you with the joie de vivre and the CHARM of the Mediterranean people.	
 						
 >>>	drinkeffect_sc_creativity					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_sc_creativity_PRE_1		Imagination Shots!	
-	bartender	hello	drinkeffect_sc_creativity_PRE_2		Drinking this will expand your mind. It's pure CREATIVITY.	
-	bartender	lick	drinkeffect_sc_creativity_PRE_3		The smol unicorn is just decorative. But you can eat it if you feel like it.	
+	bartender	default	drinkeffect_sc_creativity_PRE_1	Шоты «Воображение»!	Imagination Shots!	
+	bartender	hello	drinkeffect_sc_creativity_PRE_2	Этот напиток расширит твоё сознание. Это чистая НАХОДЧИВОСТЬ.	Drinking this will expand your mind. It's pure CREATIVITY.	
+	bartender	lick	drinkeffect_sc_creativity_PRE_3	Кроха-единорог тут чисто для красоты. Но можешь его съесть, если захочется.	The smol unicorn is just decorative. But you can eat it if you feel like it.	
 						
 >>>	drinkeffect_sc_fun					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_sc_fun_PRE_1		Ah, a Sex on the Beach.	
-	bartender	hello	drinkeffect_sc_fun_PRE_2		I brought this drink to the next level, as you can see.	
-	bartender	default	drinkeffect_sc_fun_PRE_3		Give it a try. I assure you it'll be a FUN ride.	
+	bartender	default	drinkeffect_sc_fun_PRE_1	А, «Секс на пляже».	Ah, a Sex on the Beach.	
+	bartender	hello	drinkeffect_sc_fun_PRE_2	Как видишь, я вывел этот коктейль на новый уровень.	I brought this drink to the next level, as you can see.	
+	bartender	default	drinkeffect_sc_fun_PRE_3	Попробуй. Уверяю, это будет ЗАДОРНАЯ поездка.	Give it a try. I assure you it'll be a FUN ride.	
 						
 >>>	drinkeffect_sc_smarts					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sc_smarts_PRE_1		So you want to drink a Maaargherita, huh?	
-	bartender	default	drinkeffect_sc_smarts_PRE_2		To think that by drinking a brain you'll absorb its SMARTS is a bit simplistic.	
-	bartender	roll	drinkeffect_sc_smarts_PRE_3		But hey, it's what actually happens. Occam's Razor at its finest.	
+	bartender	hello	drinkeffect_sc_smarts_PRE_1	Значит, хочешь выпить «Мооозгариту», да?	So you want to drink a Maaargherita, huh?	
+	bartender	default	drinkeffect_sc_smarts_PRE_2	Думать, что, выпив мозг, ты впитаешь его СООБРАЗИТЕЛЬНОСТЬ, как-то слишком примитивно.	To think that by drinking a brain you'll absorb its SMARTS is a bit simplistic.	
+	bartender	roll	drinkeffect_sc_smarts_PRE_3	Но эй — именно так это и работает. Бритва Оккама во всей красе.	But hey, it's what actually happens. Occam's Razor at its finest.	
 						
 >>>	drinkeffect_sc_alldownbig					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_sc_alldownbig_PRE_1		... What? That's straight-up Poison. Don't drink it.	
-	bartender	confused	drinkeffect_sc_alldownbig_PRE_2		I said don't drink it!	
-	bartender	confused	drinkeffect_sc_alldownbig_PRE_3		... And you drank it.	
-	bartender	roll	drinkeffect_sc_alldownbig_PRE_4		That'll surely take a toll on your STATS, genius.	
+	bartender	confused	drinkeffect_sc_alldownbig_PRE_1	...Что? Это же тупо яд. Не пей его.	... What? That's straight-up Poison. Don't drink it.	
+	bartender	confused	drinkeffect_sc_alldownbig_PRE_2	Я сказал, не пей!	I said don't drink it!	
+	bartender	confused	drinkeffect_sc_alldownbig_PRE_3	...И ты его выпил.	... And you drank it.	
+	bartender	roll	drinkeffect_sc_alldownbig_PRE_4	Это точно ударит по твоим ХАРАКТЕРИСТИКАМ, гений.	That'll surely take a toll on your STATS, genius.	
 						
 >>>	drinkeffect_sc_alldownsmall					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_sc_alldownsmall_PRE_1		Don't drink the Toilet Wine!	
-	bartender	roll	drinkeffect_sc_alldownsmall_PRE_2		I just have it here because Polly insisted that I offer it, as a marketing stunt.	
-	bartender	lick	drinkeffect_sc_alldownsmall_PRE_3		That shit cannot do anything good...	
+	bartender	confused	drinkeffect_sc_alldownsmall_PRE_1	Не пей «Туалетное вино»!	Don't drink the Toilet Wine!	
+	bartender	roll	drinkeffect_sc_alldownsmall_PRE_2	Я держу его тут только потому, что Полли настояла добавить его в меню в качестве маркетингового хода.	I just have it here because Polly insisted that I offer it, as a marketing stunt.	
+	bartender	lick	drinkeffect_sc_alldownsmall_PRE_3	От этого дерьма точно не жди ничего хорошего...	That shit cannot do anything good...	
 						
 >>>	drinkeffect_sc_allupbig					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sc_allupbig_PRE_1		I've managed to distill the STATS that make us who we are.	
-	bartender	default	drinkeffect_sc_allupbig_PRE_2		The result is this STAT SMOOTHIE.	
-	bartender	default	drinkeffect_sc_allupbig_PRE_3		It is a huge, delicious boost!	
+	bartender	hello	drinkeffect_sc_allupbig_PRE_1	Мне удалось дистиллировать ХАРАКТЕРИСТИКИ, которые делают нас теми, кто мы есть.	I've managed to distill the STATS that make us who we are.	
+	bartender	default	drinkeffect_sc_allupbig_PRE_2	Итог — этот «СМУЗИ ХАРАКТЕРИСТИК».	The result is this STAT SMOOTHIE.	
+	bartender	default	drinkeffect_sc_allupbig_PRE_3	Это огромный и очень вкусный буст!	It is a huge, delicious boost!	
 						
 >>>	drinkeffect_sc_allupsmall					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sc_allupsmall_PRE_1		I called this one Tequila Moonrise.	
-	bartender	default	drinkeffect_sc_allupsmall_PRE_2		What a powerful, invigorating drink.	
-	bartender	default	drinkeffect_sc_allupsmall_PRE_3		I gave it that name because when you drink it, you can feel all your STATS rising.	
+	bartender	hello	drinkeffect_sc_allupsmall_PRE_1	Я назвал его «Текила Мунрайз».	I called this one Tequila Moonrise.	
+	bartender	default	drinkeffect_sc_allupsmall_PRE_2	Какой мощный, бодрящий напиток.	What a powerful, invigorating drink.	
+	bartender	default	drinkeffect_sc_allupsmall_PRE_3	Я дал ему такое имя, потому что, выпив его, чувствуешь, как все твои ХАРАКТЕРИСТИКИ идут в гору.	I gave it that name because when you drink it, you can feel all your STATS rising.	
 						
 >>>	drinkeffect_di_absorbstat					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_absorbstat_PRE_1		The Hot Shot!	
-	bartender	hello	drinkeffect_di_absorbstat_PRE_2		I managed to turn a demonic blood pact into a spicy drink!	
-	bartender	default	drinkeffect_di_absorbstat_PRE_3		You drink this one with a friend, OK?	
-	bartender	default	drinkeffect_di_absorbstat_PRE_4		Each one of you absorbs the strongest STAT of the other one.	
+	bartender	default	drinkeffect_di_absorbstat_PRE_1	«Горячий шот»!	The Hot Shot!	
+	bartender	hello	drinkeffect_di_absorbstat_PRE_2	Мне удалось превратить демонический кровный договор в острый напиток!	I managed to turn a demonic blood pact into a spicy drink!	
+	bartender	default	drinkeffect_di_absorbstat_PRE_3	Выпей его с другом, ладно?	You drink this one with a friend, OK?	
+	bartender	default	drinkeffect_di_absorbstat_PRE_4	Каждый из вас поглотит сильнейшую ХАРАКТЕРИСТИКУ другого.	Each one of you absorbs the strongest STAT of the other one.	
 						
 >>>	drinkeffect_di_averageself					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_averageself_PRE_1		Sometimes, you just want to blend in with the masses.	
-	bartender	lick	drinkeffect_di_averageself_PRE_2		Not me, I love to stand out!	
-	bartender	default	drinkeffect_di_averageself_PRE_3		But in any case, for those moments, I created this... The Average.	
-	bartender	roll	drinkeffect_di_averageself_PRE_4		It'll average all your STATS.	
-	bartender	hello	drinkeffect_di_averageself_PRE_5		Maybe one day being average will be being the new cool. Who knows?	
+	bartender	default	drinkeffect_di_averageself_PRE_1	Иногда хочется просто слиться с толпой.	Sometimes, you just want to blend in with the masses.	
+	bartender	lick	drinkeffect_di_averageself_PRE_2	Но не мне — я обожаю выделяться!	Not me, I love to stand out!	
+	bartender	default	drinkeffect_di_averageself_PRE_3	В любом случае, для таких моментов я и придумал это... Среднепойло	But in any case, for those moments, I created this... The Average.	
+	bartender	roll	drinkeffect_di_averageself_PRE_4	Он усреднит все твои ХАРАКТЕРИСТИКИ.	It'll average all your STATS.	
+	bartender	hello	drinkeffect_di_averageself_PRE_5	Может, однажды быть обычным снова станет круто. Кто знает?	Maybe one day being average will be being the new cool. Who knows?	
 						
 >>>	drinkeffect_di_averagestatall					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_averagestatall_PRE_1		THE EQUALIZER!	
-	bartender	default	drinkeffect_di_averagestatall_PRE_2		This one is not just a drink, but a whole experience!	
-	bartender	hello	drinkeffect_di_averagestatall_PRE_3		Choose a STAT, okay?	
-	bartender	hello	drinkeffect_di_averagestatall_PRE_4		You and all your friends will drink from it... and it will average that STAT for everyone.	
-	bartender	lick	drinkeffect_di_averagestatall_PRE_5		This will be good for some, bad for others. But sometimes you need to take one for the team, right?	
+	bartender	default	drinkeffect_di_averagestatall_PRE_1	«УРАВНИТЕЛЬ»!	THE EQUALIZER!	
+	bartender	default	drinkeffect_di_averagestatall_PRE_2	Это не просто напиток, а целое приключение!	This one is not just a drink, but a whole experience!	
+	bartender	hello	drinkeffect_di_averagestatall_PRE_3	Выбирай ХАРАКТЕРИСТИКУ, ясно?	Choose a STAT, okay?	
+	bartender	hello	drinkeffect_di_averagestatall_PRE_4	Вы с друзьями отопьёте из него... и эта ХАРАКТЕРИСТИКА усреднится для всех.	You and all your friends will drink from it... and it will average that STAT for everyone.	
+	bartender	lick	drinkeffect_di_averagestatall_PRE_5	Кому-то от этого станет лучше, кому-то — хуже. Но иногда ведь приходится пожертвовать собой ради команды, верно?	This will be good for some, bad for others. But sometimes you need to take one for the team, right?	
 						
 >>>	drinkeffect_di_drainaverage					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	lick	drinkeffect_di_drainaverage_PRE_1		A good ol' Moskito.	
-	bartender	default	drinkeffect_di_drainaverage_PRE_2		It's not a drink... just a magic mosquito that will drain your highest STAT.	
-	bartender	default	drinkeffect_di_drainaverage_PRE_3		But when it's finally in your stomach, it'll dissolve and distribute what it absorbed between the rest of your STATS.	
-	bartender	roll	drinkeffect_di_drainaverage_PRE_4		You might feel some tickles in your tummy!	
+	bartender	lick	drinkeffect_di_drainaverage_PRE_1	Старый добрый «Москито».	A good ol' Moskito.	
+	bartender	default	drinkeffect_di_drainaverage_PRE_2	Это даже не напиток... просто волшебный комар, который высосет твою самую высокую ХАРАКТЕРИСТИКУ.	It's not a drink... just a magic mosquito that will drain your highest STAT.	
+	bartender	default	drinkeffect_di_drainaverage_PRE_3	Но оказавшись в желудке, он растворится и распределит всё поглощённое между остальными твоими ХАРАКТЕРИСТИКАМИ.	But when it's finally in your stomach, it'll dissolve and distribute what it absorbed between the rest of your STATS.	
+	bartender	roll	drinkeffect_di_drainaverage_PRE_4	Может слегка пощекотать в животе!	You might feel some tickles in your tummy!	
 						
 >>>	drinkeffect_di_drainfromall					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	lick	drinkeffect_di_drainfromall_PRE_1		AB Blood is not exactly a drink... but an experiment I'm conducting.	
-	bartender	default	drinkeffect_di_drainfromall_PRE_2		I try to take blood from all your friends using magic means. Then I transfuse it to you.	
-	bartender	roll	drinkeffect_di_drainfromall_PRE_3		If the spell works right, you should absorb a bit of EACH STAT from EVERYONE.	
+	bartender	lick	drinkeffect_di_drainfromall_PRE_1	«Кровь четвёртой группы» — это не совсем напиток... скорее эксперимент, который я провожу.	AB Blood is not exactly a drink... but an experiment I'm conducting.	
+	bartender	default	drinkeffect_di_drainfromall_PRE_2	С помощью магии я пытаюсь взять кровь у всех твоих друзей. А затем переливаю её тебе.	I try to take blood from all your friends using magic means. Then I transfuse it to you.	
+	bartender	roll	drinkeffect_di_drainfromall_PRE_3	Если заклинание сработает как надо, ты поглотишь понемногу от КАЖДОЙ ХАРАКТЕРИСТИКИ КАЖДОГО участника.	If the spell works right, you should absorb a bit of EACH STAT from EVERYONE.	
 						
 >>>	drinkeffect_di_everyoneplusone					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_everyoneplusone_PRE_1		The Full Moon is a very powerful beverage.	
-	bartender	hello	drinkeffect_di_everyoneplusone_PRE_2		Not just YOU, but ALL OF YOU need to take sips from it, carefully.	
-	bartender	default	drinkeffect_di_everyoneplusone_PRE_3		It will open your souls to this beautiful full moon we have tonight. And its power will shower ALL YOUR STATS, even if it's JUST A BIT.	
+	bartender	default	drinkeffect_di_everyoneplusone_PRE_1	«Полная луна» — невероятно мощный напиток.	The Full Moon is a very powerful beverage.	
+	bartender	hello	drinkeffect_di_everyoneplusone_PRE_2	Сделать по глотку нужно не только ТЕБЕ, а ВСЕМ ВАМ. И пить следует осторожно.	Not just YOU, but ALL OF YOU need to take sips from it, carefully.	
+	bartender	default	drinkeffect_di_everyoneplusone_PRE_3	Он откроет ваши души этой прекрасной полной луне, что сияет сегодня в небе. И её сила одарит ВСЕ ВАШИ ХАРАКТЕРИСТИКИ, пусть и СОВСЕМ ЧУТЬ-ЧУТЬ.	It will open your souls to this beautiful full moon we have tonight. And its power will shower ALL YOUR STATS, even if it's JUST A BIT.	
 						
 >>>	drinkeffect_di_exallother					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_exallother_PRE_1		Ah, The Royale!	
-	bartender	hello	drinkeffect_di_exallother_PRE_2		This gives you true royal presence.	
-	bartender	hello	drinkeffect_di_exallother_PRE_3		You'll be so commanding that you could even MAKE TWO PEOPLE EXCHANGE THEIR STATS.	
+	bartender	default	drinkeffect_di_exallother_PRE_1	А, «Рояль»!	Ah, The Royale!	
+	bartender	hello	drinkeffect_di_exallother_PRE_2	Он дарует поистине королевский вид.	This gives you true royal presence.	
+	bartender	hello	drinkeffect_di_exallother_PRE_3	Ты станешь настолько властным, что сможешь даже ЗАСТАВИТЬ ДВУХ ЛЮДЕЙ ОБМЕНЯТЬСЯ ХАРАКТЕРИСТИКАМИ.	You'll be so commanding that you could even MAKE TWO PEOPLE EXCHANGE THEIR STATS.	
 						
 >>>	drinkeffect_di_exallplayers					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	roll	drinkeffect_di_exallplayers_PRE_1		This Joe Crow is a legendary piece of magical booze.	
-	bartender	confused	drinkeffect_di_exallplayers_PRE_2		It's a spirit to drink with your friends; but beware, it will rock you to your very core.	
-	bartender	default	drinkeffect_di_exallplayers_PRE_3		When its effect goes away, you'll be so affected that it'll be as if you had changed all your STATS between yourselves.	
-	bartender	lick	drinkeffect_di_exallplayers_PRE_4		It's, to put it lightly, a wild ride.	
+	bartender	roll	drinkeffect_di_exallplayers_PRE_1	Этот «Джо Кроу» — легендарное волшебное пойло.	This Joe Crow is a legendary piece of magical booze.	
+	bartender	confused	drinkeffect_di_exallplayers_PRE_2	Крепкий напиток, который пьют с друзьями, но будьте осторожны: он проберёт вас до самых костей.	It's a spirit to drink with your friends; but beware, it will rock you to your very core.	
+	bartender	default	drinkeffect_di_exallplayers_PRE_3	Когда его действие пройдёт, вас настолько проймет, будто вы поменялись всеми своими ХАРАКТЕРИСТИКАМИ с приятелями.	When its effect goes away, you'll be so affected that it'll be as if you had changed all your STATS between yourselves.	
+	bartender	lick	drinkeffect_di_exallplayers_PRE_4	Мягко говоря, та ещё встряска.	It's, to put it lightly, a wild ride.	
 						
 >>>	drinkeffect_di_exallself					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_exallself_PRE_1		The Spell Shake!	
-	bartender	roll	drinkeffect_di_exallself_PRE_2		I just turned a spell of mine into a beverage, because... well, I guess because I was bored.	
-	bartender	hello	drinkeffect_di_exallself_PRE_3		The spell will change ALL YOUR STATS with the stats of A FRIEND OF YOURS.	
-	bartender	default	drinkeffect_di_exallself_PRE_4		I can only imagine its drink version does exactly the same thing, but it also tastes like passionfruit! That's fun, right?	
+	bartender	default	drinkeffect_di_exallself_PRE_1	«Заклишейк»!	The Spell Shake!	
+	bartender	roll	drinkeffect_di_exallself_PRE_2	Я просто превратил одно из своих заклинаний в напиток, потому что... ну, полагаю, мне было скучно.	I just turned a spell of mine into a beverage, because... well, I guess because I was bored.	
+	bartender	hello	drinkeffect_di_exallself_PRE_3	Это заклинание меняет ВСЕ ВАШИ ХАРАКТЕРИСТИКИ местами с характеристиками ВАШЕГО ДРУГА.	The spell will change ALL YOUR STATS with the stats of A FRIEND OF YOURS.	
+	bartender	default	drinkeffect_di_exallself_PRE_4	Остаётся только догадываться, что его питьевая версия делает ровно то же самое, но вдобавок ко всему на вкус она как маракуйя! Забавно, правда?	I can only imagine its drink version does exactly the same thing, but it also tastes like passionfruit! That's fun, right?	
 						
 >>>	drinkeffect_di_exoneother					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_di_exoneother_PRE_1		Nothing like drinking Spirits. But, like, LITERAL SPIRITS.	
-	bartender	hello	drinkeffect_di_exoneother_PRE_2		Let the spirits inside of you, and then focus on one STAT.	
-	bartender	roll	drinkeffect_di_exoneother_PRE_3		After that, just puke the spirits up onto TWO OF YOUR FRIENDS. They will exchange that STAT.	
-	bartender	confused	drinkeffect_di_exoneother_PRE_4		Magic can be gross sometimes, I guess.	
+	bartender	hello	drinkeffect_di_exoneother_PRE_1	Нет ничего лучше, чем выпить духов. В смысле, БУКВАЛЬНО ДУХОВ.	Nothing like drinking Spirits. But, like, LITERAL SPIRITS.	
+	bartender	hello	drinkeffect_di_exoneother_PRE_2	Впустите духов в себя, а затем сосредоточьтесь на одной ХАРАКТЕРИСТИКЕ.	Let the spirits inside of you, and then focus on one STAT.	
+	bartender	roll	drinkeffect_di_exoneother_PRE_3	После этого просто сблюйте их на ДВОИХ ВАШИХ ДРУЗЕЙ. Они обменяются этой ХАРАКТЕРИСТИКОЙ.	After that, just puke the spirits up onto TWO OF YOUR FRIENDS. They will exchange that STAT.	
+	bartender	confused	drinkeffect_di_exoneother_PRE_4	Полагаю, магия иногда бывает мерзкой.	Magic can be gross sometimes, I guess.	
 						
 >>>	drinkeffect_di_exoneself					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_exoneself_PRE_1		Ah, the Old Chums Champagne! A drink to share with a good friend!	
-	bartender	default	drinkeffect_di_exoneself_PRE_2		Choose a STAT: you and your old chum will SWAP it, learning from each other.	
-	bartender	hello	drinkeffect_di_exoneself_PRE_3		You know: friendship can make you better... or worse.	
+	bartender	default	drinkeffect_di_exoneself_PRE_1	Ах, шампанское «Старые приятели»! Напиток, который стоит разделить с хорошим другом!	Ah, the Old Chums Champagne! A drink to share with a good friend!	
+	bartender	default	drinkeffect_di_exoneself_PRE_2	Выберите ХАРАКТЕРИСТИКУ: вы и ваш старый приятель ОБМЕНЯЕТЕСЬ ею, переняв опыт друг друга.	Choose a STAT: you and your old chum will SWAP it, learning from each other.	
+	bartender	hello	drinkeffect_di_exoneself_PRE_3	Знаете ли, дружба может сделать вас лучше... или хуже.	You know: friendship can make you better... or worse.	
 						
 >>>	drinkeffect_di_otherplustwo					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_di_otherplustwo_PRE_1		The Double Gift! That's so generous of you.	
-	bartender	default	drinkeffect_di_otherplustwo_PRE_2		A beverage designed to be gifted. Choose a friend you'd want to grace with my humble concoction.	
-	bartender	default	drinkeffect_di_otherplustwo_PRE_3		This person will be gifted nicely.	
+	bartender	hello	drinkeffect_di_otherplustwo_PRE_1	«Двойной подарок»! Как же это щедро с вашей стороны.	The Double Gift! That's so generous of you.	
+	bartender	default	drinkeffect_di_otherplustwo_PRE_2	Напиток, созданный для того, чтобы его дарили. Выберите друга, которого хотите осчастливить моим скромным варевом.	A beverage designed to be gifted. Choose a friend you'd want to grace with my humble concoction.	
+	bartender	default	drinkeffect_di_otherplustwo_PRE_3	Этот человек получит славный подарок.	This person will be gifted nicely.	
 						
 						
 >>>	drinkeffect_di_swapallself					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_swapallself_PRE_1		A nutritious Protein Shake!	
-	bartender	roll	drinkeffect_di_swapallself_PRE_2		It's just a bunch of magic bugs I was collecting and keeping in that cup. It wasn't supposed to be for someone to drink them.	
-	bartender	confused	drinkeffect_di_swapallself_PRE_3		But here we are. They will probably swarm inside you and CHANGE ALL OF YOUR STATS RANDOMLY.	
-	bartender	lick	drinkeffect_di_swapallself_PRE_4		That's why it's called a shake. Because they shake up your STATS. Not because it is an actual shake, you genius.	
-	bartender	default	drinkeffect_di_swapallself_PRE_5		I thought it was pretty obvious.	
+	bartender	default	drinkeffect_di_swapallself_PRE_1	Питательный «Белковый шейк»!	A nutritious Protein Shake!	
+	bartender	roll	drinkeffect_di_swapallself_PRE_2	Это просто горсть волшебных жуков, которых я собирал и держал в том стакане. Вообще-то не предполагалось, что их кто-то выпьет.	It's just a bunch of magic bugs I was collecting and keeping in that cup. It wasn't supposed to be for someone to drink them.	
+	bartender	confused	drinkeffect_di_swapallself_PRE_3	Но имеем что имеем. Они, скорее всего, зароятся у вас внутри и СЛУЧАЙНЫМ ОБРАЗОМ ИЗМЕНЯТ ВСЕ ВАШИ ХАРАКТЕРИСТИКИ.	But here we are. They will probably swarm inside you and CHANGE ALL OF YOUR STATS RANDOMLY.	
+	bartender	lick	drinkeffect_di_swapallself_PRE_4	Потому-то он и называется «шейк». Потому что жуки встряхивают ваши ХАРАКТЕРИСТИКИ. А не потому, что это настоящий коктейль, умник.	That's why it's called a shake. Because they shake up your STATS. Not because it is an actual shake, you genius.	
+	bartender	default	drinkeffect_di_swapallself_PRE_5	Я думал, это и так очевидно.	I thought it was pretty obvious.	
 						
 >>>	drinkeffect_di_swapother					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_di_swapother_PRE_1		You idiot! That's not a drink! It's a Sake Bomb!	
-	bartender	confused	drinkeffect_di_swapother_PRE_2		Throw it before it explodes!	
-	narrator		drinkeffect_di_swapother_PRE_3		You do. But being the good samaritan that you are, you throw it at your friends.	
-	narrator		drinkeffect_di_swapother_PRE_4		The explosion is so big it SWAPS ALL YOUR FRIENDS' STATS RANDOMLY.	
+	bartender	confused	drinkeffect_di_swapother_PRE_1	Идиот! Это не напиток! Это «Саке-бомба»!	You idiot! That's not a drink! It's a Sake Bomb!	
+	bartender	confused	drinkeffect_di_swapother_PRE_2	Бросай, пока не рвануло!	Throw it before it explodes!	
+	narrator		drinkeffect_di_swapother_PRE_3	Ты так и делаешь. Но, будучи добрым самаритянином, кидаешь её прямо в своих друзей.	You do. But being the good samaritan that you are, you throw it at your friends.	
+	narrator		drinkeffect_di_swapother_PRE_4	Взрыв оказывается настолько мощным, что СЛУЧАЙНЫМ ОБРАЗОМ МЕНЯЕТ МЕСТАМИ ВСЕ ХАРАКТЕРИСТИКИ ТВОИХ ДРУЗЕЙ.	The explosion is so big it SWAPS ALL YOUR FRIENDS' STATS RANDOMLY.	
 						
 >>>	drinkeffect_di_swaptwoself					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_di_swaptwoself_PRE_1		The Piña Skullada is a concoction that will shake the inside of your own skull.	
-	bartender	hello	drinkeffect_di_swaptwoself_PRE_2		Choose TWO STATS, and see how the kick of this beauty makes THOSE STATS SWAP.	
+	bartender	default	drinkeffect_di_swaptwoself_PRE_1	«Пина Черепада» — это варево, которое как следует встряхнёт всё внутри вашего черепа.	The Piña Skullada is a concoction that will shake the inside of your own skull.	
+	bartender	hello	drinkeffect_di_swaptwoself_PRE_2	Выберите ДВЕ ХАРАКТЕРИСТИКИ и посмотрите, как мощный удар этой красотки заставит ЭТИ ХАРАКТЕРИСТИКИ ПОМЕНЯТЬСЯ МЕСТАМИ.	Choose TWO STATS, and see how the kick of this beauty makes THOSE STATS SWAP.	
 						
 >>>	drinkeffect_mo_discountstats					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_mo_discountstats_PRE_1		Ah, The Bargain.	
-	bartender	default	drinkeffect_mo_discountstats_PRE_2		Thanks to this weird potion I prepared, now you'll receive everything AT A DISCOUNT.	
-	bartender	confused	drinkeffect_mo_discountstats_PRE_3		Not sure if that's a good or a bad thing, really...	
+	bartender	hello	drinkeffect_mo_discountstats_PRE_1	А, «Выгодная сделка».	Ah, The Bargain.	
+	bartender	default	drinkeffect_mo_discountstats_PRE_2	Благодаря этому странному зелью, которое я намешал, теперь ты будешь получать всё СО СКИДКОЙ.	Thanks to this weird potion I prepared, now you'll receive everything AT A DISCOUNT.	
+	bartender	confused	drinkeffect_mo_discountstats_PRE_3	Даже не знаю, хорошо это или плохо, честно говоря...	Not sure if that's a good or a bad thing, really...	
 						
 >>>	drinkeffect_mo_doublestats					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_mo_doublestats_PRE_1		The Cosmopolitan received its name because it disrupts the very core of the cosmos.	
-	bartender	lick	drinkeffect_mo_doublestats_PRE_2		Thanks to it, any STAT EFFECT is now doubled for you... for better or for worse.	
+	bartender	confused	drinkeffect_mo_doublestats_PRE_1	«Космополитен» получил своё название, потому что он сотрясает саму суть мироздания.	The Cosmopolitan received its name because it disrupts the very core of the cosmos.	
+	bartender	lick	drinkeffect_mo_doublestats_PRE_2	Благодаря ему любой ЭФФЕКТ ХАРАКТЕРИСТИК теперь будет для тебя удваиваться… к лучшему или к худшему.	Thanks to it, any STAT EFFECT is now doubled for you... for better or for worse.	
 						
 >>>	drinkeffect_mo_outcomeinverse					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_mo_outcomeinverse_PRE_1		Did you just put my Ectoplasm in a cup and drink it? Are you for real?	
-	bartender	confused	drinkeffect_mo_outcomeinverse_PRE_2		I was analyzing that to understand why some ghosts are so chaotic.	
-	bartender	roll	drinkeffect_mo_outcomeinverse_PRE_3		Who knows how your body will assimilate that degree of chaos? You could very well start getting INVERSE STAT EFFECTS from all the OUTCOMES of your adventures.	
+	bartender	confused	drinkeffect_mo_outcomeinverse_PRE_1	Ты что, серьёзно сейчас налил мою эктоплазму в стакан и выпил? Ты в своём уме?!	Did you just put my Ectoplasm in a cup and drink it? Are you for real?	
+	bartender	confused	drinkeffect_mo_outcomeinverse_PRE_2	Я вообще-то её исследовал, чтобы понять, почему некоторые призраки такие хаотичные.	I was analyzing that to understand why some ghosts are so chaotic.	
+	bartender	roll	drinkeffect_mo_outcomeinverse_PRE_3	Кто знает, как твой организм усвоит столько хаоса? Вполне вероятно, что теперь ты будешь получать ОБРАТНЫЕ ЭФФЕКТЫ ДЛЯ ХАРАКТЕРИСТИК от всех ИСХОДОВ своих приключений.	Who knows how your body will assimilate that degree of chaos? You could very well start getting INVERSE STAT EFFECTS from all the OUTCOMES of your adventures.	
 						
 >>>	drinkeffect_mo_outcomesamestat					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_mo_outcomesamestat_PRE_1		You can't just put a straw in a casket and call it Casket Wine!	
-	bartender	roll	drinkeffect_mo_outcomesamestat_PRE_2		I was studying an ancient curse tied to that casket. And you just drank it.	
-	bartender	confused	drinkeffect_mo_outcomesamestat_PRE_3		According to the experts, the curse "lets you choose a STAT and forces you to only gain and lose that STAT from OUTCOME EFFECTS."	
-	bartender	lick	drinkeffect_mo_outcomesamestat_PRE_4		Good luck with that. I hope you learn not to put a straw in everything and pretend it's a drink, dummy.	
+	bartender	default	drinkeffect_mo_outcomesamestat_PRE_1	Нельзя просто воткнуть трубочку в гроб и назвать это "гробовым вином"!	You can't just put a straw in a casket and call it Casket Wine!	
+	bartender	roll	drinkeffect_mo_outcomesamestat_PRE_2	Я изучал древнее проклятие, связанное с этим гробом. А ты его просто выпил.	I was studying an ancient curse tied to that casket. And you just drank it.	
+	bartender	confused	drinkeffect_mo_outcomesamestat_PRE_3	По словам экспертов, это проклятие "позволяет выбрать ХАРАКТЕРИСТИКУ и заставляет получать или терять только эту ХАРАКТЕРИСТИКУ от ЭФФЕКТОВ ИСХОДОВ".	According to the experts, the curse "lets you choose a STAT and forces you to only gain and lose that STAT from OUTCOME EFFECTS."	
+	bartender	lick	drinkeffect_mo_outcomesamestat_PRE_4	Удачи с этим. Надеюсь, теперь ты усвоишь, что нельзя пихать трубочку во всё подряд и притворяться, что это напиток, балбес.	Good luck with that. I hope you learn not to put a straw in everything and pretend it's a drink, dummy.	
 						
 >>>	drinkeffect_mo_statstoeveryone					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_mo_statstoeveryone_PRE_1		The Community Punch will change your lives forever.	
-	bartender	default	drinkeffect_mo_statstoeveryone_PRE_2		You ALL drink from it, and from now on, any STAT EFFECT will affect EVERYONE.	
-	bartender	lick	drinkeffect_mo_statstoeveryone_PRE_3		It's a community spell that will turn your lives into co-op.	
-	bartender	default	drinkeffect_mo_statstoeveryone_PRE_4		Time for some teamwork!	
+	bartender	hello	drinkeffect_mo_statstoeveryone_PRE_1	«Общий пунш» навсегда изменит ваши жизни.	The Community Punch will change your lives forever.	
+	bartender	default	drinkeffect_mo_statstoeveryone_PRE_2	Вы ВСЕ отхлебнёте из него, и с этого момента любой ЭФФЕКТ ХАРАКТЕРИСТИК будет действовать на ВСЕХ.	You ALL drink from it, and from now on, any STAT EFFECT will affect EVERYONE.	
+	bartender	lick	drinkeffect_mo_statstoeveryone_PRE_3	Это заклинание единства, которое превратит вашу жизнь в кооператив.	It's a community spell that will turn your lives into co-op.	
+	bartender	default	drinkeffect_mo_statstoeveryone_PRE_4	Время поработать в команде!	Time for some teamwork!	
 						
 >>>	drinkeffect_lo_allsame					
 >location	any					
@@ -628,57 +628,57 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_lo_doublerandom_PRE_1		I created this Low Cost Energy Drink.	
-	bartender	hello	drinkeffect_lo_doublerandom_PRE_2		It will make EVERYONE gain TWICE AS MANY STATS in LOCATIONS!	
-	bartender	roll	drinkeffect_lo_doublerandom_PRE_3		Buuuut it's low cost because I haven't perfected it yet, so the STAT you get DOUBLE of will be RANDOM.	
+	bartender	default	drinkeffect_lo_doublerandom_PRE_1	Я изобрел этот «Дешёвый энергетик».	I created this Low Cost Energy Drink.	
+	bartender	hello	drinkeffect_lo_doublerandom_PRE_2	С ним ВСЕ будут получать ВДВОЕ БОЛЬШЕ ХАРАКТЕРИСТИК в ЛОКАЦИЯХ!	It will make EVERYONE gain TWICE AS MANY STATS in LOCATIONS!	
+	bartender	roll	drinkeffect_lo_doublerandom_PRE_3	Но-о-о он дешевый, потому что я его еще не доработал, так что УДВАИВАТЬСЯ будет СЛУЧАЙНАЯ ХАРАКТЕРИСТИКА.	Buuuut it's low cost because I haven't perfected it yet, so the STAT you get DOUBLE of will be RANDOM.	
 						
 >>>	drinkeffect_lo_doublespecific					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_lo_doublespecific_PRE_1		You think you can handle a Pair of Beer Boots?	
-	bartender	hello	drinkeffect_lo_doublespecific_PRE_2		Thanks to these babies, a random LOCATION will be chosen, and you can drunk-walk all over it until you become a true expert.	
-	bartender	default	drinkeffect_lo_doublespecific_PRE_3		After that, ANYONE could end up earning TWICE AS MANY STATS from visiting it!	
+	bartender	confused	drinkeffect_lo_doublespecific_PRE_1	Думаешь, осилишь «Пару пивных сапог»?	You think you can handle a Pair of Beer Boots?	
+	bartender	hello	drinkeffect_lo_doublespecific_PRE_2	Благодаря этим крошкам выберется случайная ЛОКАЦИЯ, и ты сможешь пьяной походкой исходить ее вдоль и поперек, пока не станешь настоящим экспертом.	Thanks to these babies, a random LOCATION will be chosen, and you can drunk-walk all over it until you become a true expert.	
+	bartender	default	drinkeffect_lo_doublespecific_PRE_3	После этого ЛЮБОЙ сможет получать ВДВОЕ БОЛЬШЕ ХАРАКТЕРИСТИК за ее посещение!	After that, ANYONE could end up earning TWICE AS MANY STATS from visiting it!	
 						
 >>>	drinkeffect_lo_exp					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_lo_exp_PRE_1		I concocted the Loyalty Lemonade to study different LOCATIONS.	
-	bartender	default	drinkeffect_lo_exp_PRE_2		Its effect rewards loyalty: the more times ANYONE visits a LOCATION in a row, the more STATS they gain from it!	
+	bartender	hello	drinkeffect_lo_exp_PRE_1	Я намешал «Лимонад верности», чтобы изучить разные ЛОКАЦИИ.	I concocted the Loyalty Lemonade to study different LOCATIONS.	
+	bartender	default	drinkeffect_lo_exp_PRE_2	Его эффект поощряет постоянство: чем больше раз подряд КТО-ЛИБО посещает ЛОКАЦИЮ, тем больше ХАРАКТЕРИСТИК он от неё получает!	Its effect rewards loyalty: the more times ANYONE visits a LOCATION in a row, the more STATS they gain from it!	
 						
 >>>	drinkeffect_lo_extrapoint					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_lo_extrapoint_PRE_1		A Manhattan! Yeah, I turned an actual location into a drink.	
-	bartender	roll	drinkeffect_lo_extrapoint_PRE_2		It's so fucking concentrated that EVERYONE has the opportunity to GAIN +1 extra STAT point at EVERY LOCATION.	
-	bartender	hello	drinkeffect_lo_extrapoint_PRE_3		You'll be one with LOCATIONS!	
+	bartender	default	drinkeffect_lo_extrapoint_PRE_1	«Манхэттен»! Да, я превратил настоящую локацию в напиток.	A Manhattan! Yeah, I turned an actual location into a drink.	
+	bartender	roll	drinkeffect_lo_extrapoint_PRE_2	Он настолько чертовски концентрированный, что КАЖДЫЙ может ПОЛУЧИТЬ +1 дополнительное очко ХАРАКТЕРИСТИК в КАЖДОЙ ЛОКАЦИИ.	It's so fucking concentrated that EVERYONE has the opportunity to GAIN +1 extra STAT point at EVERY LOCATION.	
+	bartender	hello	drinkeffect_lo_extrapoint_PRE_3	Вы станете единым целым с ЛОКАЦИЯМИ!	You'll be one with LOCATIONS!	
 						
 >>>	drinkeffect_lo_lose					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_lo_lose_PRE_1		What are you doing? Drinking a Bloody Mary?	
-	bartender	confused	drinkeffect_lo_lose_PRE_2		That's a curse! Who drinks curses?	
-	bartender	roll	drinkeffect_lo_lose_PRE_3		Just because I keep my curses in glasses and cups it doesn't mean you should drink them.	
-	bartender	lick	drinkeffect_lo_lose_PRE_4		When ANYONE visits a LOCATION, they will LOSE STATS. Have fun with that!	
+	bartender	confused	drinkeffect_lo_lose_PRE_1	Ты что творишь? Пьёшь «Кровавую Мэри»?	What are you doing? Drinking a Bloody Mary?	
+	bartender	confused	drinkeffect_lo_lose_PRE_2	Это же проклятие! Кто вообще пьёт проклятия?!	That's a curse! Who drinks curses?	
+	bartender	roll	drinkeffect_lo_lose_PRE_3	То, что я держу проклятия в стаканах и кружках, ещё не значит, что их нужно пить.	Just because I keep my curses in glasses and cups it doesn't mean you should drink them.	
+	bartender	lick	drinkeffect_lo_lose_PRE_4	Теперь каждый, кто зайдёт в любую ЛОКАЦИЮ, будет ТЕРЯТЬ ХАРАКТЕРИСТИКИ. Веселись!	When ANYONE visits a LOCATION, they will LOSE STATS. Have fun with that!	
 						
 >>>	drinkeffect_in_all					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_in_all_PRE_1		A Dark 'n' Stormy? Really?	
-	bartender	confused	drinkeffect_in_all_PRE_2		I just managed to capture an actual storm to experiment with it.	
-	bartender	hello	drinkeffect_in_all_PRE_3		I hope you have good memory, since this fucker will take some vision away from you.	
+	bartender	confused	drinkeffect_in_all_PRE_1	«Тьма и буря»? Серьезно?	A Dark 'n' Stormy? Really?	
+	bartender	confused	drinkeffect_in_all_PRE_2	Я только что умудрился поймать настоящий шторм, чтобы поэкспериментировать с ним.	I just managed to capture an actual storm to experiment with it.	
+	bartender	hello	drinkeffect_in_all_PRE_3	Надеюсь, у тебя хорошая память, потому что эта дрянь слегка подпортит тебе зрение.	I hope you have good memory, since this fucker will take some vision away from you.	
 						
 >>>	drinkeffect_in_self					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_in_self_PRE_1		That Ski Mask was imbued with magic, my friend.	
-	bartender	default	drinkeffect_in_self_PRE_2		It's a magical object to let someone go incognito.	
-	bartender	lick	drinkeffect_in_self_PRE_3		But since you just drank it, I guess your INNER STATS will go INCOGNITO now.	
+	bartender	hello	drinkeffect_in_self_PRE_1	Эта лыжная маска была пропитана магией, друг мой.	That Ski Mask was imbued with magic, my friend.	
+	bartender	default	drinkeffect_in_self_PRE_2	Волшебная вещица, которая позволяет оставаться инкогнито.	It's a magical object to let someone go incognito.	
+	bartender	lick	drinkeffect_in_self_PRE_3	Но раз уж ты ее выпил, полагаю, теперь ИНКОГНИТО уйдут твои ВНУТРЕННИЕ ХАРАКТЕРИСТИКИ.	But since you just drank it, I guess your INNER STATS will go INCOGNITO now.	
 						
 >>>	drinkeffect_md_change					
 >location	any					
@@ -711,132 +711,132 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_na_others1_PRE_1		The Foul Mouth is a nasty one.	
-	bartender	hello	drinkeffect_na_others1_PRE_2		It tastes spicy AF; but it also will RENAME your FRIENDS with creative insults.	
-	bartender	lick	drinkeffect_na_others1_PRE_3		This drinks knows nothing about manners.	
+	bartender	hello	drinkeffect_na_others1_PRE_1	«Грязный рот» — штучка мерзкая.	The Foul Mouth is a nasty one.	
+	bartender	hello	drinkeffect_na_others1_PRE_2	На вкус он адски острый, но вдобавок он ПЕРЕИМЕНУЕТ ваших ДРУЗЕЙ, придумав им заковыристые оскорбления.	It tastes spicy AF; but it also will RENAME your FRIENDS with creative insults.	
+	bartender	lick	drinkeffect_na_others1_PRE_3	О хороших манерах этот коктейль и слыхом не слыхивал.	This drinks knows nothing about manners.	
 						
 >>>	drinkeffect_na_all					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_na_all_PRE_1		The Cool Dude... I really did it this time with the naming, right?	
-	bartender	hello	drinkeffect_na_all_PRE_2		This drinks makes everything cooler...	
-	bartender	hello	drinkeffect_na_all_PRE_3		... Specifically by RENAMING ALL OF YOU with the coolest nicknames ever.	
+	bartender	default	drinkeffect_na_all_PRE_1	«Крутой чувак»… В этот раз я действительно постарался с названием, правда?	The Cool Dude... I really did it this time with the naming, right?	
+	bartender	hello	drinkeffect_na_all_PRE_2	Этот напиток делает всё круче…	This drinks makes everything cooler...	
+	bartender	hello	drinkeffect_na_all_PRE_3	…а точнее, ПЕРЕИМЕНОВЫВАЕТ ВАС ВСЕХ, выдавая самые крутые прозвища на свете.	... Specifically by RENAMING ALL OF YOU with the coolest nicknames ever.	
 						
 >>>	drinkeffect_na_self1					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_na_self1_PRE_1		... Are you sure about drinking the Dumpster Fire? No one has ever drunk that shit.	
-	narrator		drinkeffect_na_self1_PRE_2		YOU ACTUALLY DO!	
-	narrator		drinkeffect_na_self1_PRE_3		It is so epic that from that day on, everyone knows you as Dumpster Fire.	
-	narrator		drinkeffect_na_self1_PRE_4		You've truly achieved your final form.	
+	bartender	confused	drinkeffect_na_self1_PRE_1	...Ты точно уверен, что хочешь выпить «Горящую помойку»? Никто ещё не решался хлебнуть это дерьмо.	... Are you sure about drinking the Dumpster Fire? No one has ever drunk that shit.	
+	narrator		drinkeffect_na_self1_PRE_2	ТЫ РЕАЛЬНО ЭТО СДЕЛАЛ!	YOU ACTUALLY DO!	
+	narrator		drinkeffect_na_self1_PRE_3	Это настолько эпично, что с этого дня все будут знать тебя как Горящую Помойку.	It is so epic that from that day on, everyone knows you as Dumpster Fire.	
+	narrator		drinkeffect_na_self1_PRE_4	Ты поистине обрёл свою финальную форму.	You've truly achieved your final form.	
 						
 >>>	drinkeffect_na_self3					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_na_self3_PRE_1		During Spooky High, bees poured OUT of your mouth, remember?	
-	bartender	hello	drinkeffect_na_self3_PRE_2		Well, in Spooky Camp, the bees pour in!	
-	bartender	default	drinkeffect_na_self3_PRE_3		YOU ACTUALLY JUST DRANK A BUNCH OF BEES!	
-	narrator		drinkeffect_na_self3_PRE_4		You sure did! It is so epic that from that day on, everyone knows you as Nicolas Cage.	
+	bartender	hello	drinkeffect_na_self3_PRE_1	В «Жуткой школе» пчёлы сыпались ИЗ твоего рта, помнишь?	During Spooky High, bees poured OUT of your mouth, remember?	
+	bartender	hello	drinkeffect_na_self3_PRE_2	Что ж, в «Жутком лагере» пчёлы сыплются ВНУТРЬ!	Well, in Spooky Camp, the bees pour in!	
+	bartender	default	drinkeffect_na_self3_PRE_3	ТЫ РЕАЛЬНО ТОЛЬКО ЧТО ВЫПИЛ КУЧУ ПЧЁЛ!	YOU ACTUALLY JUST DRANK A BUNCH OF BEES!	
+	narrator		drinkeffect_na_self3_PRE_4	Ещё как выпил! Это настолько эпично, что с этого дня все будут знать тебя как Николаса Кейджа.	You sure did! It is so epic that from that day on, everyone knows you as Nicolas Cage.	
 						
 >>>	drinkeffect_na_self2					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_na_self2_PRE_1		The [REDACTED] has some weird, powerful properties that stop anyone from being capable of actually using its real name.	
-	bartender	confused	drinkeffect_na_self2_PRE_2		I think by drinking it, you've absorbed some of its properties!	
-	bartender	default	drinkeffect_na_self2_PRE_3		So I guess you're [REDACTED] from now on. So mysterious!	
+	bartender	hello	drinkeffect_na_self2_PRE_1	У «[УДАЛЕНО]» есть какие-то странные, мощные свойства, которые не дают никому произнести его настоящее имя.	The [REDACTED] has some weird, powerful properties that stop anyone from being capable of actually using its real name.	
+	bartender	confused	drinkeffect_na_self2_PRE_2	Похоже, выпив его, ты впитал часть этих свойств!	I think by drinking it, you've absorbed some of its properties!	
+	bartender	default	drinkeffect_na_self2_PRE_3	Так что с этого момента ты — [УДАЛЕНО]. Какая загадочность!	So I guess you're [REDACTED] from now on. So mysterious!	
 						
 >>>	drinkeffect_sn_dumb					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_sn_dumb_PRE_1		Uh... The Screwdriver.	
-	bartender	confused	drinkeffect_sn_dumb_PRE_2		This one is just... weird.	
-	bartender	roll	drinkeffect_sn_dumb_PRE_3		I think it changes the main STATS that determine who you are as a person.	
+	bartender	confused	drinkeffect_sn_dumb_PRE_1	Эм... «Отвёртка».	Uh... The Screwdriver.	
+	bartender	confused	drinkeffect_sn_dumb_PRE_2	Этот напиток просто... странный.	This one is just... weird.	
+	bartender	roll	drinkeffect_sn_dumb_PRE_3	Мне кажется, он меняет основные ХАРАКТЕРИСТИКИ, которые определяют, что ты за человек.	I think it changes the main STATS that determine who you are as a person.	
 						
 >>>	drinkeffect_sn_resources					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sn_resources_PRE_1		This beverage will make you focus on the really important things in life.	
-	bartender	default	drinkeffect_sn_resources_PRE_2		You can say goodbye to the puny STATS that focused too much on your individual self.	
-	bartender	lick	drinkeffect_sn_resources_PRE_3		Now, you will trade in much more important resources.	
+	bartender	hello	drinkeffect_sn_resources_PRE_1	Этот коктейль заставит тебя сфокусироваться на действительно важных вещах в жизни.	This beverage will make you focus on the really important things in life.	
+	bartender	default	drinkeffect_sn_resources_PRE_2	Можешь попрощаться с жалкими ХАРАКТЕРИСТИКАМИ, которые зациклены лишь на твоей персоне.	You can say goodbye to the puny STATS that focused too much on your individual self.	
+	bartender	lick	drinkeffect_sn_resources_PRE_3	Отныне ты будешь торговать куда более ценными ресурсами.	Now, you will trade in much more important resources.	
 						
 >>>	drinkeffect_sn_rpg					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	roll	drinkeffect_sn_rpg_PRE_1		I always thought focusing on stuff like FUN or CREATIVITY was a bit frivolous.	
-	bartender	default	drinkeffect_sn_rpg_PRE_2		So I concocted this!	
-	bartender	default	drinkeffect_sn_rpg_PRE_3		It makes you focus on much more important STATS.	
-	bartender	hello	drinkeffect_sn_rpg_PRE_4		You're welcome.	
+	bartender	roll	drinkeffect_sn_rpg_PRE_1	Мне всегда казалось, что зацикливаться на всяком ЗАДОРЕ или НАХОДЧИВОСТИ — это как-то несерьёзно.	I always thought focusing on stuff like FUN or CREATIVITY was a bit frivolous.	
+	bartender	default	drinkeffect_sn_rpg_PRE_2	Поэтому я намешал вот это!	So I concocted this!	
+	bartender	default	drinkeffect_sn_rpg_PRE_3	С ним ты сосредоточишься на куда более важных ХАРАКТЕРИСТИКАХ.	It makes you focus on much more important STATS.	
+	bartender	hello	drinkeffect_sn_rpg_PRE_4	Не благодари.	You're welcome.	
 						
 >>>	drinkeffect_au_chiptune					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_au_chiptune_PRE_1		Gamer Girl Bath Water. Some people find it cringey; but believe me:	
-	bartender	roll	drinkeffect_au_chiptune_PRE_2		It's less cringey than the alternative, Gamer Girl Birth Water.	
-	bartender	lick	drinkeffect_au_chiptune_PRE_3		This one just infests your head with an inner music that's way more... gamer.	
+	bartender	default	drinkeffect_au_chiptune_PRE_1	Вода из ванны геймерши. Кому-то это кажется кринжовым, но поверь мне:	Gamer Girl Bath Water. Some people find it cringey; but believe me:	
+	bartender	roll	drinkeffect_au_chiptune_PRE_2	это куда менее кринжово, чем альтернатива — околоплодные воды геймерши.	It's less cringey than the alternative, Gamer Girl Birth Water.	
+	bartender	lick	drinkeffect_au_chiptune_PRE_3	Эта штука просто заражает твою голову внутренней музыкой, которая звучит гораздо более... по-геймерски.	This one just infests your head with an inner music that's way more... gamer.	
 						
 >>>	drinkeffect_au_gregorian					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_au_gregorian_PRE_1		Drinking Holy Water brings you closer to the Divine.	
-	bartender	default	drinkeffect_au_gregorian_PRE_2		This will enlighten you greatly, but the downside is that Gregorian chants will now infest your head.	
-	bartender	lick	drinkeffect_au_gregorian_PRE_3		Sorry! No refunds!	
+	bartender	hello	drinkeffect_au_gregorian_PRE_1	Употребление святой воды приближает тебя к Божественному.	Drinking Holy Water brings you closer to the Divine.	
+	bartender	default	drinkeffect_au_gregorian_PRE_2	Она подарит тебе великое просветление, но есть и минус — теперь в твоей голове поселятся григорианские песнопения.	This will enlighten you greatly, but the downside is that Gregorian chants will now infest your head.	
+	bartender	lick	drinkeffect_au_gregorian_PRE_3	Упс! Возврату не подлежит!	Sorry! No refunds!	
 						
 >>>	drinkeffect_au_lofi					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	lick	drinkeffect_au_lofi_PRE_1		Co Fi Beats To Relax/Study To is a drink I created for when I need to go on long hours studying magic.	
-	bartender	default	drinkeffect_au_lofi_PRE_2		It will surround you with the entrancing embrace of lo-fi.	
-	bartender	hello	drinkeffect_au_lofi_PRE_3		Surrender to the power of lo-fi!	
+	bartender	lick	drinkeffect_au_lofi_PRE_1	«Ко-фай биты для отдыха и учёбы» — это напиток, который я создал для долгих часов изучения магии.	Co Fi Beats To Relax/Study To is a drink I created for when I need to go on long hours studying magic.	
+	bartender	default	drinkeffect_au_lofi_PRE_2	Он окутает тебя чарующими объятиями лоу-фая.	It will surround you with the entrancing embrace of lo-fi.	
+	bartender	hello	drinkeffect_au_lofi_PRE_3	Покорись силе лоу-фая!	Surrender to the power of lo-fi!	
 						
 >>>	drinkeffect_sp_godmode					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sp_godmode_PRE_1		Oof, The Spook is just too much.	
-	bartender	default	drinkeffect_sp_godmode_PRE_2		It gives you UNLIMITED POWER.	
-	bartender	roll	drinkeffect_sp_godmode_PRE_3		I don't brew too much of this stuff because it tastes like coriander. No one likes coriander.	
+	bartender	hello	drinkeffect_sp_godmode_PRE_1	Уф, «Жутик» — это уже перебор.	Oof, The Spook is just too much.	
+	bartender	default	drinkeffect_sp_godmode_PRE_2	Она даёт БЕЗГРАНИЧНУЮ МОЩЬ.	It gives you UNLIMITED POWER.	
+	bartender	roll	drinkeffect_sp_godmode_PRE_3	Я нечасто варю эту штуку, потому что на вкус она как кинза. А кинзу никто не любит.	I don't brew too much of this stuff because it tastes like coriander. No one likes coriander.	
 						
 >>>	drinkeffect_sp_nothing					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	hello	drinkeffect_sp_nothing_PRE_1		Behold: a potion that looks like whiskey. Its power is to taste and smell like whiskey. Nothing else.	
-	bartender	roll	drinkeffect_sp_nothing_PRE_2		(I have the suspicion that I just made whiskey.)	
+	bartender	hello	drinkeffect_sp_nothing_PRE_1	Узрите: зелье, которое выглядит как виски. Его сила в том, чтобы пахнуть и быть на вкус как виски. И ничего больше.	Behold: a potion that looks like whiskey. Its power is to taste and smell like whiskey. Nothing else.	
+	bartender	roll	drinkeffect_sp_nothing_PRE_2	(Подозреваю, что у меня просто получился виски.)	(I have the suspicion that I just made whiskey.)	
 						
 >>>	drinkeffect_vi_allbrians					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	default	drinkeffect_vi_allbrians_PRE_1		I'm trying to commercialize this new cereal: ALL-BRIANS!	
-	bartender	hello	drinkeffect_vi_allbrians_PRE_2		It turns everyone into... the same chill zombie.	
-	bartender	lick	drinkeffect_vi_allbrians_PRE_3		You may ask, "Why?" Well, I tend to ask: "Why not?"	
+	bartender	default	drinkeffect_vi_allbrians_PRE_1	Я пытаюсь вывести на рынок эти новые хлопья: ALL-BRIANS!	I'm trying to commercialize this new cereal: ALL-BRIANS!	
+	bartender	hello	drinkeffect_vi_allbrians_PRE_2	Они превращают всех в... одного и того же спокойного зомби.	It turns everyone into... the same chill zombie.	
+	bartender	lick	drinkeffect_vi_allbrians_PRE_3	Ты спросишь: «Зачем?» А я обычно спрашиваю: «А почему бы и нет?»	You may ask, "Why?" Well, I tend to ask: "Why not?"	
 						
 >>>	drinkeffect_vi_paintings					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_vi_paintings_PRE_1		Wanna drink The Classical Palette?	
-	bartender	default	drinkeffect_vi_paintings_PRE_2		I tried to harness the beauty of art in a potion.	
-	bartender	default	drinkeffect_vi_paintings_PRE_3		It enhances the inner beauty of the world. All LOCATIONS will become more beautiful.	
-	bartender	hello	drinkeffect_vi_paintings_PRE_4		Just bask in it!	
+	bartender	confused	drinkeffect_vi_paintings_PRE_1	Хочешь выпить «Классическую палитру»?	Wanna drink The Classical Palette?	
+	bartender	default	drinkeffect_vi_paintings_PRE_2	Я попытался заключить красоту искусства в зелье.	I tried to harness the beauty of art in a potion.	
+	bartender	default	drinkeffect_vi_paintings_PRE_3	Оно раскрывает внутреннюю красоту мира. Все ЛОКАЦИИ станут прекраснее.	It enhances the inner beauty of the world. All LOCATIONS will become more beautiful.	
+	bartender	hello	drinkeffect_vi_paintings_PRE_4	Просто наслаждайся!	Just bask in it!	
 						
 >>>	drinkeffect_sc_alldownverysmall					
 >location	any					
 >layout	solo	bartender				
 >background	campfire					
-	bartender	confused	drinkeffect_sc_alldownverysmall_PRE_1		No! Not the Bone-hurting Juice!	
-	bartender	confused	drinkeffect_sc_alldownverysmall_PRE_2		What have you done?!	
-	bartender	roll	drinkeffect_sc_alldownverysmall_PRE_3		Now all your bones will hurt. It's right there on the bottle, you dumb-dumb.	
+	bartender	confused	drinkeffect_sc_alldownverysmall_PRE_1	Нет! Только не «Сок, от которого болят кости»!	No! Not the Bone-hurting Juice!	
+	bartender	confused	drinkeffect_sc_alldownverysmall_PRE_2	Что ты наделал?!	What have you done?!	
+	bartender	roll	drinkeffect_sc_alldownverysmall_PRE_3	Теперь у тебя будут болеть все кости. На бутылке же прямо так и написано, идиот.	Now all your bones will hurt. It's right there on the bottle, you dumb-dumb.	
 >>>	gossipstatement1					
 >location	any					
 >layout	solo	mothman				
@@ -1644,7 +1644,7 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 	shopkeeper	script	metashop_exit5_PRE_1	Прощай, игрок!	Farewell, player!	
 >>>	prologue_1					
 >location	any					
-	narrator		prologue_1_PRE_1	Ах, лагерь «Жуть»… место, где прошли одни из наших самых дорогих сердцу летних дней. Тогда мы были молоды и бесстрашны…	Ah, Camp Spooky... the stage of some of our dearest summers. Back then we were young and unafraid...	
+	narrator		prologue_1_PRE_1	Ах, «Жуткий лагерь»… место, где прошли одни из наших самых дорогих сердцу летних дней. Тогда мы были молоды и бесстрашны…	Ah, Camp Spooky... the stage of some of our dearest summers. Back then we were young and unafraid...	
 	narrator		prologue_1_PRE_2	Школа осталась далеко позади, и всё казалось возможным, пока солнце согревало нас своими лучами по дороге в лагерь.	With school far away, everything seemed possible as the sun embraced us on our way to camp. 	
 	narrator		prologue_1_PRE_3	У лета есть эта особая сила, правда? Днями ты просто живёшь на полную, а ночи пьянят тебя предвкушением возможностей.	Summer has that distinct power, doesn't it? You live for the days, while the nights inebriate you with possibilities. 	
 	narrator		prologue_1_PRE_4	Такое чувство... будто жизнь может измениться на каждом шагу.	It's like... life could take a turn at every corner. 	
