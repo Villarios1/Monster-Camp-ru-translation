@@ -1929,38 +1929,38 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_lake3					
 >location	lake					
-	narrator		standard_lake3_PRE_1		That day, you decide to go scuba diving and find a treasure chest at the bottom of the lake! WHOA!	
-	narrator		standard_lake3_PRE_2		You pick the lock, which is quite impressive if you keep in mind that you're still underwater. Inside you find... OVER 1000 FUN!!	
-	narrator		standard_lake3_PRE_3		Unfortunately, your wetsuit doesn't have pockets, so you can only go back to shore only with +2 FUN. When you go back, fish have eaten the rest. They're having a rave right now. 	
-	narrator		standard_lake3_PRE_4		Fucking fish.	
+	narrator		standard_lake3_PRE_1	В тот день ты решаешь заняться дайвингом и находишь на самом дне озера сундук с сокровищами! ВОТ ЭТО ДА!	That day, you decide to go scuba diving and find a treasure chest at the bottom of the lake! WHOA!	
+	narrator		standard_lake3_PRE_2	Ты взламываешь замок — что весьма впечатляюще, учитывая, что ты всё ещё под водой. Внутри тебя ждет... БОЛЬШЕ 1000 ЗАДОР!!	You pick the lock, which is quite impressive if you keep in mind that you're still underwater. Inside you find... OVER 1000 FUN!!	
+	narrator		standard_lake3_PRE_3	К несчастью, на твоем гидрокостюме нет карманов, так что вернуться на берег удается только с +2 ЗАДОР. Пока ты выбираешься, рыбы сжирают всё остальное. Прямо сейчас у них там полнейший рейв.	Unfortunately, your wetsuit doesn't have pockets, so you can only go back to shore only with +2 FUN. When you go back, fish have eaten the rest. They're having a rave right now. 	
+	narrator		standard_lake3_PRE_4	Грёбаные рыбы.	Fucking fish.	
 						
 >>>	standard_lake4					
 >location	lake					
-	narrator		standard_lake4_PRE_1		You decide to go relax in the lake for a bit. Camp Spooky gets pretty crazy, so it's nice to just float on the water and chill.	
-	narrator		standard_lake4_PRE_2		You end up falling asleep... and wake up to realize you've floated halfway across the lake straight into a CRAB RAVE?!	
-	narrator		standard_lake4_PRE_3		The crabs are just as confused as you are, but they invite you to rave with them, and their party is surprisingly popping!	
-	narrator		standard_lake4_PRE_4		You gain +1 INVITE to the next crab rave, and +2 FUN!	
+	narrator		standard_lake4_PRE_1	Ты решаешь немного расслабиться в озере. В «Жутком лагере» бывает довольно безумно, так что приятно просто покачаться на волнах и расслабиться.	You decide to go relax in the lake for a bit. Camp Spooky gets pretty crazy, so it's nice to just float on the water and chill.	
+	narrator		standard_lake4_PRE_2	В итоге ты засыпаешь... а просыпаешься от понимания, что тебя унесло на середину озера прямо в самую гущу КРАБЬЕГО РЕЙВА?!	You end up falling asleep... and wake up to realize you've floated halfway across the lake straight into a CRAB RAVE?!	
+	narrator		standard_lake4_PRE_3	Крабы удивлены не меньше твоего, но всё равно зовут тебя тусить вместе, и их вечеринка оказывается на редкость зачетной!	The crabs are just as confused as you are, but they invite you to rave with them, and their party is surprisingly popping!	
+	narrator		standard_lake4_PRE_4	Ты получаешь +1 ПРИГЛАШЕНИЕ на следующий крабий рейв и +2 ЗАДОР!	You gain +1 INVITE to the next crab rave, and +2 FUN!	
 						
 >>>	standard_lake5					
 >location	lake					
-	narrator		standard_lake5_PRE_1		That day you go diving to see what's at the bottom of the lake.	
-	narrator		standard_lake5_PRE_2		You find a comic book! You pick it up, but it's so interesting you stay there reading it. This is bad, since you cannot hold your breath indefinitely. 	
-	narrator		standard_lake5_PRE_3		You rush to the surface, but before getting there you drown a little and some lake water gets into your mouth. Gross!	
-	narrator		standard_lake5_PRE_4		You swallow some weird stuff that was in the lake water, like a whole jellyfish and... +2 FUN? What was that doing there? 	
+	narrator		standard_lake5_PRE_1	В тот день ты отправляешься понырять, чтобы посмотреть, что там на самом дне озера.	That day you go diving to see what's at the bottom of the lake.	
+	narrator		standard_lake5_PRE_2	Ты находишь комикс! Ты поднимаешь его, но он оказывается настолько интересным, что ты остаешься читать прямо там. И это плохо, ведь ты не можешь задерживать дыхание бесконечно.	You find a comic book! You pick it up, but it's so interesting you stay there reading it. This is bad, since you cannot hold your breath indefinitely. 	
+	narrator		standard_lake5_PRE_3	Ты мчишься к поверхности, но прямо перед ней успеваешь немного наглотаться воды, и тебе в рот попадает озерная вода. Какая гадость!	You rush to the surface, but before getting there you drown a little and some lake water gets into your mouth. Gross!	
+	narrator		standard_lake5_PRE_4	Ты проглатываешь какую-то странную хрень, которая была в воде, — целую медузу и... +2 ЗАДОР? Что оно вообще там делало?	You swallow some weird stuff that was in the lake water, like a whole jellyfish and... +2 FUN? What was that doing there? 	
 						
 >>>	standard_lake6					
 >location	lake					
-	narrator		standard_lake6_PRE_1		Before you go to the lake, you decide to make the most fun inflatable toy to float on that you possibly can.	
-	narrator		standard_lake6_PRE_2		You combine many of your favorite "fun" things: ice cream, tabletop games, watching your enemies fail, ducks...	
-	narrator		standard_lake6_PRE_3		The resulting amalgamation is certainly... interesting. Even if it doesn't exactly float on water.	
-	narrator		standard_lake6_PRE_4		You decide to name your toy Dr. Frankenfun (or maybe you should name it Dr. Frankenfun's Monster?). Just beholding the horror you've created gives you +2 FUN!	
+	narrator		standard_lake6_PRE_1	Перед тем как отправиться на озеро, ты решаешь смастерить самую веселую надувную игрушку для плавания, какую только можно представить.	Before you go to the lake, you decide to make the most fun inflatable toy to float on that you possibly can.	
+	narrator		standard_lake6_PRE_2	Ты объединяешь кучу своих любимых "веселых" вещей: мороженое, настолки, созерцание провалов твоих врагов, уток...	You combine many of your favorite "fun" things: ice cream, tabletop games, watching your enemies fail, ducks...	
+	narrator		standard_lake6_PRE_3	Получившаяся мешанина выглядит, конечно... любопытно. Пусть она и не особо держится на воде.	The resulting amalgamation is certainly... interesting. Even if it doesn't exactly float on water.	
+	narrator		standard_lake6_PRE_4	Ты решаешь назвать свою игрушку Доктор Задорштейн (а может, стоило назвать её Монстр Доктора Задорштейна?). Один только вид сотворенного тобой ужаса дает тебе +2 ЗАДОР!	You decide to name your toy Dr. Frankenfun (or maybe you should name it Dr. Frankenfun's Monster?). Just beholding the horror you've created gives you +2 FUN!	
 						
 >>>	standard_lake7					
 >location	lake					
-	narrator		standard_lake7_PRE_1		That day at the lake, you start a Super Soaker fight that turns into an all-out war.	
-	narrator		standard_lake7_PRE_2		The enemy team manages to capture the northern section of the lake, but you take a few of their members hostage and learn their empire's weaknesses.	
-	narrator		standard_lake7_PRE_3		You lead a full-scale infiltration. Thousands of soldiers get totally Soaked(TM). It's a bloodbath.	
-	narrator		standard_lake7_PRE_4		After several hours, the enemy team surrenders, and you gain +2 FUN from the peace treaty. Yay!	
+	narrator		standard_lake7_PRE_1	В тот день на озере ты затеваешь бой на водяных пистолетах Супер-Замачивальщик, который перерастает в самую настоящую тотальную войну.	That day at the lake, you start a Super Soaker fight that turns into an all-out war.	
+	narrator		standard_lake7_PRE_2	Команде противника удается захватить северную часть озера, но ты берешь нескольких бойцов в заложники и узнаешь слабости их империи.	The enemy team manages to capture the northern section of the lake, but you take a few of their members hostage and learn their empire's weaknesses.	
+	narrator		standard_lake7_PRE_3	Ты возглавляешь полномасштабное вторжение. Тысячи солдат оказываются полностью Замоченными(TM). Это просто кровавая баня.	You lead a full-scale infiltration. Thousands of soldiers get totally Soaked(TM). It's a bloodbath.	
+	narrator		standard_lake7_PRE_4	Спустя несколько часов вражеская команда сдается, и по условиям мирного договора ты получаешь +2 ЗАДОР. Ура!	After several hours, the enemy team surrenders, and you gain +2 FUN from the peace treaty. Yay!	
 						
 >>>	standard_lake8					
 >location	lake					
