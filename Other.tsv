@@ -1916,16 +1916,16 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_lake1					
 >location	lake					
-	narrator		standard_lake1_PRE_1		That day you decide to take a swimming class in the lake. You learn all sorts of cool swimming techniques!	
-	narrator		standard_lake1_PRE_2		The backstroke! The side stroke! The Macarena stroke! The mime-having-a stroke!	
-	narrator		standard_lake1_PRE_3		All those strokes sure are fun! (Though perhaps a bit medically concerning.) You gain +2 FUN.	
+	narrator		standard_lake1_PRE_1	В тот день ты решаешь записаться на курсы плавания в озере. Ты осваиваешь кучу крутых стилей плавания!	That day you decide to take a swimming class in the lake. You learn all sorts of cool swimming techniques!	
+	narrator		standard_lake1_PRE_2	Ударный кроль на спине! Ударное плавание на боку! Ударная «Макарена»! «Мим-у-которого-случился-удар»!	The backstroke! The side stroke! The Macarena stroke! The mime-having-a stroke!	
+	narrator		standard_lake1_PRE_3	Все эти ударные стили — это жутко задорно! (Хотя, пожалуй, немного тревожно с точки зрения медицины.) Ты получаешь +2 ЗАДОР.	All those strokes sure are fun! (Though perhaps a bit medically concerning.) You gain +2 FUN.	
 						
 >>>	standard_lake2					
 >location	lake					
-	narrator		standard_lake2_PRE_1		You want to go swimming, but it seems like the God of the Lake is in a bit of a mood today. It demands an offering before you can get in the water!	
-	narrator		standard_lake2_PRE_2		The only thing you have to give is your favorite yo-yo, which you were playing with on the way here.	
-	narrator		standard_lake2_PRE_3		The God of the Lake accepts your humble gift, and is actually kind of relieved you didn't leave something boring like a dead fish or the soul of a mortal.	
-	narrator		standard_lake2_PRE_4		So in addition to gaining access to the lake, the God blesses you with +2 FUN! Yay!	
+	narrator		standard_lake2_PRE_1	Тебе хочется поплавать, но, похоже, Озёрное божество сегодня немного не в духе. Оно требует подношение, прежде чем пустить тебя в воду!	You want to go swimming, but it seems like the God of the Lake is in a bit of a mood today. It demands an offering before you can get in the water!	
+	narrator		standard_lake2_PRE_2	Единственное, что у тебя есть, — это твоё любимое йо-йо, с которым ты играл%PRN__а_и% по дороге сюда.	The only thing you have to give is your favorite yo-yo, which you were playing with on the way here.	
+	narrator		standard_lake2_PRE_3	Озёрное божество принимает твой скромный дар и, честно говоря, даже выдыхает с облегчением, что ты не притащил какую-нибудь скукоту вроде дохлой рыбы или души смертного.	The God of the Lake accepts your humble gift, and is actually kind of relieved you didn't leave something boring like a dead fish or the soul of a mortal.	
+	narrator		standard_lake2_PRE_4	Так что помимо доступа к озеру, Божество благословляет тебя на +2 ЗАДОР! Ура!	So in addition to gaining access to the lake, the God blesses you with +2 FUN! Yay!	
 						
 >>>	standard_lake3					
 >location	lake					
