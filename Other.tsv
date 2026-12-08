@@ -1957,50 +1957,50 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_lake7					
 >location	lake					
-	narrator		standard_lake7_PRE_1	В тот день на озере ты затеваешь бой на водяных пистолетах Супер-Замачивальщик, который перерастает в самую настоящую тотальную войну.	That day at the lake, you start a Super Soaker fight that turns into an all-out war.	
+	narrator		standard_lake7_PRE_1	В тот день на озере ты затеваешь бой на водяных пистолетах «Супер-Замачивальщик», который перерастает в самую настоящую тотальную войну.	That day at the lake, you start a Super Soaker fight that turns into an all-out war.	
 	narrator		standard_lake7_PRE_2	Команде противника удается захватить северную часть озера, но ты берешь нескольких бойцов в заложники и узнаешь слабости их империи.	The enemy team manages to capture the northern section of the lake, but you take a few of their members hostage and learn their empire's weaknesses.	
 	narrator		standard_lake7_PRE_3	Ты возглавляешь полномасштабное вторжение. Тысячи солдат оказываются полностью Замоченными(TM). Это просто кровавая баня.	You lead a full-scale infiltration. Thousands of soldiers get totally Soaked(TM). It's a bloodbath.	
 	narrator		standard_lake7_PRE_4	Спустя несколько часов вражеская команда сдается, и по условиям мирного договора ты получаешь +2 ЗАДОР. Ура!	After several hours, the enemy team surrenders, and you gain +2 FUN from the peace treaty. Yay!	
 						
 >>>	standard_lake8					
 >location	lake					
-	narrator		standard_lake8_PRE_1		You decide to bring a metal detector to the lake that day. You scour the beach for buried treasure.	
-	narrator		standard_lake8_PRE_2		You find a keychain, a tin box of stale cookies (which you eat anyway), a glowing chalice that the Knights Templar come to confiscate for some reason...	
-	narrator		standard_lake8_PRE_3		But best of all, you manage to find some genuine, silver-plated +2 FUN! Score!	
+	narrator		standard_lake8_PRE_1	В тот день ты решаешь взять с собой на озеро металлоискатель и прочёсываешь пляж в поисках зарытых сокровищ.	You decide to bring a metal detector to the lake that day. You scour the beach for buried treasure.	
+	narrator		standard_lake8_PRE_2	Тебе попадается брелок, жестяная банка с чёрствым печеньем (которое ты всё равно съедаешь), светящаяся чаша, которую почему-то приходят конфисковать рыцари-тамплиеры...	You find a keychain, a tin box of stale cookies (which you eat anyway), a glowing chalice that the Knights Templar come to confiscate for some reason...	
+	narrator		standard_lake8_PRE_3	Но самое главное — тебе удаётся откопать настоящее, покрытое серебром +2 ЗАДОР! Вот это улов!	But best of all, you manage to find some genuine, silver-plated +2 FUN! Score!	
 						
 >>>	standard_lake9					
 >location	lake					
-	narrator		standard_lake9_PRE_1		You're in the lake, sunbathing. It's kinda relaxing... but hella boring.	
-	narrator		standard_lake9_PRE_2		What's the issue? Have you lost your ability to have some fun unless you're playing videogames or partying in wild raves?	
-	narrator		standard_lake9_PRE_3		Ah, no, you see the problem now: you didn't put on sunscreen, but FUNscreen, which has a fun protection factor of 50. 	
-	narrator		standard_lake9_PRE_4		You wash the funscreen away with some water and put on some sunscreen. Theeere you go! You prevent some sunburn and gain +2 FUN.	
+	narrator		standard_lake9_PRE_1	Ты лежишь у озера и загораешь. Вроде бы расслабляет... но скука смертная.	You're in the lake, sunbathing. It's kinda relaxing... but hella boring.	
+	narrator		standard_lake9_PRE_2	В чём дело? Неужели ты больше не можешь веселиться без видеоигр или отвязных рейвов?	What's the issue? Have you lost your ability to have some fun unless you're playing videogames or partying in wild raves?	
+	narrator		standard_lake9_PRE_3	А, нет, вот в чём проблема: вместо крема от загара ты намазал%PRN_ся_ась_ись% кремом от угара с фактором защиты от веселья 50.	Ah, no, you see the problem now: you didn't put on sunscreen, but FUNscreen, which has a fun protection factor of 50. 	
+	narrator		standard_lake9_PRE_4	Ты смываешь его водой и наносишь обычный солнцезащитный крем. Во-о-от, другое дело! Ты спасаешься от солнечных ожогов и получаешь +2 ЗАДОР.	You wash the funscreen away with some water and put on some sunscreen. Theeere you go! You prevent some sunburn and gain +2 FUN.	
 						
 >>>	standard_lake10					
 >location	lake					
-	narrator		standard_lake10_PRE_1		You spend the day playing in the lake.	
-	narrator		standard_lake10_PRE_2		Everything is fun, until you're mesmerized by a strange song... IT'S THE SIRENS!	
-	narrator		standard_lake10_PRE_3		They try to lure you with their beautiful chants, but you know better and challenge them to a Riff-Off!	
-	narrator		standard_lake10_PRE_4		They kick your ass, but you all definitely have a lot of FUN. More specifically, +2 FUN.	
+	narrator		standard_lake10_PRE_1	Ты проводишь день, резвясь в озере.	You spend the day playing in the lake.	
+	narrator		standard_lake10_PRE_2	Очень задорно, пока тебя не завораживает странное пение... ЭТО СИРЕНЫ!	Everything is fun, until you're mesmerized by a strange song... IT'S THE SIRENS!	
+	narrator		standard_lake10_PRE_3	Они пытаются заманить тебя своим прекрасным пением, но ты, как всегда, умнее и вызываешь их на вокальный баттл!	They try to lure you with their beautiful chants, but you know better and challenge them to a Riff-Off!	
+	narrator		standard_lake10_PRE_4	Они устраивают тебе полный разгром, но вы все определённо получаете кучу ЗАДОРА. А точнее, +2 ЗАДОР.	They kick your ass, but you all definitely have a lot of FUN. More specifically, +2 FUN.	
 						
 						
 >>>	standard_lake11					
 >location	lake					
-	narrator		standard_lake11_PRE_1		You head to the lake to get your tan on, but as soon as you get there, it starts to rain!	
-	narrator		standard_lake11_PRE_2		Most of the beachgoers leave... but NO. You WILL enjoy a fun lake day, dammit. You had a really rough morning and you won't let anything else stop you from gaining FUN!!!	
-	narrator		standard_lake11_PRE_3		You aggressively splash in the lake and laugh as loudly as you can, hoping the clouds will give up on trying to ruin your day. Instead the lake gets struck by lightning.	
-	narrator		standard_lake11_PRE_4		When you wake up from the electrocution coma, you're onshore, the sun is shining, and you have a cool new facial twitch! YOU WIN! You gain +2 FUN.	
+	narrator		standard_lake11_PRE_1	Ты отправляешься на озеро, чтобы как следует загореть, но стоит тебе туда прийти, как начинается дождь!	You head to the lake to get your tan on, but as soon as you get there, it starts to rain!	
+	narrator		standard_lake11_PRE_2	Большинство отдыхающих расходится... но только НЕ ТЫ. Ты БУДЕШЬ наслаждаться задорным деньком на озере, чёрт возьми. Уж больно тяжёлым выдалось утро, и ты больше ничему не позволишь помешать тебе набраться ЗАДОРА!!!	Most of the beachgoers leave... but NO. You WILL enjoy a fun lake day, dammit. You had a really rough morning and you won't let anything else stop you from gaining FUN!!!	
+	narrator		standard_lake11_PRE_3	Ты агрессивно плещешься в озере и смеёшься во всё горло в надежде, что тучи сдадутся и перестанут портить тебе день. Вместо этого в озеро бьёт молния.	You aggressively splash in the lake and laugh as loudly as you can, hoping the clouds will give up on trying to ruin your day. Instead the lake gets struck by lightning.	
+	narrator		standard_lake11_PRE_4	Когда ты приходишь в себя после комы от удара током, ты лежишь на берегу, светит солнце, а у тебя появился крутой новый нервный тик! ПОБЕДА ЗА ТОБОЙ! Ты получаешь +2 ЗАДОР.	When you wake up from the electrocution coma, you're onshore, the sun is shining, and you have a cool new facial twitch! YOU WIN! You gain +2 FUN.	
 >>>	standard_lake12					
 >location	lake					
-	narrator		standard_lake12_PRE_1		While looking around the lake for a private place to take a pee, you find a treasure map buried in the sand!	
-	narrator		standard_lake12_PRE_2		It leads to an X in the center of the lake. You gather a crew of trusted friends, don your eyepatch, and sail out there to find the booty!	
-	narrator		standard_lake12_PRE_3		When you arrive, you find a tiny island with a single palm tree. You dig up a box that says "OPEN IN CASE OF A VERY BORING DAY."	
-	narrator		standard_lake12_PRE_4		You open the box and find... +2 FUN! ARRRR!	
+	narrator		standard_lake12_PRE_1	Выискивая укромное местечко у озера, чтобы сходить по-маленькому, ты находишь зарытую в песке карту сокровищ!	While looking around the lake for a private place to take a pee, you find a treasure map buried in the sand!	
+	narrator		standard_lake12_PRE_2	Она ведёт к крестику в самом центре озера. Ты собираешь команду верных друзей, нацепляешь повязку на глаз и отправляешься в плавание за добычей!	It leads to an X in the center of the lake. You gather a crew of trusted friends, don your eyepatch, and sail out there to find the booty!	
+	narrator		standard_lake12_PRE_3	Прибыв на место, ты находишь крошечный островок с одинокой пальмой. Ты выкапываешь сундук с надписью: «ОТКРЫТЬ В СЛУЧАЕ ОЧЕНЬ СКУЧНОГО ДНЯ».	When you arrive, you find a tiny island with a single palm tree. You dig up a box that says "OPEN IN CASE OF A VERY BORING DAY."	
+	narrator		standard_lake12_PRE_4	Ты открываешь сундук и находишь... +2 ЗАДОР! АР-Р-Р!	You open the box and find... +2 FUN! ARRRR!	
 >>>	standard_lake13					
 >location	lake					
-	narrator		standard_lake13_PRE_1		That day you bring a magazine to read by the lake. The cover story is "How to Gain FUN While Camping With Your Six Hottest, Most Charismatic Friends."	
-	narrator		standard_lake13_PRE_2		"STEP ONE: Go to the lake. STEP TWO: Wait."	
-	narrator		standard_lake13_PRE_3		What, that's it? Then why hasn't that worked for you yet--?	
-	narrator		standard_lake13_PRE_4		Oh, wait, you just gained +2 FUN. Thanks, Cosmopolitan!	
+	narrator		standard_lake13_PRE_1	В тот день ты берёшь с собой к озеру журнал почитать. Главная статья на обложке называется «Как набраться ЗАДОРА в походе в компании шестерых своих самых горячих и харизматичных друзей».	That day you bring a magazine to read by the lake. The cover story is "How to Gain FUN While Camping With Your Six Hottest, Most Charismatic Friends."	
+	narrator		standard_lake13_PRE_2	«ШАГ ПЕРВЫЙ: Пойдите к озеру. ШАГ ВТОРОЙ: Ждите».	"STEP ONE: Go to the lake. STEP TWO: Wait."	
+	narrator		standard_lake13_PRE_3	Чего, и это всё? Тогда почему на тебе это до сих пор не сработало?..	What, that's it? Then why hasn't that worked for you yet--?	
+	narrator		standard_lake13_PRE_4	Ой, погоди-ка, ты только что получил%PRN__а_и% +2 ЗАДОР. Спасибо, Cosmopolitan!	Oh, wait, you just gained +2 FUN. Thanks, Cosmopolitan!	
 						
 						
 >>>	standard_scouthq1					
