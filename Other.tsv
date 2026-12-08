@@ -2005,25 +2005,25 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_scouthq1					
 >location	scouthq					
-	narrator		standard_scouthq1_PRE_1		That day in Monster Scouts, they teach you how to use the stars and trees' bark to find your way when you get lost...	
-	narrator		standard_scouthq1_PRE_2		...On the internet. 	
-	narrator		standard_scouthq1_PRE_3		As a test, Coach leaves you in the middle of the internet. You easily get lost. Before you know it, you're watching the Spanish synchronized swimming team perform a routine based on "Stairway to Heaven." 	
-	narrator		standard_scouthq1_PRE_4		You don't earn the "Orientation While in the Internet" badge, but you definitely gain +2 CREATIVITY from watching such beautiful display of skill.	
+	narrator		standard_scouthq1_PRE_1	В тот день в «Монстроскаутах» вас учат ориентироваться по звёздам и коре деревьев, если вы заблудились...	That day in Monster Scouts, they teach you how to use the stars and trees' bark to find your way when you get lost...	
+	narrator		standard_scouthq1_PRE_2	...в интернете.	...On the internet. 	
+	narrator		standard_scouthq1_PRE_3	В качестве проверки Тренер бросает вас прямо посреди сети. Ты моментально теряетешься. Не успеваешь и глазом моргнуть, как уже смотришь выступление испанской сборной по синхронному плаванию под песню «Stairway to Heaven».	As a test, Coach leaves you in the middle of the internet. You easily get lost. Before you know it, you're watching the Spanish synchronized swimming team perform a routine based on "Stairway to Heaven." 	
+	narrator		standard_scouthq1_PRE_4	Значок «Ориентирование в интернете» ты не получаешь, зато точно зарабатываешь +2 НАХОДЧИВОСТЬ, насмотревшись на столь прекрасную демонстрацию мастерства.	You don't earn the "Orientation While in the Internet" badge, but you definitely gain +2 CREATIVITY from watching such beautiful display of skill.	
 						
 >>>	standard_scouthq2					
 >location	scouthq					
-	narrator		standard_scouthq2_PRE_1		That day there's a guest speaker at the Monster Scouts HQ. She's a Wereagle Monster Scout here to tell you all about advancing through the levels!	
-	narrator		standard_scouthq2_PRE_2		Her speech is surprisingly interesting! She started out at Camp Spooky, just like you, and worked super hard to earn every single badge!	
-	narrator		standard_scouthq2_PRE_3		She also hints at some possible foul play, including her murdering a higher-level Scout and wearing her skin as a disguise in order to advance through the ranks.	
-	narrator		standard_scouthq2_PRE_4		Sure is inspiring! You're too busy flirting with your friends to dedicate that kind of time to Monster Scouts, but still, her speech instills you with +2 CREATIVITY.	
+	narrator		standard_scouthq2_PRE_1	В тот день в штаб-квартире «Монстроскаутов» выступает приглашённый спикер. Она — Монстроскаут-орлоборотень, и пришла рассказать вам, как продвигаться по карьерной лестнице!	That day there's a guest speaker at the Monster Scouts HQ. She's a Wereagle Monster Scout here to tell you all about advancing through the levels!	
+	narrator		standard_scouthq2_PRE_2	Её речь оказывается на удивление увлекательной! Она начинала в «Жутком лагере», прямо как вы, и пахала как проклятая, чтобы заработать абсолютно каждый значок!	Her speech is surprisingly interesting! She started out at Camp Spooky, just like you, and worked super hard to earn every single badge!	
+	narrator		standard_scouthq2_PRE_3	А ещё она намекает на не самую честную игру: например, как прикончила скаута рангом повыше и носила её кожу для маскировки, чтобы продвинуться по службе.	She also hints at some possible foul play, including her murdering a higher-level Scout and wearing her skin as a disguise in order to advance through the ranks.	
+	narrator		standard_scouthq2_PRE_4	Вот это вдохновляет! Ты слишком занят%PRN__а_ы% флиртом с друзьями, чтобы уделять столько времени «Монстроскаутам», но её речь всё же заряжает тебя на +2 НАХОДЧИВОСТЬ.	Sure is inspiring! You're too busy flirting with your friends to dedicate that kind of time to Monster Scouts, but still, her speech instills you with +2 CREATIVITY.	
 						
 >>>	standard_scouthq3					
 >location	scouthq					
-	narrator		standard_scouthq3_PRE_1		That day, the Monster Scouts hike around the camp cleaning up litter to "respect nature" and stuff.	
-	narrator		standard_scouthq3_PRE_2		Nobody but Coach gives a damn about picking up trash, but it does quickly become a contest to find the coolest garbage!	
-	narrator		standard_scouthq3_PRE_3		Some find used condoms, others find weirdly-shaped fruit. You somehow find a Rembrandt. It's an original.	
-	narrator		standard_scouthq3_PRE_4		The mystery of how the Rembrandt ended up there will go on to trigger the most epic adventure you all will go on during this summer. But it won't happen on-screen.	
-	narrator		standard_scouthq3_PRE_5		But you still gain +2 CREATIVITY just by looking at it. So magnificent! 	
+	narrator		standard_scouthq3_PRE_1	В тот день «Монстроскауты» отправляются в поход по лагерю, убираая мусор, чтобы "уважать природу" и всё такое.	That day, the Monster Scouts hike around the camp cleaning up litter to "respect nature" and stuff.	
+	narrator		standard_scouthq3_PRE_2	Всем, кроме Тренера, нет плевать на уборку мусора, но это быстро превращается в конкурс на самую крутую находку!	Nobody but Coach gives a damn about picking up trash, but it does quickly become a contest to find the coolest garbage!	
+	narrator		standard_scouthq3_PRE_3	Кто-то находит использованные презервативы, кто-то — фрукты причудливой формы. А ты каким-то образом находишь картину Рембрандта. Оригинал.	Some find used condoms, others find weirdly-shaped fruit. You somehow find a Rembrandt. It's an original.	
+	narrator		standard_scouthq3_PRE_4	Тайна того, как Рембрандт там оказался, положит начало самому эпичному приключению, в которое вы все отправитесь этим летом. Правда, останется оно за кадром.	The mystery of how the Rembrandt ended up there will go on to trigger the most epic adventure you all will go on during this summer. But it won't happen on-screen.	
+	narrator		standard_scouthq3_PRE_5	Но ты всё равно получаешь +2 НАХОДЧИВОСТЬ, просто любуясь шедевром. Какое великолепие!	But you still gain +2 CREATIVITY just by looking at it. So magnificent! 	
 						
 >>>	standard_scouthq4					
 >location	scouthq					
