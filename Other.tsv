@@ -2027,39 +2027,39 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_scouthq4					
 >location	scouthq					
-	narrator		standard_scouthq4_PRE_1		That day in Monster Scouts, you all learn to identify different animal tracks.	
-	narrator		standard_scouthq4_PRE_2		First you practice identifying bears and deer, but then you start having to identify way more specific tracks.	
-	narrator		standard_scouthq4_PRE_3		You identify the tracks of a Sculptaur: half human, half sculptor. You follow the tracks until you find the legendary beast.	
-	narrator		standard_scouthq4_PRE_4		The Sculptaur teaches you the basics of sculpture. You gain +2 CREATIVITY!	
+	narrator		standard_scouthq4_PRE_1	В тот день в отряде «Монстроскаутов» вы все учитесь распознавать следы разных животных.	That day in Monster Scouts, you all learn to identify different animal tracks.	
+	narrator		standard_scouthq4_PRE_2	Сначала вы тренируетесь определять медведей и оленей, но затем вам приходится выслеживать куда более специфических существ.	First you practice identifying bears and deer, but then you start having to identify way more specific tracks.	
+	narrator		standard_scouthq4_PRE_3	Вы находите следы Скульптавра: наполовину человека, наполовину скульптора. Вы идёте по следу, пока не находите этого легендарного зверя.	You identify the tracks of a Sculptaur: half human, half sculptor. You follow the tracks until you find the legendary beast.	
+	narrator		standard_scouthq4_PRE_4	Скульптавр обучает вас основам скульптуры. Ты получаешь +2 НАХОДЧИВОСТЬ!	The Sculptaur teaches you the basics of sculpture. You gain +2 CREATIVITY!	
 						
 >>>	standard_scouthq5					
 >location	scouthq					
-	narrator		standard_scouthq5_PRE_1		That day in Monster Scouts, you all learn how to build scarecrows! That's vaguely nature-related, right?	
-	narrator		standard_scouthq5_PRE_2		You decide to take it a step further, though: you add a magical crystal you found in a cave last month to your scarecrow to turn it into a SENTIENT BEING.	
-	narrator		standard_scouthq5_PRE_3		The scarecrow is very grateful to have been made alive. You take your new friend out for a soda and have a very pleasant afternoon!	
-	narrator		standard_scouthq5_PRE_4		Then you're forced to disassemble him so the next group of Scouts can use the materials. Your scarecrow begs you not to relinquish your gift of life, but you're a dedicated Monster Scout first!	
-	narrator		standard_scouthq5_PRE_5		The Scouts appreciate your dedication to the organization. You're awarded +2 CREATIVITY!	
+	narrator		standard_scouthq5_PRE_1	В тот день в отряде «Монстроскаутов» вы все учитесь мастерить пугала! Это же вроде как связано с природой, да?	That day in Monster Scouts, you all learn how to build scarecrows! That's vaguely nature-related, right?	
+	narrator		standard_scouthq5_PRE_2	Но ты решаешь пойти ещё дальше: вставляешь в своё пугало магический кристалл, который наш%PRN_ел_ла_ли% в пещере в прошлом месяце, чтобы превратить его в РАЗУМНОЕ СУЩЕСТВО.	You decide to take it a step further, though: you add a magical crystal you found in a cave last month to your scarecrow to turn it into a SENTIENT BEING.	
+	narrator		standard_scouthq5_PRE_3	Пугало бесконечно благодарно за то, что ты вдохнул%PRN__а_и% в него жизнь. Ты ведёшь своего нового друга выпить газировки и вы чудесно проводите день!	The scarecrow is very grateful to have been made alive. You take your new friend out for a soda and have a very pleasant afternoon!	
+	narrator		standard_scouthq5_PRE_4	А затем тебе приходится разобрать его на части, чтобы следующая группа скаутов могла использовать эти материалы. Твоё пугало умоляет не лишать его дара жизни, но прежде всего ты — преданный своему делу Монстроскаут!	Then you're forced to disassemble him so the next group of Scouts can use the materials. Your scarecrow begs you not to relinquish your gift of life, but you're a dedicated Monster Scout first!	
+	narrator		standard_scouthq5_PRE_5	Скауты высоко ценят вашу верность организации. Ты получаешь +2 НАХОДЧИВОСТЬ!	The Scouts appreciate your dedication to the organization. You're awarded +2 CREATIVITY!	
 						
 >>>	standard_scouthq6					
 >location	scouthq					
-	narrator		standard_scouthq6_PRE_1		That day in Monster Scouts you all practice writing speeches in preparation for possibly being killed by a bear. You wanna get your last words right!	
-	narrator		standard_scouthq6_PRE_2		You decide to write a heartfelt poem dedicated to your favorite things in life: 	
-	narrator		standard_scouthq6_PRE_3		Monster Camp, the smell of rain, the bittersweet joy of watching the sun set for the very last time, and chicken tenders.	
-	narrator		standard_scouthq6_PRE_4		Everyone is moved by your poem; you're pretty sure you even make the nearby bears cry. You gain +2 CREATIVITY.	
+	narrator		standard_scouthq6_PRE_1	В тот день в отряде «Монстроскаутов» вы все тренируетесь писать речи на случай, если вас убьёт медведь. Последние слова должны прозвучать достойно!	That day in Monster Scouts you all practice writing speeches in preparation for possibly being killed by a bear. You wanna get your last words right!	
+	narrator		standard_scouthq6_PRE_2	Ты решаете написать проникновенное стихотворение, посвящённое вашим любимым вещам в жизни:	You decide to write a heartfelt poem dedicated to your favorite things in life: 	
+	narrator		standard_scouthq6_PRE_3	«Лагерю монстров», запаху дождя, светлой грусти от созерцания заката в последний раз и куриным стрипсам.	Monster Camp, the smell of rain, the bittersweet joy of watching the sun set for the very last time, and chicken tenders.	
+	narrator		standard_scouthq6_PRE_4	Твоё стихотворение трогает всех до глубины души; ты почти уверен%PRN__а_ы%, что довели до слёз даже медведей поблизости. Ты получаешь +2 НАХОДЧИВОСТЬ.	Everyone is moved by your poem; you're pretty sure you even make the nearby bears cry. You gain +2 CREATIVITY.	
 						
 >>>	standard_scouthq7					
 >location	scouthq					
-	narrator		standard_scouthq7_PRE_1		That day in Monster Scouts, you learn to make your very own clothes in the wild!	
-	narrator		standard_scouthq7_PRE_2		Someone suggests a fashion show, so afterwards you all put on your outfits and show them off.	
-	narrator		standard_scouthq7_PRE_3		If you'd known that that would be the result, you probably would've made something other than a leaf-and-stick thong and vine-woven nipple tassels...	
-	narrator		standard_scouthq7_PRE_4		Needless to say, nobody will be forgetting your performance anytime soon. You gain +2 CREATIVITY!	
+	narrator		standard_scouthq7_PRE_1	В тот день в отряде «Монстроскаутов» вы учитесь шить себе одежду в диких условиях!	That day in Monster Scouts, you learn to make your very own clothes in the wild!	
+	narrator		standard_scouthq7_PRE_2	Кто-то предлагает устроить модный показ, так что после занятия вы все надеваете свои наряды и выходите на подиум.	Someone suggests a fashion show, so afterwards you all put on your outfits and show them off.	
+	narrator		standard_scouthq7_PRE_3	Знай ты заранее, чем всё закончится, ты бы, наверное, смастерил%PRN__а_и% что-нибудь другое вместо стрингов из листьев и веточек и плетёных из лозы кисточек для сосков...	If you'd known that that would be the result, you probably would've made something other than a leaf-and-stick thong and vine-woven nipple tassels...	
+	narrator		standard_scouthq7_PRE_4	Само собой разумеется, твоё выступление ещё очень долго никто не забудет. Ты получаешь +2 НАХОДЧИВОСТЬ!	Needless to say, nobody will be forgetting your performance anytime soon. You gain +2 CREATIVITY!	
 						
 >>>	standard_scouthq8					
 >location	scouthq					
-	narrator		standard_scouthq8_PRE_1		That day in Monster Scouts, you make each other friendship bracelets!	
-	narrator		standard_scouthq8_PRE_2		...Except the Monster Scout leader pairs you randomly with your "friendship bracelet recipients", I guess so Larry the Lich doesn't feel left out for having no friends.	
-	narrator		standard_scouthq8_PRE_3		You get paired with Larry. Surprisingly, though, he's a great conversationalist, and he makes you a super heartfelt bracelet that imbues you with +2 CREATIVITY when you wear it!	
-	narrator		standard_scouthq8_PRE_4		Larry sure is nice... maybe there will come a day when he's cool enough to be your friend, or at least a romanceable summer fling option. But today is not that day!	
+	narrator		standard_scouthq8_PRE_1	В тот день в отряде «Монстроскаутов» вы плетёте друг другу браслеты дружбы!	That day in Monster Scouts, you make each other friendship bracelets!	
+	narrator		standard_scouthq8_PRE_2	...Вот только вожатый разбивает вас на пары с "получателями браслетов дружбы" случайным образом — видимо, чтобы Лич Ларри не чувствовал себя обделённым из-за того, что у него нет друзей.	...Except the Monster Scout leader pairs you randomly with your "friendship bracelet recipients", I guess so Larry the Lich doesn't feel left out for having no friends.	
+	narrator		standard_scouthq8_PRE_3	Тебе в пару достаётся Ларри. Но, как ни странно, он оказывается отличным собеседником и делает для тебя невероятно трогательный браслет, который наделяет +2 НАХОДЧИВОСТЬ, когда ты его надеваешь!	You get paired with Larry. Surprisingly, though, he's a great conversationalist, and he makes you a super heartfelt bracelet that imbues you with +2 CREATIVITY when you wear it!	
+	narrator		standard_scouthq8_PRE_4	Ларри и правда славный... может быть, однажды он станет достаточно крутым, чтобы стать твоим другом или хотя бы вариантом для летней интрижки. Но не сегодня!	Larry sure is nice... maybe there will come a day when he's cool enough to be your friend, or at least a romanceable summer fling option. But today is not that day!	
 						
 >>>	standard_scouthq9					
 >location	scouthq					
