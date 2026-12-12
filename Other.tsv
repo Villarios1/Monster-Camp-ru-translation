@@ -2063,158 +2063,158 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_scouthq9					
 >location	scouthq					
-	narrator		standard_scouthq9_PRE_1		That day in Monster Scouts, you learn to identify different berries!	
-	narrator		standard_scouthq9_PRE_2		You all search for berries and try to identify them. A blackberry, a blueberry...	
-	narrator		standard_scouthq9_PRE_3		But Rachel the Deer-Person finds a very weirdly shaped berry no one can identify. You all stare at it for hours. It's closer to abstract art than to a berry, somehow.	
-	narrator		standard_scouthq9_PRE_4		It's a true thinkpiece. It forces you to reflect on berry inequality, and although there are no easy answers to the questions it poses, you all gain +2 CREATIVITY from the experience.	
+	narrator		standard_scouthq9_PRE_1	В тот день в отряде «Монстроскаутов» вы учитесь различать разные ягоды!	That day in Monster Scouts, you learn to identify different berries!	
+	narrator		standard_scouthq9_PRE_2	Вы все бродите в поисках ягод и пытаетесь их определить. Ежевика, голубика...	You all search for berries and try to identify them. A blackberry, a blueberry...	
+	narrator		standard_scouthq9_PRE_3	Но Рэйчел Оленелюд находит ягоду настолько причудливой формы, что никто не может её опознать. Вы все пялитесь на неё часами. Каким-то образом она больше похожа на абстрактное искусство, чем на ягоду.	But Rachel the Deer-Person finds a very weirdly shaped berry no one can identify. You all stare at it for hours. It's closer to abstract art than to a berry, somehow.	
+	narrator		standard_scouthq9_PRE_4	Это настоящий арт-манифест. Она заставляет вас задуматься о ягодном неравенстве, и хотя на поставленные ею вопросы нет простых ответов, этот опыт приносит вам всем +2 НАХОДЧИВОСТЬ.	It's a true thinkpiece. It forces you to reflect on berry inequality, and although there are no easy answers to the questions it poses, you all gain +2 CREATIVITY from the experience.	
 						
 >>>	standard_scouthq10					
 >location	scouthq					
-	narrator		standard_scouthq10_PRE_1		You spend the day learning new skills with the Monster Scouts in order to earn badges!	
-	narrator		standard_scouthq10_PRE_2		You earn a badge for healing a wound only using the bark of a tree.	
-	narrator		standard_scouthq10_PRE_3		You earn a badge for writing poems in iambic pentameter.	
-	narrator		standard_scouthq10_PRE_4		You earn a badge for building a Blackberry using only real blackberries. 	
-	narrator		standard_scouthq10_PRE_5		Nice! Completing all of those unexpected and probably useless lessons earned you +2 CREATIVITY!	
+	narrator		standard_scouthq10_PRE_1	Весь день ты проводишь с «Монстроскаутами», осваивая новые навыки, чтобы заработать значки!	You spend the day learning new skills with the Monster Scouts in order to earn badges!	
+	narrator		standard_scouthq10_PRE_2	Ты получаешь значок за лечение раны с помощью одной лишь древесной коры.	You earn a badge for healing a wound only using the bark of a tree.	
+	narrator		standard_scouthq10_PRE_3	Ты получаешь значок за написание стихов пятистопным ямбом.	You earn a badge for writing poems in iambic pentameter.	
+	narrator		standard_scouthq10_PRE_4	Ты получаешь значок за сборку смартфона BlackBerry из настоящих ягод ежевики.	You earn a badge for building a Blackberry using only real blackberries. 	
+	narrator		standard_scouthq10_PRE_5	Круто! Прохождение всех этих неожиданных и, скорее всего, бесполезных уроков принесло тебе +2 НАХОДЧИВОСТЬ!	Nice! Completing all of those unexpected and probably useless lessons earned you +2 CREATIVITY!	
 						
 						
 >>>	standard_scouthq11					
 >location	scouthq					
-	narrator		standard_scouthq11_PRE_1		You spend all day trying to learn how to use the North Star to know your location and never get lost.	
-	narrator		standard_scouthq11_PRE_2		It's a fierce challenge, and everyone gets, like, super lost. You say fuck it and try to text the North Star to ask for directions. Maybe no one never asked?	
-	narrator		standard_scouthq11_PRE_3		Of course this achieves nothing. It's a star, and you should stop trying to resort to sheer absurdity to solve your problems.	
-	narrator		standard_scouthq11_PRE_4		You get no badge (no one does, it was all a trick test and it wasn't even nighttime); but Coach awards you with +2 CREATIVITY for your lateral thinking. 	
+	narrator		standard_scouthq11_PRE_1	Весь день вы пытаетесь научиться определять своё местоположение по Полярной звезде, чтобы никогда не теряться.	You spend all day trying to learn how to use the North Star to know your location and never get lost.	
+	narrator		standard_scouthq11_PRE_2	Испытание оказывается жестким, и все, типа, конкретно теряются. Ты говоришь "да пошло оно всё" и пытаешься написать Полярной звезде СМС, чтобы спросить дорогу. Вдруг до этого просто никто не додумался?	It's a fierce challenge, and everyone gets, like, super lost. You say fuck it and try to text the North Star to ask for directions. Maybe no one never asked?	
+	narrator		standard_scouthq11_PRE_3	Разумеется, это ни к чему не приводит. Это же звезда, и вам пора перестать решать свои проблемы с помощью откровенного абсурда.	Of course this achieves nothing. It's a star, and you should stop trying to resort to sheer absurdity to solve your problems.	
+	narrator		standard_scouthq11_PRE_4	Ты не получаешь значок (никто не получает: это был тест с подвохом, да и на дворе вообще-то была не ночь); но Тренер награждает тебя +2 НАХОДЧИВОСТЬ за нестандартное мышление.	You get no badge (no one does, it was all a trick test and it wasn't even nighttime); but Coach awards you with +2 CREATIVITY for your lateral thinking. 	
 						
 						
 >>>	standard_scouthq12					
 >location	scouthq					
-	narrator		standard_scouthq12_PRE_1		That day all the Scouts make a braid-chain as a teambuilding exercise. You learn all sorts of new ways to braid hair.	
-	narrator		standard_scouthq12_PRE_2		But the person braiding your hair accidentally ties an Infinity Knot into your head. There's no way to untie it. YOU CAN SEE INTO INFINITY.	
-	narrator		standard_scouthq12_PRE_3		But right before Coach gives you the worst haircut of your life, you see how all of your friends will die! It's useful in helping you eliminate David Davidson the Doomed Deer-Person from your romantic prospects.	
-	narrator		standard_scouthq12_PRE_4		You also watch every Marvel movie that will ever be released! You gain +2 CREATIVITY from witnessing so many plot twists.	
+	narrator		standard_scouthq12_PRE_1	В тот день все Скауты плетут друг другу косички по цепочке в качестве упражнения на тимбилдинг. Ты учишься всевозможным новым способам плетения волос.	That day all the Scouts make a braid-chain as a teambuilding exercise. You learn all sorts of new ways to braid hair.	
+	narrator		standard_scouthq12_PRE_2	Но тот, кто заплетает тебя, случайно завязывает у тебя на голове Узел Бесконечности. Его никак не распутать. ТЫ МОЖЕШЬ ЗАГЛЯНУТЬ В БЕСКОНЕЧНОСТЬ.	But the person braiding your hair accidentally ties an Infinity Knot into your head. There's no way to untie it. YOU CAN SEE INTO INFINITY.	
+	narrator		standard_scouthq12_PRE_3	Прямо перед тем, как Тренер сделает тебе худшую стрижку в твоей жизни, ты видишь, как умрут все твои друзья! Это оказывается полезным: помогает вычеркнуть Дэвида Дэвидсона, Обречённого Оленелюда, из списка твоих романтических интересов.	But right before Coach gives you the worst haircut of your life, you see how all of your friends will die! It's useful in helping you eliminate David Davidson the Doomed Deer-Person from your romantic prospects.	
+	narrator		standard_scouthq12_PRE_4	А ещё ты просматриваешь все фильмы Marvel, которые когда-либо выйдут! Ты получаешь +2 НАХОДЧИВОСТЬ, увидев столько сюжетных поворотов.	You also watch every Marvel movie that will ever be released! You gain +2 CREATIVITY from witnessing so many plot twists.	
 						
 >>>	standard_scouthq13					
 >location	scouthq					
-	narrator		standard_scouthq13_PRE_1		That day you happen to take the same Monster Scouts class as Mamimi the Oni Girl.	
-	narrator		standard_scouthq13_PRE_2		You didn't get good sleep last night, so you ask her if she has any of that weird energy drink she let you have once during high school.	
-	narrator		standard_scouthq13_PRE_3		She doesn't, but she does have some very strange-smelling coffee that could help. Where does this girl even FIND these weird-ass drinks?	
-	narrator		standard_scouthq13_PRE_4		The coffee is delicious, but it comes with side effects: you get an acquired fear of caterpillars and you grow +2 CREATIVITY in your hair.	
+	narrator		standard_scouthq13_PRE_1	В тот день вы с девушкой-они Мамими случайно оказываетесь на одном занятии у «Монстроскаутов».	That day you happen to take the same Monster Scouts class as Mamimi the Oni Girl.	
+	narrator		standard_scouthq13_PRE_2	Поскольку прошлой ночью тебе толком не удалось поспать, ты спрашиваешь её, нет ли у неё того самого странного энергетика, которым она однажды угостила тебя ещё в старшей школе.	You didn't get good sleep last night, so you ask her if she has any of that weird energy drink she let you have once during high school.	
+	narrator		standard_scouthq13_PRE_3	Его у неё нет, но есть весьма подозрительно пахнущий кофе, который может взбодрить. И где она только НАХОДИТ всю эту диковинную дрянь?	She doesn't, but she does have some very strange-smelling coffee that could help. Where does this girl even FIND these weird-ass drinks?	
+	narrator		standard_scouthq13_PRE_4	Кофе оказывается восхитительным, но не обходится без побочек: у тебя развивается внезапный страх перед гусеницами, а в волосах отростает +2 НАХОДЧИВОСТЬ.	The coffee is delicious, but it comes with side effects: you get an acquired fear of caterpillars and you grow +2 CREATIVITY in your hair.	
 						
 						
 >>>	standard_dome1					
 >location	dome					
-	narrator		standard_dome1_PRE_1		That day you play Competitive Spin The Bottle.	
-	narrator		standard_dome1_PRE_2		You must kiss a camper from Camp Rival Camp. It's a long, intense kiss in which your tongues wrestle mercilessly. 	
-	narrator		standard_dome1_PRE_3		You apply some unexpected biting (since that's currently very high on the meta) while holding the back of their head to prevent an untimely escape.	
-	narrator		standard_dome1_PRE_4		You win at kissing. It goes without saying you've earned +2 CHARM.	
+	narrator		standard_dome1_PRE_1	В тот день вы играете в «Бутылочку» на выбывание.	That day you play Competitive Spin The Bottle.	
+	narrator		standard_dome1_PRE_2	Тебе выпадает целоваться с кем-то из лагеря «Соперники». Это долгий, страстный поцелуй, в котором ваши языки беспощадно борются друг с другом.	You must kiss a camper from Camp Rival Camp. It's a long, intense kiss in which your tongues wrestle mercilessly. 	
+	narrator		standard_dome1_PRE_3	Ты пускаешь в ход неожиданные покусывания (поскольку это сейчас самый топ в мете) и придерживаешь партнёра за затылок, чтобы он не сбежал раньше времени.	You apply some unexpected biting (since that's currently very high on the meta) while holding the back of their head to prevent an untimely escape.	
+	narrator		standard_dome1_PRE_4	Ты побеждаешь в поцелуях. Само собой, это приносит тебе +2 ОБАЯНИЕ.	You win at kissing. It goes without saying you've earned +2 CHARM.	
 						
 >>>	standard_dome2					
 >location	dome					
-	narrator		standard_dome2_PRE_1		That day at the Camp Dome, you play hacky-sack. 	
-	narrator		standard_dome2_PRE_2		It's all fun and games (literally) until the hacky-sack falls and -- against all your knowledge of hacky-sacks' supposed composition -- it breaks upon hitting the floor. 	
-	narrator		standard_dome2_PRE_3		What the fuck? The good news is inside of it there's... +2 CHARM? You call dibs. 	
+	narrator		standard_dome2_PRE_1	В тот день под куполом лагеря вы играете в сокс.	That day at the Camp Dome, you play hacky-sack. 	
+	narrator		standard_dome2_PRE_2	Всё это лишь забавы и игры (буквально), пока сокс не падает и — вопреки твоим представлениям о том, из чего он вообще сделан — разбивается вдребезги при ударе о пол.	It's all fun and games (literally) until the hacky-sack falls and -- against all your knowledge of hacky-sacks' supposed composition -- it breaks upon hitting the floor. 	
+	narrator		standard_dome2_PRE_3	Какого чёрта? Но есть и хорошие новости: внутри него лежит... +2 ОБАЯНИЕ! Чур, моё!	What the fuck? The good news is inside of it there's... +2 CHARM? You call dibs. 	
 						
 >>>	standard_dome3					
 >location	dome					
-	narrator		standard_dome3_PRE_1		That day at the Camp Dome you play a game of tug-o-war. 	
-	narrator		standard_dome3_PRE_2		You see, tug-o-war is a harder game than it seems. It involves a lot of strategy, and there's a secret technique not everyone knows. It's... "you need to be strong".	
-	narrator		standard_dome3_PRE_3		You mastered this technique years ago, and so you win. The audience is cheering and roaring in joy while you salute them, victorious.	
-	narrator		standard_dome3_PRE_4		They throw roses at you. They throw their underwear. Someone throws you +2 CHARM, which you happily take. 	
+	narrator		standard_dome3_PRE_1	В тот день под куполом лагеря ты участвуешь в перетягивании каната.	That day at the Camp Dome you play a game of tug-o-war. 	
+	narrator		standard_dome3_PRE_2	Понимаете, перетягивание каната — игра куда более сложная, чем кажется на первый взгляд. Она требует тонкой стратегии, и тут есть один секретный приём, о котором знают далеко не все. Он звучит как... "нужно быть сильным".	You see, tug-o-war is a harder game than it seems. It involves a lot of strategy, and there's a secret technique not everyone knows. It's... "you need to be strong".	
+	narrator		standard_dome3_PRE_3	Ты освоил%PRN__а_и% эту технику ещё много лет назад, а потому побеждаешь. Зрители ликуют и ревут от восторга, пока ты, как триумфатор, приветствуешь их.	You mastered this technique years ago, and so you win. The audience is cheering and roaring in joy while you salute them, victorious.	
+	narrator		standard_dome3_PRE_4	В тебя бросают розы. В тебя бросают нижнее бельё. Кто-то бросает тебе +2 ОБАЯНИЕ, и ты с радостью забираешь его себе.	They throw roses at you. They throw their underwear. Someone throws you +2 CHARM, which you happily take. 	
 						
 >>>	standard_dome4					
 >location	dome					
-	narrator		standard_dome4_PRE_1		That day at the Camp Dome you all do thumb wars.	
-	narrator		standard_dome4_PRE_2		That means the campers are waging war against the Thumb Warriors, the supernaturally-buff thumb monsters from Camp Thumb. It's surprisingly terrifying.	
-	narrator		standard_dome4_PRE_3		You all were sure to lose -- but thanks to your quick thinking, you hatch a plan to fight the thumb warriors with their greatest weakness: PREDATORS WITHOUT OPPOSABLE THUMBS.	
-	narrator		standard_dome4_PRE_4		Some may say that your team siccing a pack of rabid mountain lions on the competitors is cheating, but you prefer the term "strategic". You gain +2 CHARM!	
+	narrator		standard_dome4_PRE_1	В тот день под куполом лагеря вы устраиваете битву на больших пальцах.	That day at the Camp Dome you all do thumb wars.	
+	narrator		standard_dome4_PRE_2	В смысле, все ребята в лагере ведут настоящую войну против Пальцевых Воителей — сверхъестественно накачанных пальцев-монстров из Лагеря Большого Пальца. Это до жути пугающее зрелище.	That means the campers are waging war against the Thumb Warriors, the supernaturally-buff thumb monsters from Camp Thumb. It's surprisingly terrifying.	
+	narrator		standard_dome4_PRE_3	Вы все были обречены на поражение, но благодаря твоей сообразительности у тебя созрел план: ударить по главному слабому месту Пальцевых Воителей. Это — ХИЩНИКИ БЕЗ ПРОТИВОПОСТАВЛЕННОГО БОЛЬШОГО ПАЛЬЦА.	You all were sure to lose -- but thanks to your quick thinking, you hatch a plan to fight the thumb warriors with their greatest weakness: PREDATORS WITHOUT OPPOSABLE THUMBS.	
+	narrator		standard_dome4_PRE_4	Кто-то может сказать, что натравить на соперников стаю бешеных горных львов — это жульничество, но ты предпочитаешь называть это "стратегией". Ты получаешь +2 ОБАЯНИЕ!	Some may say that your team siccing a pack of rabid mountain lions on the competitors is cheating, but you prefer the term "strategic". You gain +2 CHARM!	
 						
 >>>	standard_dome5					
 >location	dome					
-	narrator		standard_dome5_PRE_1		That day at the Camp Dome, you all play the classic children's game "The Floor Is Lava" with a twist: the floor is literally lava.	
-	narrator		standard_dome5_PRE_2		You're all hopping here and there, trying to survive the dangers of... you know... lava. But then one of your teammates falls.	
-	narrator		standard_dome5_PRE_3		He's sinking into the lava, dying a slow, agonizing death. You offer a hand but it's too late. Before disappearing under the hot lava he whispers his last words: 	
-	narrator		standard_dome5_PRE_4		"%CURRENTPLAYERNAME%... you... your hair looks great."	
-	narrator		standard_dome5_PRE_5		It does! You gain +2 CHARM from a nice compliment.	
+	narrator		standard_dome5_PRE_1	В тот день под куполом лагеря вы все играли в классическую детскую игру «Пол — это лава», но с одним нюансом: пол и правда был из лавы.	That day at the Camp Dome, you all play the classic children's game "The Floor Is Lava" with a twist: the floor is literally lava.	
+	narrator		standard_dome5_PRE_2	Вы скакали туда-сюда, пытаясь спастись от опасностей... ну... лавы. Но вдруг один из твоих товарищей по команде оступается и падает.	You're all hopping here and there, trying to survive the dangers of... you know... lava. But then one of your teammates falls.	
+	narrator		standard_dome5_PRE_3	Он погружается в лаву, умирая медленной, мучительной смертью. Ты протягиваешь ему руку, но уже слишком поздно. Прежде чем окончательно скрыться в раскалённой жиже, он шепчет свои предсмертные слова:	He's sinking into the lava, dying a slow, agonizing death. You offer a hand but it's too late. Before disappearing under the hot lava he whispers his last words: 	
+	narrator		standard_dome5_PRE_4	— %CURRENTPLAYERNAME%... у тебя... у тебя шикарные волосы.	"%CURRENTPLAYERNAME%... you... your hair looks great."	
+	narrator		standard_dome5_PRE_5	А ведь и правда! Приятный комплимент приносит тебе +2 ОБАЯНИЕ.	It does! You gain +2 CHARM from a nice compliment.	
 						
 >>>	standard_dome6					
 >location	dome					
-	narrator		standard_dome6_PRE_1		That day at the Camp Dome you play Never Have I Ever XTREME. Every time someone mentions something you've done, you have to cut a finger off.	
-	narrator		standard_dome6_PRE_2		But besides the finger part, this is finally a great time to brag about all the cool illegal things you've done!	
-	narrator		standard_dome6_PRE_3		You're the first out, and while they're sewing your digits back on, you get to regale your friends with stories of how you "robbed a bank while wearing your grandfather's skull as a hat."	
-	narrator		standard_dome6_PRE_4		You're so cool! Also, they sew you +2 CHARM to your left hand by mistake.	
+	narrator		standard_dome6_PRE_1	В тот день под куполом лагеря играли в «Я никогда не… ЭКСТРИМ». Каждый раз, когда кто-то называл то, что ты делал%PRN__а_и%, нужно было отрезать себе палец.	That day at the Camp Dome you play Never Have I Ever XTREME. Every time someone mentions something you've done, you have to cut a finger off.	
+	narrator		standard_dome6_PRE_2	Но если забыть про пальцы, это оказался отличный повод наконец-то похвастаться всеми крутыми незаконными делишками, которые ты провернул%PRN__а_и%!	But besides the finger part, this is finally a great time to brag about all the cool illegal things you've done!	
+	narrator		standard_dome6_PRE_3	Ты выбываешь перв%PRN_ым_ой_ыми%, и пока тебе пришивают отрезанные пальцы обратно, ты развлекаешь друзей историей о том, как "ограбил%PRN__а_и% банк, нацепив на голову череп собственного деда вместо шляпы".	You're the first out, and while they're sewing your digits back on, you get to regale your friends with stories of how you "robbed a bank while wearing your grandfather's skull as a hat."	
+	narrator		standard_dome6_PRE_4	Ну до чего же ты крут%PRN__а_ы%! А ещё тебе по ошибке пришили к левой руке +2 ОБАЯНИЕ.	You're so cool! Also, they sew you +2 CHARM to your left hand by mistake.	
 						
 >>>	standard_dome7					
 >location	dome					
-	narrator		standard_dome7_PRE_1		Today at Camp Dome, the game is Seven Minutes in Heaven XTREME.	
-	narrator		standard_dome7_PRE_2		You volunteer yourself as tribute for your camp. You put on some lip balm, ready for some hot kissing... but it seems you got the rules wrong.	
-	narrator		standard_dome7_PRE_3		In Seven Minutes in Heaven XTREME, they straight-up murder you and you need to stay in literal Heaven for seven minutes.	
-	narrator		standard_dome7_PRE_4		They stab you repeatedly. You're sure you're going to Hell... but no. Heaven is beautiful, it's all you ever wanted. You want to stay, but they bring you back to life.	
-	narrator		standard_dome7_PRE_5		You are cheered by your teammates, but you will never be the same after being taken from Heaven. You do look more heavenly, tho... and that translates into +2 CHARM. 	
+	narrator		standard_dome7_PRE_1	Сегодня под куполом лагеря играют в «Семь минут в раю: ЭКСТРИМ».	Today at Camp Dome, the game is Seven Minutes in Heaven XTREME.	
+	narrator		standard_dome7_PRE_2	Ты вызываешься добровольцем от своего отряда. Наносишь бальзам для губ в предвкушении жарких поцелуев... но, похоже, ты неправильно понял%PRN__а_и% правила.	You volunteer yourself as tribute for your camp. You put on some lip balm, ready for some hot kissing... but it seems you got the rules wrong.	
+	narrator		standard_dome7_PRE_3	В версии «Семь минут в раю: ЭКСТРИМ» тебя тупо убивают, и тебе нужно пробыть в самом настоящем Раю семь минут.	In Seven Minutes in Heaven XTREME, they straight-up murder you and you need to stay in literal Heaven for seven minutes.	
+	narrator		standard_dome7_PRE_4	Тебя многократно пыряют ножом. Ты уже на сто процентов уверен%PRN__а_ы%, что попадешь в Ад... но нет. Рай прекрасен, это всё, о чем только можно мечтать. Тебе хочется остаться, но тебя возвращают к жизни.	They stab you repeatedly. You're sure you're going to Hell... but no. Heaven is beautiful, it's all you ever wanted. You want to stay, but they bring you back to life.	
+	narrator		standard_dome7_PRE_5	Товарищи по команде радостно тебя приветствуют, но после того, как тебя вырвали из Рая, ты уже никогда не станешь прежн%PRN_им_ей_ими%. Впрочем, выглядишь ты теперь поистине неземным образом... а это дает +2 ОБАЯНИЕ.	You are cheered by your teammates, but you will never be the same after being taken from Heaven. You do look more heavenly, tho... and that translates into +2 CHARM. 	
 						
 >>>	standard_dome8					
 >location	dome					
-	narrator		standard_dome8_PRE_1		While you're in the throes of battle at the Camp Dome, one of your teammates suddenly gets shot by three swift arrows.	
-	narrator		standard_dome8_PRE_2		While slowly dying, he asks you to take the +2 CHARM he had hanging around his neck in a silver locket.	
-	narrator		standard_dome8_PRE_3		It's a family heirloom. He wants you to take it to his father and tell him his son died in battle. 	
-	narrator		standard_dome8_PRE_4		While crying, you promise to do so. You'll honor his death.	
-	narrator		standard_dome8_PRE_5		Thing is, later you end up binge-watching 15 episodes of Garfield back to back, and you totally forget about your promise. Oopsies. 	
+	narrator		standard_dome8_PRE_1	В самый разгар битвы под куполом лагеря в одного из твоих товарищей по команде внезапно прилетают три быстрые стрелы.	While you're in the throes of battle at the Camp Dome, one of your teammates suddenly gets shot by three swift arrows.	
+	narrator		standard_dome8_PRE_2	Медленно умирая, он просит тебя забрать +2 ОБАЯНИЕ, которые висели у него на шее в серебряном медальоне.	While slowly dying, he asks you to take the +2 CHARM he had hanging around his neck in a silver locket.	
+	narrator		standard_dome8_PRE_3	Это семейная реликвия. Он хочет, чтобы ты отнес%PRN__ла_ли% медальон его отцу и передал%PRN__а_и%, что его сын пал в бою.	It's a family heirloom. He wants you to take it to his father and tell him his son died in battle. 	
+	narrator		standard_dome8_PRE_4	Обливаясь слезами, ты обещаешь так и сделать. Ты почтишь его память.	While crying, you promise to do so. You'll honor his death.	
+	narrator		standard_dome8_PRE_5	Но вот незадача: позже ты залипаешь на 15 серий «Гарфилда» подряд и напрочь забываешь о своем обещании. Упс.	Thing is, later you end up binge-watching 15 episodes of Garfield back to back, and you totally forget about your promise. Oopsies. 	
 						
 >>>	standard_dome9					
 >location	dome					
-	narrator		standard_dome9_PRE_1		That day at the Camp Dome you're doing some classic battle royale. Lots of fun and murder!	
-	narrator		standard_dome9_PRE_2		You've cornered another player, who begs you to spare her life. 	
-	narrator		standard_dome9_PRE_3		You decide to spare her, but you still shoot an arrow in her spleen. Little-known fact: people store excess CHARM in there.	
-	narrator		standard_dome9_PRE_4		She starts bleeding CHARM, so you take +2 CHARM and drink it. It refreshes you and makes your skin clearer.	
+	narrator		standard_dome9_PRE_1	В тот день под куполом лагеря вы устраиваете классическую королевскую битву. Куча веселья и убийств!	That day at the Camp Dome you're doing some classic battle royale. Lots of fun and murder!	
+	narrator		standard_dome9_PRE_2	Ты загоняешь в угол другую участницу, и она умоляет пощадить её.	You've cornered another player, who begs you to spare her life. 	
+	narrator		standard_dome9_PRE_3	Ты решаешь сохранить ей жизнь, но всё же пускаешь ей стрелу прямо в селезёнку. Малоизвестный факт: именно там люди хранят излишки ОБАЯНИЯ.	You decide to spare her, but you still shoot an arrow in her spleen. Little-known fact: people store excess CHARM in there.	
+	narrator		standard_dome9_PRE_4	У неё начинает кровоточить ОБАЯНИЕ, так что ты собираешь +2 ОБАЯНИЕ и выпиваешь их. Это отлично освежает и делает твою кожу чище.	She starts bleeding CHARM, so you take +2 CHARM and drink it. It refreshes you and makes your skin clearer.	
 						
 >>>	standard_dome10					
 >location	dome					
-	narrator		standard_dome10_PRE_1		Today, you're playing the most dangerous Camp Dome game of all... CHARM WARS!	
-	narrator		standard_dome10_PRE_2		The rules are simple: you must gain CHARM by the end of the round, or YOU WILL DIE INSTANTLY.	
-	narrator		standard_dome10_PRE_3		%CURRENTPLAYERNAME%, you better earn some charm quick! Like, in the next ten seconds or YOU'RE GONNA FUCKING DIE HOLY SHIT EARN SOME CHARM ALREADY--!	
-	narrator		standard_dome10_PRE_4		Oh! Okay, thank God. You just earned +2 CHARM. Phew, that was WAY too close!	
+	narrator		standard_dome10_PRE_1	Сегодня вы играете в самую опасную игру под куполом лагеря... ВОЙНЫ ОБАЯНИЯ!	Today, you're playing the most dangerous Camp Dome game of all... CHARM WARS!	
+	narrator		standard_dome10_PRE_2	Правила просты: ты должен%PRN__а_ы% получить ОБАЯНИЕ до конца раунда, иначе ТЫ УМРЁШЬ НА МЕСТЕ.	The rules are simple: you must gain CHARM by the end of the round, or YOU WILL DIE INSTANTLY.	
+	narrator		standard_dome10_PRE_3	%CURRENTPLAYERNAME%, тебе лучше поскорее заработать немного обаяния! Ну, типа, в ближайшие десять секунд, иначе ТЕБЕ, ЧЁРТ ВОЗЬМИ, КРАНТЫ, ТВОЮ Ж МАТЬ, ЗАРАБОТАЙ УЖЕ ОБАЯНИЕ!..	%CURRENTPLAYERNAME%, you better earn some charm quick! Like, in the next ten seconds or YOU'RE GONNA FUCKING DIE HOLY SHIT EARN SOME CHARM ALREADY--!	
+	narrator		standard_dome10_PRE_4	О! Ладно, слава богу. Ты только что получил%PRN__а_и% +2 ОБАЯНИЕ. Фух, это было СЛИШКОМ близко!	Oh! Okay, thank God. You just earned +2 CHARM. Phew, that was WAY too close!	
 						
 >>>	standard_dome11					
 >location	dome					
-	narrator		standard_dome11_PRE_1		That day you join the merciless trials of the Camp Dome.	
-	narrator		standard_dome11_PRE_2		Your team is faced with a potato sack race.	
-	narrator		standard_dome11_PRE_3		It seems easy... but this is THE CAMP DOME, and so the potato sacks are filled with swarms of bees!	
-	narrator		standard_dome11_PRE_4		Your teammates are discouraged, both because they are not fond of bees and because the enemy team is mostly comprised by sentient bees (aren't all bees sentient anyway?), giving them a clear advantage over you.	
-	narrator		standard_dome11_PRE_5		It all looks dire for you... but you use your cunning and remind the enemy team that the bee population of Earth is inexplicably decreasing and bees are heading towards unavoidable extinction!	
-	narrator		standard_dome11_PRE_6		This fact really messes with the enemy team's heads, giving you the edge you need to win. Your nasty leadership skills grant you +2CHARM!	
+	narrator		standard_dome11_PRE_1	В тот день ты присоединяешься к беспощадным испытаниям под куполом лагеря.	That day you join the merciless trials of the Camp Dome.	
+	narrator		standard_dome11_PRE_2	Твоей команде предстоит бег в мешках.	Your team is faced with a potato sack race.	
+	narrator		standard_dome11_PRE_3	Кажется, что всё просто... но это ЖЕ КУПОЛ ЛАГЕРЯ, поэтому мешки из-под картошки набиты целыми роями пчёл!	It seems easy... but this is THE CAMP DOME, and so the potato sacks are filled with swarms of bees!	
+	narrator		standard_dome11_PRE_4	Твои товарищи по команде падают духом — как потому, что не особо жалуют пчёл, так и потому, что команда противников в основном состоит из разумных пчёл (а разве не все пчёлы и так разумны?), что даёт им явное преимущество над вами.	Your teammates are discouraged, both because they are not fond of bees and because the enemy team is mostly comprised by sentient bees (aren't all bees sentient anyway?), giving them a clear advantage over you.	
+	narrator		standard_dome11_PRE_5	Положение кажется отчаянным... но ты проявляешь хитрость и напоминаешь команде соперников, что популяция пчёл на Земле необъяснимо сокращается и пчёлы движутся к неизбежному вымиранию!	It all looks dire for you... but you use your cunning and remind the enemy team that the bee population of Earth is inexplicably decreasing and bees are heading towards unavoidable extinction!	
+	narrator		standard_dome11_PRE_6	Этот факт знатно бьёт противникам по мозгам, давая тебе необходимое преимущество для победы. Твои подлые лидерские качества приносят тебе +2 ОБАЯНИЕ!	This fact really messes with the enemy team's heads, giving you the edge you need to win. Your nasty leadership skills grant you +2CHARM!	
 						
 >>>	standard_dome12					
 >location	dome					
-	narrator		standard_dome12_PRE_1		Today at the Camp Dome, the game is Charades XTREME.	
-	narrator		standard_dome12_PRE_2		It's just regular charades, but apparently they love to stick "XTREME" onto any classic game. 	
-	narrator		standard_dome12_PRE_3		It's your turn, and you get "THIRD TIME'S THE CHARM". "Third" is easy to convey just by using your fingers. 	
-	narrator		standard_dome12_PRE_4		But "Charm" is harder... to get your team to guess it right, you act as if you were more charming than you really are.	
-	narrator		standard_dome12_PRE_5		You manage to do that, gain +2 CHARM by playing that role, and bring your team to victory. Hooray!	
+	narrator		standard_dome12_PRE_1	Сегодня под куполом лагеря играют в «Крокодила ЭКСТРИМ».	Today at the Camp Dome, the game is Charades XTREME.	
+	narrator		standard_dome12_PRE_2	Это обычный «Крокодил», но тут, судя по всему, обожают лепить слово "ЭКСТРИМ" к любой классической игре.	It's just regular charades, but apparently they love to stick "XTREME" onto any classic game. 	
+	narrator		standard_dome12_PRE_3	Твоя очередь, и тебе выпадает фраза «Обаятельная восьмёрка». "Восьмёрку" легко показать на пальцах.	It's your turn, and you get "THIRD TIME'S THE CHARM". "Third" is easy to convey just by using your fingers. 	
+	narrator		standard_dome12_PRE_4	А вот с "Обаятельная" всё сложнее... Чтобы твоя команда угадала слово, ты начинаешь вести себя так, будто ты гораздо обаятельнее, чем есть на самом деле.	But "Charm" is harder... to get your team to guess it right, you act as if you were more charming than you really are.	
+	narrator		standard_dome12_PRE_5	У тебя это получается, ты получаешь +2 ОБАЯНИЕ, отыгрывая эту роль, и приносишь команде победу. Ура!	You manage to do that, gain +2 CHARM by playing that role, and bring your team to victory. Hooray!	
 						
 >>>	standard_dome13					
 >location	dome					
-	narrator		standard_dome13_PRE_1		You're huddled behind a bullet bunker in the throes of a tail tag battle royale against Camp Rival Camp. You're sure that this is the end.	
-	narrator		standard_dome13_PRE_2		You've lived a good life, you think. Next to you is a Camp Rival Camp member, shivering and crying and out of ammo (why guns are part of tail tag is beyond your comprehension).	
-	narrator		standard_dome13_PRE_3		"Is this where we die, %CURRENTPLAYERNAME%?" they sob. "Why couldn't Camp Spooky and Camp Rival Camp just make love and not war?"	
-	narrator		standard_dome13_PRE_4		You reach for them, as if to bring them into a tender kiss... and as soon as they're in your grasp, you take their tail. 	
-	narrator		standard_dome13_PRE_5		FUCK YEAH! That gives Camp Spooky the win! Everyone saw your sexy ruse, which also gives you +2 CHARM.	
+	narrator		standard_dome13_PRE_1	Ты жмёшься за укрытием от пуль в самом разгаре королевской битвы в «хвостики» против лагеря «Соперники». Тебе кажется, что это конец.	You're huddled behind a bullet bunker in the throes of a tail tag battle royale against Camp Rival Camp. You're sure that this is the end.	
+	narrator		standard_dome13_PRE_2	«Я прожил%PRN__а_и% хорошую жизнь», — думаешь ты. Рядом с тобой трясётся и рыдает кто-то из лагеря «Соперники», у которого кончились патроны (какого чёрта в игре в «хвостики» вообще есть огнестрел, вне твоего понимания).	You've lived a good life, you think. Next to you is a Camp Rival Camp member, shivering and crying and out of ammo (why guns are part of tail tag is beyond your comprehension).	
+	narrator		standard_dome13_PRE_3	— Неужели мы здесь умрём, %CURRENTPLAYERNAME%? — всхлипывает он. — Почему «Жуткий лагерь» и лагерь «Соперники» не могли просто заниматься любовью, а не войной?	"Is this where we die, %CURRENTPLAYERNAME%?" they sob. "Why couldn't Camp Spooky and Camp Rival Camp just make love and not war?"	
+	narrator		standard_dome13_PRE_4	Ты тянешься к нему, словно собираясь слиться с ним в нежном поцелуе... и как только он оказывается в твоих объятиях, ты срываешь его хвост.	You reach for them, as if to bring them into a tender kiss... and as soon as they're in your grasp, you take their tail. 	
+	narrator		standard_dome13_PRE_5	ОХРЕНЕТЬ, ДА! Это приносит «Жуткому лагерю» победу! Все видели твою сексуальную уловку, что также даёт тебе +2 ОБАЯНИЕ.	FUCK YEAH! That gives Camp Spooky the win! Everyone saw your sexy ruse, which also gives you +2 CHARM.	
 						
 >>>	standard_dome14					
 >location	dome					
-	narrator		standard_dome14_PRE_1		That day, a fun and zany scavenger hunt awaits you at the Camp Dome.	
-	narrator		standard_dome14_PRE_2		Last night, the counselors stole your organs while you were asleep, and you have to solve the scavenger hunt clues to get them back! Isn't that fun? No? TOO BAD!	
-	narrator		standard_dome14_PRE_3		You make the best of the situation by stealing your hotter friends' organs in place of your own. You get +10 EVIL from Dmitri's liver! 	
-	narrator		standard_dome14_PRE_4		You also find a very strange gland, and against common sense you shove it up your nose. It secretes +2 CHARM.	
+	narrator		standard_dome14_PRE_1	В этот день под куполом лагеря тебя ждёт весёлая и безбашенная охота за сокровищами.	That day, a fun and zany scavenger hunt awaits you at the Camp Dome.	
+	narrator		standard_dome14_PRE_2	Прошлой ночью вожатые вырезали твои органы, пока ты спал%PRN__а_и%, и теперь тебе нужно разгадать все загадки квеста, чтобы вернуть их! Разве не весело? Нет? ТВОИ ПРОБЛЕМЫ!	Last night, the counselors stole your organs while you were asleep, and you have to solve the scavenger hunt clues to get them back! Isn't that fun? No? TOO BAD!	
+	narrator		standard_dome14_PRE_3	Ты выжимаешь из ситуации максимум, воруя органы своих более горячих друзей взамен своих. Печень Дмитрия даёт тебе +10 к ЗЛУ!	You make the best of the situation by stealing your hotter friends' organs in place of your own. You get +10 EVIL from Dmitri's liver! 	
+	narrator		standard_dome14_PRE_4	Ещё ты находишь крайне странную железу и вопреки здравому смыслу запихиваешь её себе в нос. Она выделяет +2 ОБАЯНИЕ.	You also find a very strange gland, and against common sense you shove it up your nose. It secretes +2 CHARM.	
 						
 >>>	standard_dome15					
 >location	dome					
-	narrator		standard_dome15_PRE_1		It's a typical bloody Camp Dome battle royale. While you're hiding to catch a breath, a severed fist flies through the air and lands in your lap.	
-	narrator		standard_dome15_PRE_2		You unfold it. The fist was holding a tarnished silver locket containing the photo of a loved one, likely waiting for the hand's former owner to return home safely.	
-	narrator		standard_dome15_PRE_3		You toss that behind you and also find a crumpled-up coupon redeemable for +2 CHARM at Pedro's Pastrami Paradise!	
-	narrator		standard_dome15_PRE_4		Rad! Thanks, mysterious hand!	
+	narrator		standard_dome15_PRE_1	Обычная кровавая королевская битва под куполом лагеря. Пока ты прячешься, чтобы перевести дух, по воздуху пролетает оторванный кулак и приземляется прямо тебе на колени.	It's a typical bloody Camp Dome battle royale. While you're hiding to catch a breath, a severed fist flies through the air and lands in your lap.	
+	narrator		standard_dome15_PRE_2	Ты разжимаешь его пальцы. Внутри оказывается потускневший серебряный медальон с фотографией любимого человека, который, наверняка, ждёт, когда бывший владелец руки благополучно вернётся домой.	You unfold it. The fist was holding a tarnished silver locket containing the photo of a loved one, likely waiting for the hand's former owner to return home safely.	
+	narrator		standard_dome15_PRE_3	Ты швыряешь эту безделушку за спину, а в ладони находишь ещё и помятый купон на +2 ОБАЯНИЕ в «Пастрами-раю Педро»!	You toss that behind you and also find a crumpled-up coupon redeemable for +2 CHARM at Pedro's Pastrami Paradise!	
+	narrator		standard_dome15_PRE_4	Крутяк! Спасибо, загадочная рука!	Rad! Thanks, mysterious hand!	
 						
 >>>	standard_dome16					
 >location	dome					
-	narrator		standard_dome16_PRE_1		Another day at Camp Dome, another day trying to survive a deadly battle royale game.	
-	narrator		standard_dome16_PRE_2		You manage to murder ten people in twenty minutes. What a feat. 	
-	narrator		standard_dome16_PRE_3		The audience roars. This will certainly give you a lot of BOLDNESS.	
-	narrator		standard_dome16_PRE_4		But wait! The Camp Dome shouldn't make you gain BOLDNESS, but CHARM! Even if that doesn't make sense! You want CHARM!	
-	narrator		standard_dome16_PRE_5		You think quickly and make a fancy hat out of the guts of a corpse. The audience is wowed and grants you +2 CHARM. Much better!	
+	narrator		standard_dome16_PRE_1	Очередной день под куполом лагеря, очередная попытка выжить в смертельной королевской битве.	Another day at Camp Dome, another day trying to survive a deadly battle royale game.	
+	narrator		standard_dome16_PRE_2	Тебе удаётся прикончить десятерых за двадцать минут. Вот это подвиг.	You manage to murder ten people in twenty minutes. What a feat. 	
+	narrator		standard_dome16_PRE_3	Толпа ревёт от восторга. За такое тебе точно отсыплют кучу СМЕЛОСТИ.	The audience roars. This will certainly give you a lot of BOLDNESS.	
+	narrator		standard_dome16_PRE_4	Но погоди! Купол лагеря должен давать тебе не СМЕЛОСТЬ, а ОБАЯНИЕ! Даже если в этом нет никакого смысла! Тебе нужно ОБАЯНИЕ!	But wait! The Camp Dome shouldn't make you gain BOLDNESS, but CHARM! Even if that doesn't make sense! You want CHARM!	
+	narrator		standard_dome16_PRE_5	Ты быстро соображаешь и мастеришь из чьих-то потрохов модную шляпку. Публика в полном отпаде и награждает тебя +2 ОБАЯНИЕ. Так-то лучше!	You think quickly and make a fancy hat out of the guts of a corpse. The audience is wowed and grants you +2 CHARM. Much better!	
