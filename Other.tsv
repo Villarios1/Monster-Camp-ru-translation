@@ -1696,44 +1696,44 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 						
 >>>	standard_woods1					
 >location	woods					
-	narrator		standard_woods1_PRE_1	------Во время похода по лесу вы натыкаетесь на кучу вкусных съедобных грибов!	While hiking through the woods, you come across a bunch of delicious edible mushrooms!	
-	narrator		standard_woods1_PRE_2	Ну... вы, во всяком случае, считаете их съедобными. В смысле, вы их съели.	Well... you think they're edible anyway. I mean, you ate them.	
-	narrator		standard_woods1_PRE_3	Совершенно не по теме, вы также встречаете древнего всемогущего бога, обладающего непреходящим разумом и почему-то очень увлеченного вейпорвейвом.	On a completely unrelated note, you also meet an ancient all-powerful god who's timelessly intelligent, and also really into vaporwave for some reason.	
-	narrator		standard_woods1_PRE_4	Ты получаешь +2 СООБРАЗИТЕЛЬНОСТЬ за крутой разговор с богом вейпорвейва!	You gain +2 SMARTS from your dope conversation with the vaporwave god!	
+	narrator		standard_woods1_PRE_1	Во время прогулки по лесу ты натыкаешься на целую поляну вкуснейших съедобных грибов!	While hiking through the woods, you come across a bunch of delicious edible mushrooms!	
+	narrator		standard_woods1_PRE_2	Ну... по крайней мере, тебе кажется, что они съедобные. В смысле, ты их съел%PRN__а_и%.	Well... you think they're edible anyway. I mean, you ate them.	
+	narrator		standard_woods1_PRE_3	А ещё, совершенно случайно и без какой-либо связи с этим, ты встречаешь древнего всемогущего бога с неподвластным времени интеллектом, но который при этом почему-то всерьёз увлекается вейпорвейвом	On a completely unrelated note, you also meet an ancient all-powerful god who's timelessly intelligent, and also really into vaporwave for some reason.	
+	narrator		standard_woods1_PRE_4	Ты получаешь +2 СОБРАЗИТЕЛЬНОСТЬ за улётный разговор с богом вейпорвейва!	You gain +2 SMARTS from your dope conversation with the vaporwave god!	
 						
 >>>	standard_woods2					
 >location	woods					
-	narrator		standard_woods2_PRE_1		During your hike through the woods, you find a baby bird that's fallen out of his nest!	
-	narrator		standard_woods2_PRE_2		You nurse him back to health with some delicious trail mix. You also give him some great advice on puberty and how to do his taxes when he grows up.	
-	narrator		standard_woods2_PRE_3		Then the mama bird finds you... and she is PISSED that you're holding her baby. She tries to peck your eyes out, but you fight her off!	
-	narrator		standard_woods2_PRE_4		You've learned an important lesson today: don't fuck with birds. You gain +2 SMARTS.	
+	narrator		standard_woods2_PRE_1	Во время похода по лесу ты находишь птенца, выпавшего из гнезда!	During your hike through the woods, you find a baby bird that's fallen out of his nest!	
+	narrator		standard_woods2_PRE_2	Ты выхаживаешь его вкуснейшей смесью орехов и сухофруктов. А заодно даёшь ему пару отличных советов о половом созревании и о том, как платить налоги, когда он вырастет.	You nurse him back to health with some delicious trail mix. You also give him some great advice on puberty and how to do his taxes when he grows up.	
+	narrator		standard_woods2_PRE_3	Но тут тебя находит мама-птица... и она В ЯРОСТИ от того, что ты держишь её малыша. Она пытается выклевать тебе глаза, но ты отбиваешься!	Then the mama bird finds you... and she is PISSED that you're holding her baby. She tries to peck your eyes out, but you fight her off!	
+	narrator		standard_woods2_PRE_4	Сегодня ты усвоил%PRN__а_и% важный урок: не связывайся с птицами. Ты получаешь +2 СОБРАЗИТЕЛЬНОСТЬ.	You've learned an important lesson today: don't fuck with birds. You gain +2 SMARTS.	
 						
 >>>	standard_woods3					
 >location	woods					
-	narrator		standard_woods3_PRE_1		Today you decide to hike ALL THE WAY across the woods. You wanna see what's on the other side!	
-	narrator		standard_woods3_PRE_2		It's a long, treacherous hike... that ends up only taking an hour. I guess these woods aren't that big after all. How do you and your friends get lost in them so often?	
-	narrator		standard_woods3_PRE_3		Anyway, it turns out there's a library on the other side of the woods. You go in and read some books or something and gain +2 SMARTS!	
+	narrator		standard_woods3_PRE_1	Сегодня ты решаешь пройти лес НАСКВОЗЬ. Тебе хочется узнать, что же находится на другой стороне!	Today you decide to hike ALL THE WAY across the woods. You wanna see what's on the other side!	
+	narrator		standard_woods3_PRE_2	Это долгий, опасный поход... который в итоге занимает всего час. Похоже, этот лес всё-таки не такой уж и большой. Как вы с друзьями вообще умудряетесь так часто в нём теряться?	It's a long, treacherous hike... that ends up only taking an hour. I guess these woods aren't that big after all. How do you and your friends get lost in them so often?	
+	narrator		standard_woods3_PRE_3	В общем, оказывается, что по ту сторону леса стоит библиотека. Ты заходишь внутрь, читаешь какие-то книжки или типа того и получаешь +2 СОБРАЗИТЕЛЬНОСТЬ!	Anyway, it turns out there's a library on the other side of the woods. You go in and read some books or something and gain +2 SMARTS!	
 						
 >>>	standard_woods4					
 >location	woods					
-	narrator		standard_woods4_PRE_1		That day, you get lost hiking in the woods. You use the stars, AKA nature's compass, to get back to camp.	
-	narrator		standard_woods4_PRE_2		The stars actually teach you all sorts of things! Like how one of the stars in Orion's belt is actually a nebula!	
-	narrator		standard_woods4_PRE_3		The stars also teach you Italian, the quadratic formula, and the true meaning of friendship!	
-	narrator		standard_woods4_PRE_4		Wow, the stars sure are smart! And they give you +2 SMARTS!	
+	narrator		standard_woods4_PRE_1	В тот день ты теряешься во время прогулки по лесу. Чтобы вернуться в лагерь, ты используешь звёзды, так сказать, природный компас.	That day, you get lost hiking in the woods. You use the stars, AKA nature's compass, to get back to camp.	
+	narrator		standard_woods4_PRE_2	Вообще-то звёзды учат тебя куче всяких вещей! Например, тому, что одна из звёзд в Поясе Ориона на самом деле — туманность!	The stars actually teach you all sorts of things! Like how one of the stars in Orion's belt is actually a nebula!	
+	narrator		standard_woods4_PRE_3	А ещё звёзды учат тебя итальянскому языку, формуле корней квадратного уравнения и истинному смыслу дружбы!	The stars also teach you Italian, the quadratic formula, and the true meaning of friendship!	
+	narrator		standard_woods4_PRE_4	Ого, звёзды и правда такие умные! И они дают тебе +2 СОБРАЗИТЕЛЬНОСТЬ!	Wow, the stars sure are smart! And they give you +2 SMARTS!	
 						
 >>>	standard_woods5					
 >location	woods					
-	narrator		standard_woods5_PRE_1		While you're hiking through the woods, you accidentally step on a pile of leaves covering a MASSIVE HOLE!	
-	narrator		standard_woods5_PRE_2		IT WAS A TRAP! An evil goblin hunter (is it a goblin who hunts or someone who hunts goblins? YOU'LL NEVER KNOW) appears. They were the one who put the trap in there.	
-	narrator		standard_woods5_PRE_3		This is it, you're done. You get ready to embrace death... but the goblin hunter only set the trap to get someone to help them to do their math homework. 	
-	narrator		standard_woods5_PRE_4		They'll only let you leave if you help them. You don't have any other option here. It's a bit boring, but you actually learn some useful calculus. You gain +2 SMARTS.	
+	narrator		standard_woods5_PRE_1	Прогуливаясь по лесу, ты случайно наступаешь на кучу листьев, прикрывающую ОГРОМНУЮ ЯМУ!	While you're hiking through the woods, you accidentally step on a pile of leaves covering a MASSIVE HOLE!	
+	narrator		standard_woods5_PRE_2	ЭТО БЫЛА ЛОВУШКА! Появляется злобный гоблинский охотник (гоблин-охотник, или охотник на гоблинов? ТЫ НИКОГДА НЕ УЗНАЕШЬ). Именно он устроил эту западню.	IT WAS A TRAP! An evil goblin hunter (is it a goblin who hunts or someone who hunts goblins? YOU'LL NEVER KNOW) appears. They were the one who put the trap in there.	
+	narrator		standard_woods5_PRE_3	Ну вот и всё, тебе конец. Ты уже готовишься принять смерть... но гоблинский охотник поставил ловушку только ради того, чтобы поймать кого-нибудь, кто поможет ему с домашкой по математике.	This is it, you're done. You get ready to embrace death... but the goblin hunter only set the trap to get someone to help them to do their math homework. 	
+	narrator		standard_woods5_PRE_4	Он отпустит тебя, только если ты поможешь. Другого выбора нет. Немного скучновато, но ты на самом деле узнаёшь кое-что полезное из матана. Ты получаешь +2 СООБРАЗИТЕЛЬНОСТЬ.	They'll only let you leave if you help them. You don't have any other option here. It's a bit boring, but you actually learn some useful calculus. You gain +2 SMARTS.	
 						
 >>>	standard_woods6					
 >location	woods					
-	narrator		standard_woods6_PRE_1		You hike deep into the woods and find a mysterious journal with the number 3 on it half-buried in the dirt!	
-	narrator		standard_woods6_PRE_2		Inside is tons of information on local monsters and how to defeat them. It covers gnomes, psychics, time-travelers, Illuminati-shaped demons...	
-	narrator		standard_woods6_PRE_3		...What a boring journal! Where's the drama? Where's the inner thoughts and insecurities about school crushes?!	
-	narrator		standard_woods6_PRE_4		Whoever wrote this journal knew nothing about how journals work. You gain no FUN from this, but you surely get +2 SMARTS. Boring. 	
+	narrator		standard_woods6_PRE_1	Ты забираешься в самую глушь леса и находишь наполовину зарытый в землю таинственный дневник с цифрой 3 на обложке!	You hike deep into the woods and find a mysterious journal with the number 3 on it half-buried in the dirt!	
+	narrator		standard_woods6_PRE_2	Внутри куча информации о местных монстрах и о том, как их победить. Там есть и про гномов, и про экстрасенсов, и про путешественников во времени, и про демонов в виде символа иллюминатов...	Inside is tons of information on local monsters and how to defeat them. It covers gnomes, psychics, time-travelers, Illuminati-shaped demons...	
+	narrator		standard_woods6_PRE_3	...Какой скучный дневник! Где драма? Где сокровенные мысли и переживания из-за школьных влюблённостей?!	...What a boring journal! Where's the drama? Where's the inner thoughts and insecurities about school crushes?!	
+	narrator		standard_woods6_PRE_4	Кто бы ни написал этот дневник, он понятия не имел, как их вообще нужно вести. ЗАДОРА ты от этого не получишь, зато точно прибавится +2 СООБРАЗИТЕЛЬНОСТЬ. Скукота.	Whoever wrote this journal knew nothing about how journals work. You gain no FUN from this, but you surely get +2 SMARTS. Boring. 	
 						
 >>>	standard_woods7					
 >location	woods					
@@ -2215,6 +2215,6 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >location	dome					
 	narrator		standard_dome16_PRE_1	Очередной день под куполом лагеря, очередная попытка выжить в смертельной королевской битве.	Another day at Camp Dome, another day trying to survive a deadly battle royale game.	
 	narrator		standard_dome16_PRE_2	Тебе удаётся прикончить десятерых за двадцать минут. Вот это подвиг.	You manage to murder ten people in twenty minutes. What a feat. 	
-	narrator		standard_dome16_PRE_3	Толпа ревёт от восторга. За такое тебе точно отсыплют кучу СМЕЛОСТИ.	The audience roars. This will certainly give you a lot of BOLDNESS.	
+	narrator		standard_dome16_PRE_3	Толпа ревёт. За такое тебе точно отсыплют кучу СМЕЛОСТИ.	The audience roars. This will certainly give you a lot of BOLDNESS.	
 	narrator		standard_dome16_PRE_4	Но погоди! Купол лагеря должен давать тебе не СМЕЛОСТЬ, а ОБАЯНИЕ! Даже если в этом нет никакого смысла! Тебе нужно ОБАЯНИЕ!	But wait! The Camp Dome shouldn't make you gain BOLDNESS, but CHARM! Even if that doesn't make sense! You want CHARM!	
-	narrator		standard_dome16_PRE_5	Ты быстро соображаешь и мастеришь из чьих-то потрохов модную шляпку. Публика в полном отпаде и награждает тебя +2 ОБАЯНИЕ. Так-то лучше!	You think quickly and make a fancy hat out of the guts of a corpse. The audience is wowed and grants you +2 CHARM. Much better!	
+	narrator		standard_dome16_PRE_5	Ты быстро соображаешь и мастеришь из чьих-то потрохов модную шляпку. Публика в полном восторге и награждает тебя +2 ОБАЯНИЕ. Так-то лучше!	You think quickly and make a fancy hat out of the guts of a corpse. The audience is wowed and grants you +2 CHARM. Much better!	

@@ -381,28 +381,28 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >>>	ibjoyfood1					
 >location	any					
 >layout	solo	joy				
-	joy	smile	ibjoyfood1_PRE_1		Oh yay, I love guac! It's a great vegan snack.	
-	joy	default	ibjoyfood1_PRE_2		Do you make your own or get it store-bought? I have a great homemade guac recipe that I use from time to time.	
-	joy	suggestive	ibjoyfood1_PRE_3		It also doubles as a congealed potion of sexual pleasure, if that's something you're interested in.	
-	joy	winky	ibjoyfood1_PRE_4		Maybe I'll let you try a bit of it while we're at camp, %ICEBREAKERPLAYERS%!	
+	joy	smile	ibjoyfood1_PRE_1	Ой, супер, я обожаю гуакамоле! Отличный веганский перекус.	Oh yay, I love guac! It's a great vegan snack.	
+	joy	default	ibjoyfood1_PRE_2	Вы сам%PRN__а_и% его готовишь или берешь в магазине? У меня есть классный домашний рецепт, которым я время от времени пользуюсь.	Do you make your own or get it store-bought? I have a great homemade guac recipe that I use from time to time.	
+	joy	suggestive	ibjoyfood1_PRE_3	А еще он работает как загустевшее зелье плотских утех — если тебе такое интересно.	It also doubles as a congealed potion of sexual pleasure, if that's something you're interested in.	
+	joy	winky	ibjoyfood1_PRE_4	Может, дам тебе немного попробовать, пока мы в лагере, %ICEBREAKERPLAYERS%!	Maybe I'll let you try a bit of it while we're at camp, %ICEBREAKERPLAYERS%!	
 						
 						
 >>>	ibjoyfood2					
 >location	any					
 >layout	solo	joy				
-	joy	default	ibjoyfood2_PRE_1		You like guacamole too? It's one of my favorite snacks.	
-	joy	eyeroll	ibjoyfood2_PRE_2		It's such a pain trying to find vegan-friendly foods I can eat on the go. Guac's one of my go-tos.	
-	joy	suggestive	ibjoyfood2_PRE_3		Hope found this really cool recipe in the Grimoire that she showed me. It's easy to make -- you just need an avocado, a big spoon, and the sweat of a succubus in heat.	
-	joy	winky	ibjoyfood2_PRE_4		The ingredients are easy to get, if you know where to look. I could show you how to make it while we're at camp.	
+	joy	default	ibjoyfood2_PRE_1	Тебе тоже нравится гуакамоле? Это одна из моих любимых закусок.	You like guacamole too? It's one of my favorite snacks.	
+	joy	eyeroll	ibjoyfood2_PRE_2	Такая головная боль — искать веганскую еду, которую удобно закинуть в себя на бегу. Гуакамоле всегда выручает.	It's such a pain trying to find vegan-friendly foods I can eat on the go. Guac's one of my go-tos.	
+	joy	suggestive	ibjoyfood2_PRE_3	Хоуп нашла в Гримуаре один обалденный рецепт и показала мне. Готовится элементарно: нужно всего лишь авокадо, большая ложка и пот суккуба во время течки.	Hope found this really cool recipe in the Grimoire that she showed me. It's easy to make -- you just need an avocado, a big spoon, and the sweat of a succubus in heat.	
+	joy	winky	ibjoyfood2_PRE_4	Ингредиенты легко достать, если знать, где искать. Могу показать, как его делать, пока мы в лагере.	The ingredients are easy to get, if you know where to look. I could show you how to make it while we're at camp.	
 						
 						
 >>>	ibjoyfood3					
 >location	any					
 >layout	solo	joy				
-	joy	smile	ibjoyfood3_PRE_1		Oh, you guys like guac too? It's one of my favorite foods!	
-	joy	thinking	ibjoyfood3_PRE_2		I have some great homemade recipes I could show you. Some of them require some really powerful magicks, though.	
-	joy	suggestive	ibjoyfood3_PRE_3		It's, like, the kind of thing that I'd only trust with someone I know wouldn't abuse the power contained in the dish... and someone who would appreciate the flavor of the guac.	
-	joy	winky	ibjoyfood3_PRE_4		How about this, %ICEBREAKERPLAYERS%: you prove to me that you're responsible and guac-loving enough over camp, and I'll show you my super-secret love potion guacamole. Sound good?	
+	joy	smile	ibjoyfood3_PRE_1	О, вам, ребят, тоже нравится гуакамоле? Это одно из моих любимых блюд!	Oh, you guys like guac too? It's one of my favorite foods!	
+	joy	thinking	ibjoyfood3_PRE_2	У меня есть пара отличных домашних рецептов, могу показать. Правда, для некоторых нужна реально мощная магия.	I have some great homemade recipes I could show you. Some of them require some really powerful magicks, though.	
+	joy	suggestive	ibjoyfood3_PRE_3	Знаете, это из разряда вещей, которые я доверю только тем, кто не станет злоупотреблять силой этого блюда... и тем, кто по-настоящему оценит вкус самого гуакамоле.	It's, like, the kind of thing that I'd only trust with someone I know wouldn't abuse the power contained in the dish... and someone who would appreciate the flavor of the guac.	
+	joy	winky	ibjoyfood3_PRE_4	Как насчет такого, %ICEBREAKERPLAYERS%: вы докажете мне за время смены, что вы достаточно ответственные и без ума от гуакамоле, а я покажу вам свой суперсекретный рецепт любовного зелья-гуакамоле. Идет?	How about this, %ICEBREAKERPLAYERS%: you prove to me that you're responsible and guac-loving enough over camp, and I'll show you my super-secret love potion guacamole. Sound good?	
 						
 						
 >>>	ibaaravifood1					
@@ -522,57 +522,57 @@ Command	Speaker	Mood	Translation ID	Translated Text	Original Text	Comments
 >>>	ibdahliamusic1					
 >location	any					
 >layout	solo	dahlia				
-	dahlia	scary	ibdahliamusic1_PRE_1		Whoa, nice! I LOVE pop music!	
-	dahlia	surprised	ibdahliamusic1_PRE_2		Ariana Grande, specifically. She's a dangerous woman who isn't afraid to be sexy and dangerous! I LOVE HER SO MUCH!	
-	dahlia	winky	ibdahliamusic1_PRE_3		But the one thing I love almost as much as Ariana Grande is a fellow Ariana Grande stan!	
-	dahlia	default	ibdahliamusic1_PRE_4		So come over here and sit with me, %ICEBREAKERPLAYERS%! We've got lots to talk about at camp!	
+	dahlia	scary	ibdahliamusic1_PRE_1	Вау, круто! Я ОБОЖАЮ поп-музыку!	Whoa, nice! I LOVE pop music!	
+	dahlia	surprised	ibdahliamusic1_PRE_2	Особенно Ариану Гранде. Она опасная женщина, которая не боится быть сексуальной и опасной! Я ЕЁ ПРОСТО ОБОЖАЮ!	Ariana Grande, specifically. She's a dangerous woman who isn't afraid to be sexy and dangerous! I LOVE HER SO MUCH!	
+	dahlia	winky	ibdahliamusic1_PRE_3	Но единственное, что я люблю почти так же сильно, как Ариану Гранде — это такого же преданного фаната Арианы Гранде!	But the one thing I love almost as much as Ariana Grande is a fellow Ariana Grande stan!	
+	dahlia	default	ibdahliamusic1_PRE_4	Так что давай сюда, присаживайся ко мне, %ICEBREAKERPLAYERS%! Нам в лагере есть о чём поболтать!	So come over here and sit with me, %ICEBREAKERPLAYERS%! We've got lots to talk about at camp!	
 						
 						
 >>>	ibdahliamusic2					
 >location	any					
 >layout	solo	dahlia				
-	dahlia	scary	ibdahliamusic2_PRE_1		Fuck yeah, %ICEBREAKERPLAYERS%, I love pop music!	
-	dahlia	angry	ibdahliamusic2_PRE_2		I can't stand people who hate pop music just 'cause it's popular. IT'S POPULAR 'CAUSE IT'S AWESOME, PUNK!	
-	dahlia	angrier	ibdahliamusic2_PRE_3		People who hate on pop music for no reason just make me wanna PUNCH STUFF!	
-	dahlia	surprised	ibdahliamusic2_PRE_4		But you like pop, so I guess I wanna do... the opposite of punching you! I can't wait to not-punch you at camp!	
+	dahlia	scary	ibdahliamusic2_PRE_1	Охренеть да, %ICEBREAKERPLAYERS%, я обожаю поп-музыку!	Fuck yeah, %ICEBREAKERPLAYERS%, I love pop music!	
+	dahlia	angry	ibdahliamusic2_PRE_2	Терпеть не могу людей, которые ненавидят попсу только за то, что она популярная. ОНА ПОПУЛЯРНАЯ, ПОТОМУ ЧТО ОНА ОФИГЕННАЯ, ПАНК!	I can't stand people who hate pop music just 'cause it's popular. IT'S POPULAR 'CAUSE IT'S AWESOME, PUNK!	
+	dahlia	angrier	ibdahliamusic2_PRE_3	Люди, которые хейтят попсу без причины, ызывают у меня желание КУДА-НИБУДЬ ВРЕЗАТЬ!	People who hate on pop music for no reason just make me wanna PUNCH STUFF!	
+	dahlia	surprised	ibdahliamusic2_PRE_4	Но тебе нравится попса, так что, полагаю, мне хочется сделать... противоположное тому, чтобы тебе врезать! Не терпится не врезать тебе в лагере!	But you like pop, so I guess I wanna do... the opposite of punching you! I can't wait to not-punch you at camp!	
 						
 						
 >>>	ibdahliamusic3					
 >location	any					
 >layout	solo	dahlia				
-	dahlia	surprised	ibdahliamusic3_PRE_1		Wait, you guys like pop music too?! I LIKE POP MUSIC! THAT'S SO COOL!	
-	dahlia	thinking	ibdahliamusic3_PRE_2		Hm, I guess that's not super impressive actually... like, pop music is called "popular music" for a reason.	
-	dahlia	winky	ibdahliamusic3_PRE_3		Well, %ICEBREAKERPLAYERS%, I already like you for your unapologetic taste in mainstream music...	
-	dahlia	disappointed	ibdahliamusic3_PRE_4		...but you're gonna have to show me even COOLER stuff about you so I can pick a favorite!	
-	dahlia	scary	ibdahliamusic3_PRE_5		We'll see which of you proves to be the coolest over camp!	
+	dahlia	surprised	ibdahliamusic3_PRE_1	Стоп, вам, ребята, тоже нравится поп-музыка?! МНЕ НРАВИТСЯ ПОП-МУЗЫКА! ЭТО ТАК КРУТО!	Wait, you guys like pop music too?! I LIKE POP MUSIC! THAT'S SO COOL!	
+	dahlia	thinking	ibdahliamusic3_PRE_2	Хм, хотя на самом деле это не то чтобы супер впечатляет... ну, в смысле, поп-музыка не зря называется "популярной музыкой".	Hm, I guess that's not super impressive actually... like, pop music is called "popular music" for a reason.	
+	dahlia	winky	ibdahliamusic3_PRE_3	Что ж, %ICEBREAKERPLAYERS%, вы мне уже нравитесь за то, что не стесняетесь своего вкуса в мейнстримной музыке...	Well, %ICEBREAKERPLAYERS%, I already like you for your unapologetic taste in mainstream music...	
+	dahlia	disappointed	ibdahliamusic3_PRE_4	...но вам придётся показать мне в себе что-то ещё БОЛЕЕ КРУТОЕ, чтобы я смогла выбрать любимчика!	...but you're gonna have to show me even COOLER stuff about you so I can pick a favorite!	
+	dahlia	scary	ibdahliamusic3_PRE_5	Посмотрим, кто из вас окажется самым крутым за время в лагере!	We'll see which of you proves to be the coolest over camp!	
 						
 						
 >>>	ibjoymusic1					
 >location	any					
 >layout	solo	joy				
-	joy	default	ibjoymusic1_PRE_1		Oh, you like screamo too, %ICEBREAKERPLAYERS%? It's one of my favorite genres.	
-	joy	eyeroll	ibjoymusic1_PRE_2		A lot of people aren't into screamo 'cause they think it's too "angry and Satanic."	
-	joy	winky	ibjoymusic1_PRE_3		But I mean, I'm a witch, and a stressed-out one at that. So "angry and Satanic" is kind of soothing to me a lot of the time.	
-	joy	smile	ibjoymusic1_PRE_4		Faith made me some cool screamo mixtapes to listen to while I'm at camp. Maybe we could listen to some of them together!	
+	joy	default	ibjoymusic1_PRE_1	О, тебе тоже нравится скримо, %ICEBREAKERPLAYERS%? Это один из моих любимых жанров.	Oh, you like screamo too, %ICEBREAKERPLAYERS%? It's one of my favorite genres.	
+	joy	eyeroll	ibjoymusic1_PRE_2	Многим скримо не заходит, потому что им кажется, что это слишком "злобная и сатанинская" музыка.	A lot of people aren't into screamo 'cause they think it's too "angry and Satanic."	
+	joy	winky	ibjoymusic1_PRE_3	Но я ведь ведьма, причем вечно на стрессе. Так что "злобное и сатанинское" меня, по правде говоря, частенько даже успокаивает.	But I mean, I'm a witch, and a stressed-out one at that. So "angry and Satanic" is kind of soothing to me a lot of the time.	
+	joy	smile	ibjoymusic1_PRE_4	Фэйт записала мне пару крутых сборников скримо, чтобы слушать в лагере. Может, как-нибудь послушаем их вместе!	Faith made me some cool screamo mixtapes to listen to while I'm at camp. Maybe we could listen to some of them together!	
 						
 						
 >>>	ibjoymusic2					
 >location	any					
 >layout	solo	joy				
-	joy	winky	ibjoymusic2_PRE_1		Hey, I love screamo! I didn't know you were also a fan, %ICEBREAKERPLAYERS%.	
-	joy	thinking	ibjoymusic2_PRE_2		Personally, I love screaming. It really helps take the edge off of the "you're the only bastion of hope while the world constantly threatens to end" thing.	
-	joy	smile	ibjoymusic2_PRE_3		Me and some friends are actually starting a screamo band over the summer. I think it'll really help me vent some of my frustrations and stress!	
-	joy	suggestive	ibjoymusic2_PRE_4		I was thinking of calling it "Ventagram" -- 'cause, y'know, the whole devil-worship motif. What do you think?	
+	joy	winky	ibjoymusic2_PRE_1	Эй, я обожаю скримо! Не знала, что ты тоже фанат, %ICEBREAKERPLAYERS%.	Hey, I love screamo! I didn't know you were also a fan, %ICEBREAKERPLAYERS%.	
+	joy	thinking	ibjoymusic2_PRE_2	Лично я просто люблю поорать. Это реально помогает сбросить напряжение от всей этой темы в духе "ты — последний оплот надежды, пока миру постоянно грозит конец света".	Personally, I love screaming. It really helps take the edge off of the "you're the only bastion of hope while the world constantly threatens to end" thing.	
+	joy	smile	ibjoymusic2_PRE_3	Вообще, мы с друзьями собираемся сколотить скримо-группу летом. Кажется, это отличный способ открутить вентиль и стравить весь накопившийся стресс и негатив!	Me and some friends are actually starting a screamo band over the summer. I think it'll really help me vent some of my frustrations and stress!	
+	joy	suggestive	ibjoymusic2_PRE_4	Я подумывала назвать ее «Вентаграмма» — ну, знаешь, из-за всей этой дьявольской тематики. Как тебе?	I was thinking of calling it "Ventagram" -- 'cause, y'know, the whole devil-worship motif. What do you think?	
 						
 						
 >>>	ibjoymusic3					
 >location	any					
 >layout	solo	joy				
-	joy	default	ibjoymusic3_PRE_1		Oh, wow, more of you are screamo fans than I thought! I'm glad the genre is finally making its way into the mainstream.	
-	joy	suggestive	ibjoymusic3_PRE_2		So, do any of you actually scream? I've been practicing my vocal frying all summer!	
-	joy	surprised	ibjoymusic3_PRE_3		I've gotten pretty good! Listen to this: GWOOOOAAAAAAAAAAAIIIIIIIIIIIEEEEEEEEEEEEEEAHHHHHH!!!	
-	joy	sad	ibjoymusic3_PRE_4		Not bad, huh? It's pretty easy to get practice time in when I spend most of my time watching evildoers torture innocent people.	
-	joy	smile	ibjoymusic3_PRE_5		We should all do some vocal warmups on the way to camp! I'd be mad impressed if any of you could teach ME some new screaming techniques.	
+	joy	default	ibjoymusic3_PRE_1	Ого, среди вас любителей скримо больше, чем я думала! Рада, что жанр наконец-то пробивается в мейнстрим.	Oh, wow, more of you are screamo fans than I thought! I'm glad the genre is finally making its way into the mainstream.	
+	joy	suggestive	ibjoymusic3_PRE_2	Итак, кто-нибудь из вас сам умеет скримить? Я все лето тренировала свой вокальный фрай!	So, do any of you actually scream? I've been practicing my vocal frying all summer!	
+	joy	surprised	ibjoymusic3_PRE_3	У меня уже неплохо получается! Зацените: ГВУУУУАААААААААААИИИИИИИИИИИИЭЭЭЭЭЭЭЭЭЭЭЭЭААААААА!!!	I've gotten pretty good! Listen to this: GWOOOOAAAAAAAAAAAIIIIIIIIIIIEEEEEEEEEEEEEEAHHHHHH!!!	
+	joy	sad	ibjoymusic3_PRE_4	Неплохо, а? На самом деле, время на практику найти легко, когда большую часть дня смотришь, как злодеи пытают невинных людей.	Not bad, huh? It's pretty easy to get practice time in when I spend most of my time watching evildoers torture innocent people.	
+	joy	smile	ibjoymusic3_PRE_5	Нам всем стоит сделать разминку для голоса по дороге в лагерь! Я бы офигела, если бы кто-то из вас смог научить МЕНЯ парочке новых техник скриминга.	We should all do some vocal warmups on the way to camp! I'd be mad impressed if any of you could teach ME some new screaming techniques.	
 						
 						
 >>>	ibaaravimusic1					
